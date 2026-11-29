@@ -16,21 +16,15 @@
 
 ## Your agents can do more than you think
 
-Bring in the agents you already use and let them work together. You can follow their progress and review their work, all from one place.
+Give the agents you already use a new way to work together, and follow along as they do.
 
-**Watch what a tick can do.**
+Watch Claude Code lead Pi, Codex and Antigravity from its own terminal, without joining their Group in GitSense Chat. Each tick in the guide sends Claude the next step, and the finished work is ready to review in one place.
 
-In the demo below, ticking a box in GitSense Chat sends Claude Code a message in its terminal telling it what to do next. Claude passes the steps to Pi and Codex, and Codex doesn't start until Pi is done, even if you tick too early. The checklist stays beside the work, so you can see what's next without opening a file.
-
-**Watch how your agents can help.**
-
-Pi and Codex post their progress to a Status table as they go, so you can follow along without reading their terminals. When Codex finishes, it leaves you more than a file: next to hey.rs in Artifacts is a link that opens the diff in Zed. Click it whenever you're ready, without asking Codex again.
-
-<img src="assets/readme-v2/rethink-instruct-agents-placeholder.png" alt="The demo Group before the first tick: the Demo guide checklist on the right, Pi's and Codex's cards, an empty Artifacts card, and a Status table listing Pi and Codex as Waiting." width="100%">
+<img src="assets/readme-v2/rethink-instruct-agents-placeholder.png" alt="The demo Group before the first tick: the Demo guide on the right, cards for Pi, Codex and Antigravity, an empty Artifacts card, and a Status table listing them as Waiting." width="100%">
 
 *Demo preview. Recording to come.*
 
-To set up your own checklist, ask your agent to run `gsc sessions hooks --help`. It will propose a hook program. The program runs as you, so review it before you turn it on.
+To set up your own guide, ask your agent to run `gsc sessions hooks --help`. It will propose a hook program. The program runs as you, so review it before you turn it on.
 
 ## Quick start
 
