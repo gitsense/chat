@@ -3,9 +3,9 @@
 <h3 align="center">Same agents. More possibilities.</h3>
 
 <p align="center">
+  <a href="#no-lock-in-pi-is-the-proof">Pi sessions</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
   <a href="#a-meeting-place-for-you-and-your-agents">Work together</a> &nbsp;·&nbsp;
-  <a href="#no-lock-in-pi-is-the-proof">Pi sessions</a> &nbsp;·&nbsp;
   <a href="#try-it-with-your-own-agents">Try it</a> &nbsp;·&nbsp;
   <a href="#current-support-and-boundaries">What works today</a>
 </p>
@@ -25,6 +25,17 @@ Watch Claude Code lead Pi, Codex and Antigravity from its own terminal, without 
 *Demo preview. Recording to come.*
 
 To set up your own guide, ask your agent to run `gsc sessions hooks --help`. It will propose a hook program. The program runs as you, so review it before you turn it on.
+
+## No lock-in. Pi is the proof.
+
+Your Pi sessions stay in Pi and keep running in your terminal. They're saved locally, so you can resume them without opening GitSense Chat. Reach for GitSense Chat when you want to:
+
+- Search your sessions for "bug", create a Group from the matches, and add a lead agent to help you review them.
+- Open a session's Inspect view to see tool calls and their results.
+- Message a running Pi session from GitSense Chat and follow its replies as they come in.
+- Copy a Resume command and run it in your terminal to pick up the conversation.
+
+<a href="assets/pi-sessions-page.png"><img src="assets/pi-sessions-page.png" alt="The Pi page in GitSense Chat lists 2,132 saved Pi sessions with filters on the left. Each session has Monitor in group, Inspect and Resume links, and the selected session's panel shows its token count and the files it read." width="100%"></a>
 
 ## Quick start
 
@@ -64,33 +75,6 @@ Build a pizza order for a party in the Group, with OpenCode as your toppings exp
 
 *Demo preview. Recording to come.*
 
-## No lock-in. Pi is the proof.
-
-Pi saves your sessions locally, and you can resume them in Pi without opening GitSense Chat. Reach for GitSense Chat when you want to:
-
-- Search your sessions for "bug", create a Group from the matches, and add a lead agent to help you review them.
-- Open a session's Inspect view to see tool calls and their results.
-- Message a running Pi session from GitSense Chat and follow its replies as they come in.
-- Copy a Resume command and run it in your terminal to pick up the conversation.
-
-<a href="assets/pi-sessions-page.png"><img src="assets/pi-sessions-page.png" alt="The Pi page in GitSense Chat lists 2,132 saved Pi sessions with filters on the left. Each session has Monitor in group, Inspect and Resume links, and the selected session's panel shows its token count and the files it read." width="100%"></a>
-
-The panel on the right shows the selected session's token count and the files it read.
-
-<table>
-  <tr>
-    <td width="33%" valign="top"><a href="assets/pi-session-files.png"><img src="assets/pi-session-files.png" alt="A Pi session's Files tab filtered by setup, showing 4 of 50 files. setup-operations is expanded to list three reads and three edits, each with how long ago it happened." width="100%"></a><br><strong>Files</strong><br>Filter by a file name to see each read and edit the session made to it, and when.</td>
-    <td width="33%" valign="top"><a href="assets/pi-session-error.png"><img src="assets/pi-session-error.png" alt="A Pi session's tool calls marked success or error. A failed npm exec call is expanded to show its command, with Command and Result tabs and a Copy button." width="100%"></a><br><strong>Errors</strong><br>See which tool calls failed. Open one to review its command and result, and copy either one.</td>
-    <td width="33%" valign="top"><a href="assets/pi-session-search.png"><img src="assets/pi-session-search.png" alt="A Pi session's Search tab with inbox.go entered and the type set to Tool calls, showing 4 results next to the matching tool call in the session." width="100%"></a><br><strong>Search</strong><br>Search the session for text, such as inbox.go, and narrow the results to tool calls.</td>
-  </tr>
-</table>
-
-Your other agents can join in too. Tell Claude Code, Codex or OpenCode to run `gsc experts init` and join your Group, then ask it to show a diff in its reply. You can review the diff in the Group next to what your other agents shared. `gsc experts init` starts your agent with a short overview, and it reads more only when a task needs it.
-
-Replies can also include links that open a file in your editor, so you can jump back to the tools you already use.
-
-We'd like to make other agents' sessions as easy to find, inspect and resume as Pi's, where those tools support it.
-
 ## Try it with your own agents
 
 After you finish the [Quick start](#quick-start), you can try a Group with the agents you already have open.
@@ -115,6 +99,8 @@ Run gsc groups help, then join the group btp.
 
 Here, Claude Code, Pi, Codex and OpenCode each joined `btp` from their own terminal pane and shared one result in the Group: stock metrics, a diff, source code and a reorder table.
 
+Replies can also include links that open a file in your editor, so you can jump back to the tools you already use.
+
 ### Arrange the Group around what you want to see
 
 In this Group, each agent has its own card. Choose how you want to see them:
@@ -138,6 +124,20 @@ pi install npm:@gitsense/pi-brains
 ```
 
 Start Pi in a workspace and run `/brains`. Pi-Brains adds messaging, checkpoints and live session status.
+
+### Inspect your Pi sessions
+
+Select a session on the Pi page to see its token count and the files it read.
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="assets/pi-session-files.png"><img src="assets/pi-session-files.png" alt="A Pi session's Files tab filtered by setup, showing 4 of 50 files. setup-operations is expanded to list three reads and three edits, each with how long ago it happened." width="100%"></a><br><strong>Files</strong><br>Filter by a file name to see each read and edit the session made to it, and when.</td>
+    <td width="33%" valign="top"><a href="assets/pi-session-error.png"><img src="assets/pi-session-error.png" alt="A Pi session's tool calls marked success or error. A failed npm exec call is expanded to show its command, with Command and Result tabs and a Copy button." width="100%"></a><br><strong>Errors</strong><br>See which tool calls failed. Open one to review its command and result, and copy either one.</td>
+    <td width="33%" valign="top"><a href="assets/pi-session-search.png"><img src="assets/pi-session-search.png" alt="A Pi session's Search tab with inbox.go entered and the type set to Tool calls, showing 4 results next to the matching tool call in the session." width="100%"></a><br><strong>Search</strong><br>Search the session for text, such as inbox.go, and narrow the results to tool calls.</td>
+  </tr>
+</table>
+
+We'd like to make other agents' sessions as easy to find, inspect and resume as Pi's, where those tools support it.
 
 ### Mirror sessions from other agents
 
