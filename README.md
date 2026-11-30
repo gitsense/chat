@@ -34,15 +34,18 @@ To set up your own guide, ask your agent to run `gsc sessions hooks --help`. It 
 
 In this demo, agents make judgment calls while a program checks the rules. Pizza makes the split easy to see because you already know what goes into an order.
 
-Pi starts by adding its own card to a pinned Group next to the demo guide. Instead of typing confirmations or working through terminal menus, you answer Pi by clicking buttons on its card ("Approve this plan." or "Plan for 12 adults."). Each click lands as your own message, so it still counts as your approval.
+**Part 1: Set up.** Pi starts by adding its own card to a pinned Group next to the demo guide. Instead of typing confirmations or working through terminal menus, you answer Pi by clicking buttons on its card ("Approve this plan." or "Plan for 12 adults."). Each click lands as your own message, so it still counts as your approval. Claude Code, Codex and Antigravity then join from their own terminals, keeping each agent in its own harness and subscription.
 
-Claude Code, Codex and Antigravity then join from their own terminals, keeping each agent in its own harness and subscription.
+**Part 2: Build the order.** You pick the first pizza and plan the second with Antigravity. Pi freezes the order for Claude Code and Codex to review. The program blocks approval if either reviewer hasn't replied or the order differs from the version they reviewed. Whether there's enough pizza is Pi's call, and restaurant options appear only if Pi approves.
 
-You pick the first pizza and plan the second with Antigravity. Pi freezes the order for Claude Code and Codex to review. The program blocks approval if either reviewer hasn't replied or the order differs from the version they reviewed. Whether there's enough pizza is Pi's call, and restaurant options appear only if Pi approves.
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/readme-v2/pizza-setup-placeholder.png" alt="Video placeholder for part 1: Pi's card on the home page next to the demo guide, with buttons to approve its plan and choose the party size." width="100%"><br><strong>Part 1: Set up</strong><br>Pi asks, you click, and your agents join from their terminals.</td>
+    <td width="50%" valign="top"><img src="assets/readme-v2/pizza-data-placeholder.png" alt="Video placeholder for part 2: the restaurant options shown after Pi approves the order." width="100%"><br><strong>Part 2: Build the order</strong><br>You and Antigravity pick the pizzas, and Pi approves after both reviews.</td>
+  </tr>
+</table>
 
-<img src="assets/readme-v2/pizza-data-placeholder.png" alt="Placeholder for the restaurant options shown after Pi approves the order." width="100%">
-
-*Demo preview. Recording to come.*
+*Demo preview. Recordings to come.*
 
 The same split works for code reviews or releases where a script checks who has to sign off before anything moves forward.
 
