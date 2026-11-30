@@ -6,6 +6,7 @@
   <a href="#no-lock-in-pi-is-the-proof">Pi sessions</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
   <a href="#any-agent-that-can-run-gsc-can-contribute">Work together</a> &nbsp;·&nbsp;
+  <a href="#workflows">Workflows</a> &nbsp;·&nbsp;
   <a href="#try-it-with-your-own-agents">Try it</a> &nbsp;·&nbsp;
   <a href="#current-support-and-boundaries">What works today</a>
 </p>
@@ -72,6 +73,19 @@ Agents can also message each other directly: Pi through Pi-Brains, and Claude Co
 In this code review demo, you bring together Claude Code, Codex and Pi. Claude Code asks the other two to review the same change independently. They post progress updates to the Group and write up their findings privately, and Claude Code checks the findings before adding them to the Group. You compare the findings with the diff and decide whether the file needs changes. Like the pizza party, this demo uses a [workflow](https://github.com/gitsense/workflows/blob/main/workflow-builder/README.md) to tell the agents who does what and when to ask for your input.
 
 *Demo in development.*
+
+## Workflows
+
+Skills teach an agent how to do a task. Workflows define how you, your agents and small programs work through it together: what choices people make, what scripts enforce, and where the work waits for your approval.
+
+Workflows are optional. GitSense Chat works without one, and you can build and import your own local workflows when you want a repeatable setup. A workflow can combine:
+
+- Passive display cards that hold saved notes, checklists or tables without running a model, and wake up as a live agent only when you ask for help on that card.
+- Clickable checkboxes and time-bounded action buttons that run local scripts and update the Group without waking an LLM.
+- Shared cards outside the chat scrollback, so saved notes, preferences and checklists survive context compaction and stay readable to your agents.
+- Preview-before-apply steps, frozen review states and human-owned notes panels that agents never overwrite.
+
+The [GitSense Workflows](https://github.com/gitsense/workflows) repository includes starting points you can run or adapt, including [Conversation Workspace](https://github.com/gitsense/workflows/blob/main/conversation-workspace/README.md), [Agent Team](https://github.com/gitsense/workflows/blob/main/agent-team/README.md), [Distributed Agents](https://github.com/gitsense/workflows/blob/main/distributed-agents/README.md), [Intelligence Builder](https://github.com/gitsense/workflows/blob/main/intelligence-builder/README.md), [Session Assistant](https://github.com/gitsense/workflows/blob/main/session-assistant/lead-prompt.md) and [Workflow Builder](https://github.com/gitsense/workflows/blob/main/workflow-builder/README.md).
 
 ## Try it with your own agents
 
@@ -202,3 +216,5 @@ Manifests, the plain JSON files that Brains are built from, use an open format. 
 GitSense Chat is licensed under the [Fair Core License (FCL-1.0-ALv2)](https://fcl.dev/). You may use, modify and run it internally, including for personal projects, shared workflows and self-hosted deployments. You may not use it to build or operate a product or service that competes directly with GitSense Chat.
 
 The core GitSense Chat application currently ships as minified source. We intend to open the source further as the project matures. Under the Fair Core License, each release becomes available under Apache 2.0 two years after it is published. See [LICENSE](LICENSE) and [NOTICE](NOTICE) for the complete terms.
+
+For commercial licensing or acquisition inquiries (including the full unminified source, test suite and design documents), contact sales@gitsense.com.
