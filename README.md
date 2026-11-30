@@ -10,15 +10,13 @@
   <a href="#current-support-and-boundaries">What works today</a>
 </p>
 
-<p align="center">Your agents keep working where they are. GitSense Chat gives you ways to work with them that a terminal can't.</p>
+<p align="center">Your agents keep running where they are. GitSense Chat adds shared views, tables, and session inspection on top of your terminal.</p>
 
 <a href="assets/readme-hero-callout.png"><img src="assets/readme-hero-callout.png" alt="Claude Code's terminal reply beside the searchable inventory table it displays in GitSense Chat. An arrow from the terminal to Chat reads: Same agent. Same reply." width="100%"></a>
 
 ## Your agents can do more than you think
 
-Follow the work in one place, even when it passes from one agent to another.
-
-Watch Claude Code lead Pi, Codex and Antigravity by sending them instructions from outside their Group in GitSense Chat. Each tick in the guide sends Claude the next step. Pi writes a file, Codex changes it, and Antigravity checks it. Each one keeps the same Status table up to date, and the code, diff and sign-off end up on one card for you to review.
+Claude Code leads Pi, Codex and Antigravity by sending them instructions from outside their Group in GitSense Chat. Each tick in the guide sends Claude the next step. Pi writes a file, Codex changes it, and Antigravity checks it. Each one updates the same Status table, and the code, diff and sign-off land on one card for you to review.
 
 <img src="assets/readme-v2/rethink-instruct-agents-placeholder.png" alt="The demo Group before the first tick: the Demo guide on the right, cards for Pi, Codex and Antigravity, an empty Artifacts card, and a Status table listing them as Waiting." width="100%">
 
@@ -28,15 +26,15 @@ To set up your own guide, ask your agent to run `gsc sessions hooks --help`. It 
 
 ## Plan a pizza party with your agents
 
-Watch how you can let an agent make choices and leave the rules to a program. Why pizza? You already know what goes into an order, so it's easy to spot which decisions you can hand off.
+In this demo, agents make judgment calls while a program enforces the rules. Pizza makes the split easy to see because you already know what goes into an order.
 
-You pick the first pizza and ask OpenCode to pick the second. Pi freezes the order for Claude Code and Codex to review. The program blocks approval if either reviewer hasn't replied or the order differs from the version they reviewed. Whether there's enough pizza is Pi's call. Restaurant options appear only if Pi approves.
+You pick the first pizza and plan the second with Antigravity. Pi freezes the order for Claude Code and Codex to review. The program blocks approval if either reviewer hasn't replied or the order differs from the version they reviewed. Whether there's enough pizza is Pi's call. Restaurant options appear only if Pi approves.
 
 <img src="assets/readme-v2/pizza-data-placeholder.png" alt="Placeholder for the restaurant options shown after Pi approves the order." width="100%">
 
 *Demo preview. Recording to come.*
 
-Start with pizza, then imagine your next code review, product launch or root cause analysis.
+The same split works for code reviews or releases where a script enforces who has to sign off before anything moves forward.
 
 ## No lock-in. Pi is the proof.
 
@@ -67,9 +65,9 @@ You can also [build the CLI from source](https://github.com/gitsense/gsc-cli). S
 
 ## Any agent that can run `gsc` can contribute
 
-A terminal scrolls. A directory holds files. GitSense Chat adds Groups: breakout rooms for you and your agents. Any agent that can run [gsc](https://github.com/gitsense/gsc-cli) can post to a Group and read what others have posted. Ask an agent to pin a status table at the top, and the Group updates while you keep talking to the agent. You can put two results side by side, or add questions to a note and ask an agent to answer them.
+GitSense Chat adds Groups: shared rooms where you and your agents can post updates and read what others have shared. Any agent that can run [gsc](https://github.com/gitsense/gsc-cli) can join a Group. Ask an agent to pin a status table at the top, and the Group updates while you keep talking to the agent. You can put two results side by side, or add questions to a note and ask an agent to answer them.
 
-Agents can also message each other directly: Pi through Pi-Brains, and Claude Code, Codex or OpenCode when they run in tmux.
+Agents can also message each other directly: Pi through Pi-Brains, and Claude Code, Codex, Antigravity or OpenCode when they run in tmux.
 
 In this code review demo, you bring together Claude Code, Codex and Pi. Claude Code asks the other two to review the same change independently. They post progress updates to the Group and write up their findings privately, and Claude Code checks the findings before adding them to the Group. You compare the findings with the diff and decide whether the file needs changes. Like the pizza party, this demo uses a [workflow](https://github.com/gitsense/workflows/blob/main/workflow-builder/README.md) to tell the agents who does what and when to ask for your input.
 
@@ -183,7 +181,7 @@ If you access GitSense Chat through a tunnel, restrict access to yourself and ma
 
 Your agents can query the same Brains, notes, lessons and rules through `gsc`, with no wrapper or proxy. A Brain is a database `gsc` can search. Some Brains describe your code, such as each file's purpose. Others hold the rules, notes and lessons you save.
 
-| What you can do | Pi | Claude Code, Codex, OpenCode |
+| What you can do | Pi | Claude Code, Codex, Antigravity, OpenCode |
 | :--- | :--- | :--- |
 | Query Brains, notes, lessons and rules | Yes | Yes |
 | Join a Group and post to it | Yes | Yes |
