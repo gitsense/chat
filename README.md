@@ -17,7 +17,7 @@
 
 ## Build hello world, together
 
-Claude Code leads Pi, Codex and Antigravity by sending them instructions from outside their Group in GitSense Chat. Each tick in the Demo guide fires a notes hook that mails Claude the next step. Pi writes `hello.rs`, Codex updates it to `hey.rs`, and Antigravity signs off. Each one updates the same Status table, and the code, diff and sign-off land on one Artifacts card.
+Claude Code leads Pi, Codex and Antigravity by sending them instructions from outside their Group in GitSense Chat. Each tick in the Demo guide sends Claude the next step. Pi writes `hello.rs`, Codex copies it to `hey.rs` and changes Hello to Hey, and Antigravity signs off. Each one updates the same Status table, and the code, diff and sign-off land on one Artifacts card.
 
 <table>
   <tr>
@@ -34,9 +34,11 @@ To set up your own guide, ask your agent to run `gsc sessions hooks --help`. It 
 
 In this demo, agents make judgment calls while a program checks the rules. Pizza makes the split easy to see because you already know what goes into an order.
 
-Pi starts by adding its own card to a pinned Group next to the demo guide. Instead of typing confirmations or working through terminal menus, you answer Pi by clicking buttons on its card ("Approve this plan.", "Plan for 12 adults.", "Turn on Add and Reset for 60 minutes."). Each click lands as your own message, so it still counts as your approval.
+Pi starts by adding its own card to a pinned Group next to the demo guide. Instead of typing confirmations or working through terminal menus, you answer Pi by clicking buttons on its card ("Approve this plan." or "Plan for 12 adults."). Each click lands as your own message, so it still counts as your approval.
 
-Claude Code, Codex and Antigravity then join from their own terminals, keeping each agent in its own harness and subscription. Pi checks who joined, briefs them and labels their cards. You pick the first pizza and plan the second with Antigravity. Pi freezes the order for Claude Code and Codex to review. The program blocks approval if either reviewer hasn't replied or the order differs from the version they reviewed. Whether there's enough pizza is Pi's call, and restaurant options appear only if Pi approves.
+Claude Code, Codex and Antigravity then join from their own terminals, keeping each agent in its own harness and subscription.
+
+You pick the first pizza and plan the second with Antigravity. Pi freezes the order for Claude Code and Codex to review. The program blocks approval if either reviewer hasn't replied or the order differs from the version they reviewed. Whether there's enough pizza is Pi's call, and restaurant options appear only if Pi approves.
 
 <img src="assets/readme-v2/pizza-data-placeholder.png" alt="Placeholder for the restaurant options shown after Pi approves the order." width="100%">
 
@@ -90,7 +92,7 @@ Workflows are optional. GitSense Chat works without one, and you can build and i
 - Passive display cards that hold saved notes, checklists or tables without running a model, and wake up as a live agent only when you ask for help on that card.
 - Clickable checkboxes and time-bounded action buttons that run local scripts and update the Group without waking an LLM.
 - Shared cards outside the chat scrollback, so saved notes, preferences and checklists survive context compaction and stay readable to your agents.
-- Preview-before-apply steps, frozen review states and human-owned notes panels that agents never overwrite.
+- Preview-before-apply steps, frozen review states and notes panels agents leave alone unless you ask.
 
 The [GitSense Workflows](https://github.com/gitsense/workflows) repository includes starting points you can run or adapt, including [Conversation Workspace](https://github.com/gitsense/workflows/blob/main/conversation-workspace/README.md), [Agent Team](https://github.com/gitsense/workflows/blob/main/agent-team/README.md), [Distributed Agents](https://github.com/gitsense/workflows/blob/main/distributed-agents/README.md), [Intelligence Builder](https://github.com/gitsense/workflows/blob/main/intelligence-builder/README.md), [Session Assistant](https://github.com/gitsense/workflows/blob/main/session-assistant/lead-prompt.md) and [Workflow Builder](https://github.com/gitsense/workflows/blob/main/workflow-builder/README.md).
 
