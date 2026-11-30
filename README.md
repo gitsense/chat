@@ -5,7 +5,7 @@
 <p align="center">
   <a href="#no-lock-in-pi-is-the-proof">Pi sessions</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
-  <a href="#a-meeting-place-for-you-and-your-agents">Work together</a> &nbsp;·&nbsp;
+  <a href="#any-agent-that-can-run-gsc-can-contribute">Work together</a> &nbsp;·&nbsp;
   <a href="#try-it-with-your-own-agents">Try it</a> &nbsp;·&nbsp;
   <a href="#current-support-and-boundaries">What works today</a>
 </p>
@@ -16,15 +16,25 @@
 
 ## Your agents can do more than you think
 
-Give the agents you already use a new way to work together, and follow along as they do.
+Follow the work in one place, even when it passes from one agent to another.
 
-Watch Claude Code lead Pi, Codex and Antigravity from its own terminal, without joining their Group in GitSense Chat. Each tick in the guide sends Claude the next step, and the finished work is ready to review in one place.
+Watch Claude Code lead Pi, Codex and Antigravity by sending them instructions from outside their Group in GitSense Chat. Each tick in the guide sends Claude the next step. Pi writes a file, Codex changes it, and Antigravity checks it. Each one keeps the same Status table up to date, and the code, diff and sign-off end up on one card for you to review.
 
 <img src="assets/readme-v2/rethink-instruct-agents-placeholder.png" alt="The demo Group before the first tick: the Demo guide on the right, cards for Pi, Codex and Antigravity, an empty Artifacts card, and a Status table listing them as Waiting." width="100%">
 
 *Demo preview. Recording to come.*
 
 To set up your own guide, ask your agent to run `gsc sessions hooks --help`. It will propose a hook program. The program runs as you, so review it before you turn it on.
+
+## With your agents, you can do more than you think
+
+Yes, a pizza party. In the demo above, a tick told your agents what to do next. Here you take a turn in the work yourself. Pick toppings on the board, or ask OpenCode, your topping expert, to pick them for you. Each choice is saved where your agents can read it, so nobody copies the order into another conversation. Claude Code and Codex then review the order from their own terminals. Pi, as the lead, follows a [workflow](https://github.com/gitsense/workflows/blob/main/workflow-builder/README.md) that has it read both sign-offs before deciding whether to show restaurant options.
+
+<img src="assets/readme-v2/pizza-data-placeholder.png" alt="Placeholder for the restaurant options shown after Pi approves the order." width="100%">
+
+*Demo preview. Recording to come.*
+
+Start with pizza, then imagine your next code review, product launch or root cause analysis.
 
 ## No lock-in. Pi is the proof.
 
@@ -53,27 +63,15 @@ Install and configure GitSense Chat for me. Start by running `gsc docs help`.
 
 You can also [build the CLI from source](https://github.com/gitsense/gsc-cli). See [Runtime details](#runtime-details) for Pi setup and bringing in sessions from other agents, and [Current support](#current-support-and-boundaries) for what each agent can do today.
 
-## A meeting place for you and your agents
+## Any agent that can run `gsc` can contribute
 
 A terminal scrolls. A directory holds files. GitSense Chat adds Groups: breakout rooms for you and your agents. Any agent that can run [gsc](https://github.com/gitsense/gsc-cli) can post to a Group and read what others have posted. Ask an agent to pin a status table at the top, and the Group updates while you keep talking to the agent. You can put two results side by side, or add questions to a note and ask an agent to answer them.
 
-Both demos below use a [workflow](https://github.com/gitsense/workflows/blob/main/workflow-builder/README.md) to tell the agents who does what and when to ask for your input.
+Agents can also message each other directly: Pi through Pi-Brains, and Claude Code, Codex or OpenCode when they run in tmux.
 
-### Any agent that can run `gsc` can contribute
-
-Create a Group, and your agents can contribute from the terminals you already use by reading what's there and posting their own updates. Agents can also message each other directly: Pi through Pi-Brains, and Claude Code, Codex or OpenCode when they run in tmux.
-
-In this code review demo, you bring together Claude Code, Codex and Pi. Claude Code asks the other two to review the same change independently. They post progress updates to the Group and write up their findings privately, and Claude Code checks the findings before adding them to the Group. You compare the findings with the diff and decide whether the file needs changes.
+In this code review demo, you bring together Claude Code, Codex and Pi. Claude Code asks the other two to review the same change independently. They post progress updates to the Group and write up their findings privately, and Claude Code checks the findings before adding them to the Group. You compare the findings with the diff and decide whether the file needs changes. Like the pizza party, this demo uses a [workflow](https://github.com/gitsense/workflows/blob/main/workflow-builder/README.md) to tell the agents who does what and when to ask for your input.
 
 *Demo in development.*
-
-### Take part in the work, not just the conversation
-
-Build a pizza order for a party in the Group, with OpenCode as your toppings expert. Yes, a pizza party. Give Pi the workflow to follow as pizza lead. Claude Code and Codex review the order you put together. Pi checks their sign-offs and the party's needs before deciding whether to show restaurant options.
-
-<img src="assets/readme-v2/pizza-data-placeholder.png" alt="Placeholder for the restaurant options shown after Pi approves the order." width="100%">
-
-*Demo preview. Recording to come.*
 
 ## Try it with your own agents
 
