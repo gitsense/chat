@@ -15,27 +15,34 @@
 
 <a href="assets/readme-hero-callout.png"><img src="assets/readme-hero-callout.png" alt="Claude Code's terminal reply beside the searchable inventory table it displays in GitSense Chat. An arrow from the terminal to Chat reads: Same agent. Same reply." width="100%"></a>
 
-## Your agents can do more than you think
+## Build hello world, together
 
-Claude Code leads Pi, Codex and Antigravity by sending them instructions from outside their Group in GitSense Chat. Each tick in the guide sends Claude the next step. Pi writes a file, Codex changes it, and Antigravity checks it. Each one updates the same Status table, and the code, diff and sign-off land on one card for you to review.
+Claude Code leads Pi, Codex and Antigravity by sending them instructions from outside their Group in GitSense Chat. Each tick in the Demo guide fires a notes hook that mails Claude the next step. Pi writes `hello.rs`, Codex updates it to `hey.rs`, and Antigravity signs off. Each one updates the same Status table, and the code, diff and sign-off land on one Artifacts card.
 
-<img src="assets/readme-v2/rethink-instruct-agents-placeholder.png" alt="The demo Group before the first tick: the Demo guide on the right, cards for Pi, Codex and Antigravity, an empty Artifacts card, and a Status table listing them as Waiting." width="100%">
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/readme-v2/hello-world-triggers-placeholder.png" alt="Video placeholder: ticking a box in the Demo guide fires a hook and mails Claude Code outside the Group." width="100%"><br><strong>Tick to trigger</strong><br>Each checked box fires a hook that sends Claude the next step in its own terminal.</td>
+    <td width="50%" valign="top"><img src="assets/readme-v2/hello-world-handoff-placeholder.png" alt="Video placeholder: Pi writes hello.rs, Codex updates it, Antigravity signs off, and Zed opens the diff." width="100%"><br><strong>Chained handoffs</strong><br>Each agent updates the shared Status table and Artifacts card, with one-click diff review in Zed.</td>
+  </tr>
+</table>
 
-*Demo preview. Recording to come.*
+*Demo preview. Recordings to come.*
 
 To set up your own guide, ask your agent to run `gsc sessions hooks --help`. It will propose a hook program. The program runs as you, so review it before you turn it on.
 
 ## Plan a pizza party with your agents
 
-In this demo, agents make judgment calls while a program enforces the rules. Pizza makes the split easy to see because you already know what goes into an order.
+In this demo, agents make judgment calls while a program checks the rules. Pizza makes the split easy to see because you already know what goes into an order.
 
-You pick the first pizza and plan the second with Antigravity. Pi freezes the order for Claude Code and Codex to review. The program blocks approval if either reviewer hasn't replied or the order differs from the version they reviewed. Whether there's enough pizza is Pi's call. Restaurant options appear only if Pi approves.
+Pi starts by adding its own card to a pinned Group next to the demo guide. Instead of typing confirmations or working through terminal menus, you answer Pi by clicking buttons on its card ("Approve this plan.", "Plan for 12 adults.", "Turn on Add and Reset for 60 minutes."). Each click lands as your own message, so it still counts as your approval.
+
+Claude Code, Codex and Antigravity then join from their own terminals, keeping each agent in its own harness and subscription. Pi checks who joined, briefs them and labels their cards. You pick the first pizza and plan the second with Antigravity. Pi freezes the order for Claude Code and Codex to review. The program blocks approval if either reviewer hasn't replied or the order differs from the version they reviewed. Whether there's enough pizza is Pi's call, and restaurant options appear only if Pi approves.
 
 <img src="assets/readme-v2/pizza-data-placeholder.png" alt="Placeholder for the restaurant options shown after Pi approves the order." width="100%">
 
 *Demo preview. Recording to come.*
 
-The same split works for code reviews or releases where a script enforces who has to sign off before anything moves forward.
+The same split works for code reviews or releases where a script checks who has to sign off before anything moves forward.
 
 ## No lock-in. Pi is the proof.
 
@@ -76,7 +83,7 @@ In this code review demo, you bring together Claude Code, Codex and Pi. Claude C
 
 ## Workflows
 
-Skills teach an agent how to do a task. Workflows define how you, your agents and small programs work through it together: what choices people make, what scripts enforce, and where the work waits for your approval.
+Skills teach an agent how to do a task. Workflows define how you, your agents and small programs work through it together: what choices people make, what scripts handle, and where the work waits for your approval.
 
 Workflows are optional. GitSense Chat works without one, and you can build and import your own local workflows when you want a repeatable setup. A workflow can combine:
 
