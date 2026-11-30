@@ -26,9 +26,11 @@ Watch Claude Code lead Pi, Codex and Antigravity by sending them instructions fr
 
 To set up your own guide, ask your agent to run `gsc sessions hooks --help`. It will propose a hook program. The program runs as you, so review it before you turn it on.
 
-## With your agents, you can do more than you think
+## Plan a pizza party with your agents
 
-Yes, a pizza party. In the demo above, a tick told your agents what to do next. Here you take a turn in the work yourself. Pick toppings on the board, or ask OpenCode, your topping expert, to pick them for you. Each choice is saved where your agents can read it, so nobody copies the order into another conversation. Claude Code and Codex then review the order from their own terminals. Pi, as the lead, follows a [workflow](https://github.com/gitsense/workflows/blob/main/workflow-builder/README.md) that has it read both sign-offs before deciding whether to show restaurant options.
+Watch how you can let an agent make choices and leave the rules to a program. Why pizza? You already know what goes into an order, so it's easy to spot which decisions you can hand off.
+
+You pick the first pizza and ask OpenCode to pick the second. Pi freezes the order for Claude Code and Codex to review. The program blocks approval if either reviewer hasn't replied or the order differs from the version they reviewed. Whether there's enough pizza is Pi's call. Restaurant options appear only if Pi approves.
 
 <img src="assets/readme-v2/pizza-data-placeholder.png" alt="Placeholder for the restaurant options shown after Pi approves the order." width="100%">
 
