@@ -32,7 +32,7 @@ To set up your own guide, ask your agent to run `gsc sessions hooks --help`. It 
 
 ## Plan a pizza party with your agents
 
-In this demo, agents make judgment calls while a program checks the rules. Pizza makes the split easy to see because you already know what goes into an order.
+Pi decides whether there's enough pizza. A program checks that both reviewers signed off on the same order.
 
 <img src="assets/readme-v2/pizza-click-placeholder.png" alt="Image placeholder: Pi's reply in its terminal, next to the same reply shown as buttons on its card in GitSense Chat." width="100%">
 
@@ -45,13 +45,11 @@ In this demo, agents make judgment calls while a program checks the rules. Pizza
 
 *Demo preview. Recordings to come.*
 
-Each click on Pi's card lands as your own message, so it still counts as your approval. Later, the program blocks approval until both reviewers have replied and the order matches the version they reviewed. Whether there's enough pizza is Pi's call, and restaurant options appear only if Pi approves.
-
-The same split works for code reviews or releases where a script checks who has to sign off before anything moves forward.
+Each click on Pi's card lands as your own message, so it still counts as your approval. Restaurant options appear only if Pi approves the order.
 
 ## No lock-in. Pi is the proof.
 
-Your Pi sessions stay in Pi and keep running in your terminal. They're saved locally, so you can resume them without opening GitSense Chat. Reach for GitSense Chat when you want to:
+Your Pi sessions stay in Pi and keep running in your terminal. They're saved locally, so you can resume them without opening GitSense Chat. In GitSense Chat, you can:
 
 - Search your sessions for "bug", create a Group from the matches, and add a lead agent to help you review them.
 - Open a session's Inspect view to see tool calls and their results.
@@ -82,7 +80,7 @@ GitSense Chat adds Groups: shared rooms where you and your agents can post updat
 
 Agents can also message each other directly: Pi through Pi-Brains, and Claude Code, Codex, Antigravity or OpenCode when they run in tmux.
 
-In this code review demo, you bring together Claude Code, Codex and Pi. Claude Code asks the other two to review the same change independently. They post progress updates to the Group and write up their findings privately, and Claude Code checks the findings before adding them to the Group. You compare the findings with the diff and decide whether the file needs changes. Like the pizza party, this demo uses a [workflow](https://github.com/gitsense/workflows/blob/main/workflow-builder/README.md) to tell the agents who does what and when to ask for your input.
+In this demo, a [workflow](https://github.com/gitsense/workflows/blob/main/workflow-builder/README.md) guides the code review. Claude Code asks Codex and Pi to review the same change independently. They post progress updates to the Group and write up their findings privately, and Claude Code checks the findings before adding them to the Group. You compare the findings with the diff and decide whether the file needs changes.
 
 *Demo in development.*
 
@@ -90,9 +88,9 @@ In this code review demo, you bring together Claude Code, Codex and Pi. Claude C
 
 Skills teach an agent how to do a task. Workflows define how you, your agents and small programs work through it together: what choices people make, what scripts handle, and where the work waits for your approval.
 
-Workflows are optional. GitSense Chat works without one, and you can build and import your own local workflows when you want a repeatable setup. A workflow can combine:
+Workflows are optional. You can build and import your own local workflow when you want a repeatable setup. Workflow options include:
 
-- Passive display cards that hold saved notes, checklists or tables without running a model, and wake up as a live agent only when you ask for help on that card.
+- A card can hold a checklist or table without running a model. Ask for help on that card when you want an agent.
 - Clickable checkboxes and time-bounded action buttons that run local scripts and update the Group without waking an LLM.
 - Shared cards outside the chat scrollback, so saved notes, preferences and checklists survive context compaction and stay readable to your agents.
 - Preview-before-apply steps, frozen review states and notes panels agents leave alone unless you ask.
@@ -101,13 +99,7 @@ The [GitSense Workflows](https://github.com/gitsense/workflows) repository inclu
 
 ## Try it with your own agents
 
-After you finish the [Quick start](#quick-start), you can try a Group with the agents you already have open.
-
-### Start a Group at any point
-
-You can ask your agent to start a Group even if you're halfway through a task. Keep talking in the same terminal session, and use the Group to see the results your agent shares as you go.
-
-**Start a Group.** Paste this into the agent you're already working with:
+You can start a Group halfway through a task. Paste this into the agent you're already working with:
 
 ```text
 Run gsc groups help, then create a group named "Beyond tabs and panes" with the alias btp and add yourself.
@@ -193,7 +185,7 @@ txcript continue <session-id> \
   --no-resume
 ```
 
-The converted snapshot appears in GitSense Chat after the Pi session sync service processes it. The snapshot captures the session at the time you import it. Repeat the conversion to refresh it.
+The session appears in GitSense Chat after Pi session sync picks it up. If you want later messages too, run the conversion again.
 
 ## Security
 
