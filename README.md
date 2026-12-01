@@ -14,8 +14,6 @@
   <a href="#roadmap">Roadmap</a>
 </p>
 
-<p align="center">Claude Code's reply points to an inventory file. GitSense Chat shows the same reply as a searchable table.</p>
-
 <a href="assets/readme-hero-callout.png"><img src="assets/readme-hero-callout.png" alt="Claude Code's terminal reply beside the searchable inventory table it displays in GitSense Chat. An arrow from the terminal to Chat reads: Same agent. Same reply." width="100%"></a>
 
 ## Quick start
