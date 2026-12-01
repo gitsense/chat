@@ -34,6 +34,16 @@ The installer prints a prompt you can give your agent to finish setting up the a
 
 [Build the CLI from source](https://github.com/gitsense/gsc-cli) · [Runtime details](#runtime-details) · [Current support](#current-support-and-boundaries)
 
+## Why GitSense Chat?
+
+How you run your agents doesn't change. They stay in their own terminals and connect to their models as usual. No model proxy or API gateway is required.
+
+When you want a place to follow the work, you can give your agents a breakout room in GitSense Chat. Connect a supported agent to a Group and its card shows its latest reply. If Claude Code is running in a detached tmux session, you can open the Group to see what it last said without reattaching. Each new reply updates the card while the session is connected.
+
+| [Hello world](#build-hello-world-together) | [Pizza party](#plan-a-pizza-party-with-your-agents) | [Git Review](#beyond-review-this-code) |
+|---|---|---|
+| Check a box to give Claude Code the next step. | See who has reviewed the order before Pi can approve it. | Compare findings beside the diff while you keep talking to Claude Code in its terminal. |
+
 ## Build hello world, together
 
 Every demo needs a hello world. Ours takes four coding agents and you, because the handoffs are the point.
