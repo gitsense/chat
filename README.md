@@ -17,11 +17,11 @@
 
 ## Build hello world, together
 
-Claude Code leads Pi, Codex and Antigravity by sending them instructions from outside their Group in GitSense Chat. Each tick in the Demo guide sends Claude the next step. Pi writes `hello.rs`, Codex copies it to `hey.rs` and changes Hello to Hey, and Antigravity signs off. Each one updates the same Status table, and the code, diff and sign-off land on one Artifacts card.
+Claude Code leads Pi, Codex and Antigravity by sending them instructions from outside their Group in GitSense Chat. Each tick in the Demo guide sends Claude the next step. Pi writes `hello.rs`, Codex copies it to `hey.rs` and changes Hello to Hey, and Antigravity signs off. Each one updates the same Status table, and one Artifacts card shows the code, diff and sign-off.
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="assets/readme-v2/hello-world-triggers-placeholder.png" alt="Video placeholder: ticking a box in the Demo guide fires a hook and mails Claude Code outside the Group." width="100%"><br><strong>Tick to trigger</strong><br>Each checked box fires a hook that sends Claude the next step in its own terminal.</td>
+    <td width="50%" valign="top"><img src="assets/readme-v2/hello-world-triggers-placeholder.png" alt="Video placeholder: ticking a box in the Demo guide runs a hook and mails Claude Code outside the Group." width="100%"><br><strong>Tick to trigger</strong><br>Checking a box runs a hook that sends Claude the next step in its own terminal.</td>
     <td width="50%" valign="top"><img src="assets/readme-v2/hello-world-handoff-placeholder.png" alt="Video placeholder: Pi writes hello.rs, Codex updates it, Antigravity signs off, and Zed opens the diff." width="100%"><br><strong>Chained handoffs</strong><br>Each agent updates the shared Status table and Artifacts card, with one-click diff review in Zed.</td>
   </tr>
 </table>
@@ -34,18 +34,18 @@ To set up your own guide, ask your agent to run `gsc sessions hooks --help`. It 
 
 Pi decides whether there's enough pizza. A program checks that both reviewers signed off on the same order.
 
-<img src="assets/readme-v2/pizza-click-placeholder.png" alt="Image placeholder: Pi's reply in its terminal, next to the same reply shown as buttons on its card in GitSense Chat." width="100%">
+<img src="assets/readme-v2/pizza-click-placeholder.png" alt="Image placeholder: Pi's reply in its terminal, next to the same reply shown as links on its card in GitSense Chat." width="100%">
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="assets/readme-v2/pizza-setup-placeholder.png" alt="Video placeholder for part 1: Pi's card on the home page next to the demo guide, with buttons to approve its plan and choose the party size." width="100%"><br><strong>Part 1: Set up</strong><br>Pi asks, you click, and Claude Code, Codex and Antigravity join from their own terminals.</td>
-    <td width="50%" valign="top"><img src="assets/readme-v2/pizza-data-placeholder.png" alt="Video placeholder for part 2: the restaurant options shown after Pi approves the order." width="100%"><br><strong>Part 2: Build the order</strong><br>You and Antigravity pick the pizzas, then Pi freezes the order for Claude Code and Codex to review.</td>
+    <td width="50%" valign="top"><img src="assets/readme-v2/pizza-setup-placeholder.png" alt="Video placeholder for part 1: Pi's card on the home page next to the demo guide, with links to approve its plan and choose the party size." width="100%"><br><strong>Part 1: Set up</strong><br>Pi creates the Group and asks, and you answer with a click.</td>
+    <td width="50%" valign="top"><img src="assets/readme-v2/pizza-data-placeholder.png" alt="Video placeholder for part 2: the restaurant options shown after Pi approves the order." width="100%"><br><strong>Part 2: Build the order</strong><br>Claude Code, Codex and Antigravity join. Antigravity picks the pizzas and you add them, then Claude Code and Codex review the order.</td>
   </tr>
 </table>
 
 *Demo preview. Recordings to come.*
 
-Each click on Pi's card lands as your own message, so it still counts as your approval. Restaurant options appear only if Pi approves the order.
+When you click a choice on Pi's card, GitSense Chat sends it as a message from you, so clicking Approve still counts as your approval. Restaurant options appear only if Pi approves the order.
 
 ## No lock-in. Pi is the proof.
 
@@ -86,13 +86,13 @@ In this demo, a [workflow](https://github.com/gitsense/workflows/blob/main/workf
 
 ## Workflows
 
-Skills teach an agent how to do a task. Workflows define how you, your agents and small programs work through it together: what choices people make, what scripts handle, and where the work waits for your approval.
+Skills teach an agent how to do a task. Workflows define how you, your agents and small programs work through it together: what choices people make, what scripts handle, and which steps need your approval.
 
 Workflows are optional. You can build and import your own local workflow when you want a repeatable setup. Workflow options include:
 
 - A card can hold a checklist or table without running a model. Ask for help on that card when you want an agent.
-- Clickable checkboxes and time-bounded action buttons that run local scripts and update the Group without waking an LLM.
-- Shared cards outside the chat scrollback, so saved notes, preferences and checklists survive context compaction and stay readable to your agents.
+- Clickable checkboxes and time-bounded action buttons that run local scripts and update the Group without calling a model.
+- Shared cards outside the chat scrollback, so your agents can still read saved notes, preferences and checklists after context compaction.
 - Preview-before-apply steps, frozen review states and notes panels agents leave alone unless you ask.
 
 The [GitSense Workflows](https://github.com/gitsense/workflows) repository includes starting points you can run or adapt, including [Conversation Workspace](https://github.com/gitsense/workflows/blob/main/conversation-workspace/README.md), [Agent Team](https://github.com/gitsense/workflows/blob/main/agent-team/README.md), [Distributed Agents](https://github.com/gitsense/workflows/blob/main/distributed-agents/README.md), [Intelligence Builder](https://github.com/gitsense/workflows/blob/main/intelligence-builder/README.md), [Session Assistant](https://github.com/gitsense/workflows/blob/main/session-assistant/lead-prompt.md) and [Workflow Builder](https://github.com/gitsense/workflows/blob/main/workflow-builder/README.md).
@@ -185,7 +185,7 @@ txcript continue <session-id> \
   --no-resume
 ```
 
-The session appears in GitSense Chat after Pi session sync picks it up. If you want later messages too, run the conversion again.
+The session appears in GitSense Chat after Pi session sync indexes it. If you want later messages too, run the conversion again.
 
 ## Security
 
