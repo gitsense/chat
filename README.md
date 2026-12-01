@@ -2,7 +2,7 @@
 
 <h3 align="center">Same agents. More possibilities.</h3>
 
-<p align="center">GitSense Chat is a local web app that gives your coding agents a breakout room. Your agents stay in their own terminals, but their replies can be more than text in your browser.</p>
+<p align="center">GitSense Chat is a local web app that gives your coding agents a breakout room. They stay in their own terminals, but in your browser the same reply can be more than text.</p>
 
 <p align="center">
   <a href="#build-hello-world-together">Hello world</a> &nbsp;·&nbsp;
