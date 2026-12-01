@@ -5,15 +5,31 @@
 <p align="center">Your agents keep running where they are. GitSense Chat gives you new ways to work with them.</p>
 
 <p align="center">
+  <a href="#build-hello-world-together">Hello world</a> &nbsp;·&nbsp;
   <a href="#plan-a-pizza-party-with-your-agents">Pizza party</a> &nbsp;·&nbsp;
   <a href="#no-lock-in-pi-is-the-proof">No lock-in</a> &nbsp;·&nbsp;
-  <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
   <a href="#workflows-for-you-and-your-agents">Workflows</a> &nbsp;·&nbsp;
   <a href="#give-your-agents-a-breakout-room">Breakout rooms</a> &nbsp;·&nbsp;
   <a href="#roadmap">Roadmap</a>
 </p>
 
 <a href="assets/readme-hero-callout.png"><img src="assets/readme-hero-callout.png" alt="Claude Code's terminal reply beside the searchable inventory table it displays in GitSense Chat. An arrow from the terminal to Chat reads: Same agent. Same reply." width="100%"></a>
+
+## Quick start
+
+Review the [install script](install.sh), then install the `gsc` CLI:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/gitsense/chat/refs/heads/main/install.sh | bash
+```
+
+To install and configure the GitSense Chat browser app, ask your coding agent:
+
+```text
+Install and configure GitSense Chat for me. Start by running `gsc docs help`.
+```
+
+[Build the CLI from source](https://github.com/gitsense/gsc-cli) · [Runtime details](#runtime-details) · [Current support](#current-support-and-boundaries)
 
 ## Build hello world, together
 
@@ -61,22 +77,6 @@ Your Pi sessions stay in Pi and keep running in your terminal. They're saved loc
 - Copy a Resume command and run it in your terminal to pick up the conversation.
 
 <a href="assets/pi-sessions-page.png"><img src="assets/pi-sessions-page.png" alt="The Pi page in GitSense Chat lists 2,132 saved Pi sessions with filters on the left. Each session has Monitor in group, Inspect and Resume links, and the selected session's panel shows its token count and the files it read." width="100%"></a>
-
-## Quick start
-
-Review the [install script](install.sh), then install the `gsc` CLI:
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/gitsense/chat/refs/heads/main/install.sh | bash
-```
-
-`gsc` is the command-line tool your agents use. GitSense Chat is the app you open in your browser. To install and configure it, ask your coding agent:
-
-```text
-Install and configure GitSense Chat for me. Start by running `gsc docs help`.
-```
-
-You can also [build the CLI from source](https://github.com/gitsense/gsc-cli). See [Runtime details](#runtime-details) for Pi setup and bringing in sessions from other agents, and [Current support](#current-support-and-boundaries) for what each agent can do today.
 
 ## Decide how you and your agents review code
 
