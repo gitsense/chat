@@ -19,7 +19,7 @@
 
 Every demo needs a hello world. Ours takes four coding agents and you, because the handoffs are the point.
 
-You set the pace. Each tick in the Demo guide runs a hook that sends Claude Code the next step, and Claude Code tells Pi, Codex or Antigravity what to do. Pi writes `hello.rs`, Codex copies it to `hey.rs` and changes Hello to Hey, and Antigravity signs off. Each agent updates the same Status table, and one Artifacts card shows the code, diff and sign-off.
+You set the pace. Each box you check in the demo's checklist sends Claude Code the next step, and Claude Code tells Pi, Codex or Antigravity what to do. Pi writes `hello.rs`, Codex copies it to `hey.rs` and changes Hello to Hey, and Antigravity signs off. Each agent updates the same Status table, and one Artifacts card shows the code, diff and sign-off.
 
 <table>
   <tr>
