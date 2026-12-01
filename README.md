@@ -74,7 +74,7 @@ When you click a choice on Pi's card, GitSense Chat sends it as a message from y
 
 Reviewing code with your agent is nothing new. After it replies, though, you're often scrolling back to find a comment, opening the diff to check it, or explaining the change again to get another opinion.
 
-[Git Review](https://github.com/gitsense/workflows/blob/main/git-review/README.md) is a GitSense Chat workflow that keeps your agents' findings organized by file. You can read them beside the diff, bring in another reviewer when you want one, and decide what still needs attention. Try it in your coding agent's terminal:
+[Git Review](https://github.com/gitsense/workflows/blob/main/git-review/README.md) is a GitSense Chat workflow you can adapt. It keeps your agents' findings together by file so you can check them against the diff. Bring in another reviewer when you want a second opinion. Try it in your coding agent's terminal:
 
 ```text
 Run `gsc workflows help`, then start a Git Review workflow for my latest commit. I'll bring in other reviewers as we go.
@@ -149,11 +149,11 @@ In this Group, each agent has its own card. Choose how you want to see them:
 
 ## Define how you work with your agents
 
-A skill can teach an agent how to review a change. A GitSense Chat workflow lets you decide how the review runs: who checks the code, where their findings go, and what counts as reviewed.
+A skill can teach an agent how to review a change. A workflow defines how you and your agents work together. In a code review, that means deciding who checks the code, where their findings go, and what counts as reviewed.
 
 In the pizza demo, asking for reviews freezes the order so Claude Code and Codex see the same pizzas. Pi can't approve it until both have responded. Git Review uses a different rule: your agents can finish their checks, but a file is marked reviewed only when you ask.
 
-You can build and import your own workflow, too. Decide what a script can check, when you want an agent's judgment, and which decisions you want to keep for yourself. Start with one of the [GitSense workflows](https://github.com/gitsense/workflows) or ask your agent to run `gsc workflows help`.
+You can adapt one of the [GitSense workflows](https://github.com/gitsense/workflows) or ask your agent to help you build one of your own. To get started, ask your agent to run `gsc workflows help` and describe what a script should check, when you want an agent's judgment, and which decisions you want to keep for yourself.
 
 ## Runtime details
 
