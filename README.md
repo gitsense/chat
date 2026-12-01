@@ -36,7 +36,7 @@ To set up your own guide, ask your agent to run `gsc sessions hooks --help`. It 
 
 Yes, a pizza party. You already know what goes into an order, so it's easy to see which rules a program should check.
 
-Antigravity picks the pizzas, and you can change them before you add them to the order. Pi decides whether there's enough pizza, and it can't approve until Claude Code and Codex have both signed off. Asking for their reviews freezes the order, so everyone judges the same pizzas. Restaurant options appear only after Pi approves.
+Antigravity picks the pizzas, and you can change them before you add them to the order. Pi decides whether there's enough pizza, and it can't approve until Claude Code and Codex have both reviewed the order. Asking for their reviews freezes the order, so everyone judges the same pizzas. Restaurant options appear only after Pi approves.
 
 <img src="assets/readme-v2/pizza-click-placeholder.png" alt="Image placeholder: Pi's reply in its terminal, next to the same reply shown as links on its card in GitSense Chat." width="100%">
 
@@ -78,9 +78,28 @@ Install and configure GitSense Chat for me. Start by running `gsc docs help`.
 
 You can also [build the CLI from source](https://github.com/gitsense/gsc-cli). See [Runtime details](#runtime-details) for Pi setup and bringing in sessions from other agents, and [Current support](#current-support-and-boundaries) for what each agent can do today.
 
-## Workflows for you and your agents
+## Give yourself a new way to review code with your agents
 
 Skills teach an agent how to do a task. Workflows define how you, your agents and small programs work through it together: what choices people make, what scripts handle, and which steps need your approval.
+
+### Git Review (in development)
+
+There's only so much you can track in a scrolling terminal or a thread of inline PR comments. With [Git Review](https://github.com/gitsense/workflows/blob/main/git-review/README.md), your agents organize their findings by file on a board you control while you keep talking in your terminal:
+
+- Each repository starts with a numbered `Changes` table and a `Review Status` card that updates as agents finish, with no file viewers open up front.
+- Click **Diff** for a read-only patch, or paste a file's **Load request** into your coordinator's terminal for the full review record without digging through logs.
+- Build a review team across harnesses and bring in another agent on a specific file when you need another opinion; each writes findings privately so you compare viewpoints beside the diff.
+- Keep your own `Review Notes` card separate in `Your Notes`, and set review marks (`✓`, `x`, `-`) only when you ask (clearing automatically if the code changes).
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><img src="assets/readme-v2/git-review-changes-placeholder.png" alt="Image placeholder: Changes table per repository with file numbers and Review Status verdicts." width="100%"><br><strong>Track the review</strong><br>Each file gets a number, and `Review Status` updates as agents finish.</td>
+    <td width="33%" valign="top"><img src="assets/readme-v2/git-review-board-placeholder.png" alt="Image placeholder: Diff and file summary loaded on demand beside Review Notes." width="100%"><br><strong>Pull up what you need</strong><br>Click **Diff** for a patch, or paste a **Load request** into your terminal for the full record.</td>
+    <td width="33%" valign="top"><img src="assets/readme-v2/git-review-viewpoints-placeholder.png" alt="Image placeholder: Private reviewer findings shown side by side beside the diff." width="100%"><br><strong>Add another opinion</strong><br>Bring in another agent on a specific file and compare findings beside the diff.</td>
+  </tr>
+</table>
+
+### Workflows for you and your agents
 
 Workflows are optional. You can build and import your own local workflow whenever you want a repeatable setup:
 
@@ -88,23 +107,6 @@ Workflows are optional. You can build and import your own local workflow wheneve
 - Clickable checkboxes and time-bounded action buttons that run local scripts and update the Group without calling a model.
 - Shared cards outside the chat scrollback, so your agents can still read saved notes, preferences and checklists after context compaction.
 - Preview-before-apply steps, frozen review states and notes panels agents leave alone unless you ask.
-
-### Git Review (in development)
-
-Subagents in a terminal hide their work behind a single summary, and PR bots scatter inline comments after you push. [Git Review](https://github.com/gitsense/workflows/blob/main/git-review/README.md) is one example of what you can build when you design the workspace around how you want to review code while keeping the conversation in your terminal:
-
-- **Control what loads up front:** instead of dumping every diff into context, the board opens with a `Changes` table per repository and notes cards, with no file viewers open until you click **Diff** or ask your agent to load a file.
-- **Set the approval gates:** your agent proposes which repositories and files to include, and you approve the board before it creates it. Only your explicit request sets a review mark (`✓`, `x`, `-`), and a new version of a file clears old marks automatically.
-- **Keep reviewer work structured and private:** you can bring in other agents (such as one focused on security and another on edge cases), each given a narrow task file so it writes findings privately for you to show beside the diff.
-- **Separate your notes from agent output:** a `Review Notes` card in your `Your Notes` panel stays yours unless you ask an agent to read it.
-
-<table>
-  <tr>
-    <td width="33%" valign="top"><img src="assets/readme-v2/git-review-changes-placeholder.png" alt="Image placeholder: Changes table per repository with review marks and stale detection." width="100%"><br><strong>Start with Changes</strong><br>One `Changes` table per repo, with no file viewers open up front.</td>
-    <td width="33%" valign="top"><img src="assets/readme-v2/git-review-board-placeholder.png" alt="Image placeholder: Diff and file summary loaded on demand beside Review Notes." width="100%"><br><strong>Load on demand</strong><br>Open a read-only patch or file summary when you ask, beside `Review Notes`.</td>
-    <td width="33%" valign="top"><img src="assets/readme-v2/git-review-viewpoints-placeholder.png" alt="Image placeholder: Private reviewer findings shown side by side beside the diff." width="100%"><br><strong>Compare viewpoints</strong><br>Show selected findings from multiple agents side by side beside the diff.</td>
-  </tr>
-</table>
 
 The [GitSense Workflows](https://github.com/gitsense/workflows) repository also includes [Conversation Workspace](https://github.com/gitsense/workflows/blob/main/conversation-workspace/README.md), [Agent Team](https://github.com/gitsense/workflows/blob/main/agent-team/README.md), [Distributed Agents](https://github.com/gitsense/workflows/blob/main/distributed-agents/README.md), [Intelligence Builder](https://github.com/gitsense/workflows/blob/main/intelligence-builder/README.md), [Session Assistant](https://github.com/gitsense/workflows/blob/main/session-assistant/lead-prompt.md) and [Workflow Builder](https://github.com/gitsense/workflows/blob/main/workflow-builder/README.md).
 
