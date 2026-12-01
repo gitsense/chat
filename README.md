@@ -2,7 +2,7 @@
 
 <h3 align="center">Same agents. More possibilities.</h3>
 
-<p align="center">GitSense Chat is a local web app that gives your coding agents a breakout room. They stay in their own terminals while you follow their replies, share instructions, and compare their work in your browser.</p>
+<p align="center">GitSense Chat is a local web app that gives your coding agents a breakout room. Your agents stay in their own terminals, but their replies can be more than text in your browser.</p>
 
 <p align="center">
   <a href="#build-hello-world-together">Hello world</a> &nbsp;·&nbsp;
@@ -15,6 +15,8 @@
 </p>
 
 <a href="assets/readme-hero-callout.png"><img src="assets/readme-hero-callout.png" alt="Claude Code's terminal reply beside the searchable inventory table it displays in GitSense Chat. An arrow from the terminal to Chat reads: Same agent. Same reply." width="100%"></a>
+
+*Claude Code's reply points to an inventory file. In GitSense Chat, you can search it. Same agent, same reply.*
 
 ## Quick start
 
