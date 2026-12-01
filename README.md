@@ -7,9 +7,10 @@
 <p align="center">
   <a href="#build-hello-world-together">Hello world</a> &nbsp;·&nbsp;
   <a href="#plan-a-pizza-party-with-your-agents">Pizza party</a> &nbsp;·&nbsp;
+  <a href="#beyond-review-this-code">Git Review</a> &nbsp;·&nbsp;
   <a href="#no-lock-in-pi-is-the-proof">No lock-in</a> &nbsp;·&nbsp;
-  <a href="#workflows-for-you-and-your-agents">Workflows</a> &nbsp;·&nbsp;
   <a href="#give-your-agents-a-breakout-room">Breakout rooms</a> &nbsp;·&nbsp;
+  <a href="#define-how-you-work-with-your-agents">Workflows</a> &nbsp;·&nbsp;
   <a href="#roadmap">Roadmap</a>
 </p>
 
@@ -69,6 +70,22 @@ When you click a choice on Pi's card, GitSense Chat sends it as a message from y
 
 *Demo preview. Recordings to come.*
 
+## Beyond "review this code"
+
+Reviewing code with your agent is nothing new. After it replies, though, you're often scrolling back to find a comment, opening the diff to check it, or explaining the change again to get another opinion.
+
+[Git Review](https://github.com/gitsense/workflows/blob/main/git-review/README.md) is a GitSense Chat workflow that keeps your agents' findings organized by file. You can read them beside the diff, bring in another reviewer when you want one, and decide what still needs attention. Try it in your coding agent's terminal:
+
+```text
+Run `gsc workflows help`, then start a Git Review workflow for my latest commit. I'll bring in other reviewers as we go.
+```
+
+In the demo, you keep talking to Claude Code in its terminal while you use the board to check what the reviewers found.
+
+<img src="assets/readme-v2/git-review-video-placeholder.png" alt="Git Review demo video placeholder." width="100%">
+
+*Git Review is in development. Video coming soon.*
+
 ## No lock-in. Pi is the proof.
 
 Your Pi sessions stay in Pi and keep running in your terminal. They're saved locally, so you can resume them without opening GitSense Chat. In GitSense Chat, you can:
@@ -93,27 +110,6 @@ Select a session and open Inspect to see which files Pi read, check a failed too
 </table>
 
 We'd like to make other agents' sessions as easy to find, inspect and resume as Pi's, where those tools support it.
-
-## Decide how you and your agents review code
-
-Code review is one example of what you can do with GitSense Chat workflows. A skill can teach an agent what to look for in a diff. With a workflow, you decide how the team reviews the change.
-
-### Git Review (in development)
-
-In the [Git Review](https://github.com/gitsense/workflows/blob/main/git-review/README.md) demo, Pi and Codex review the same change from their own terminals. When one file needs a closer look, you bring in Antigravity to check just that file. You can compare all three agents' findings for that file on the review board.
-
-<img src="assets/readme-v2/git-review-video-placeholder.png" alt="Git Review demo video coming soon." width="100%">
-
-### Workflows for you and your agents
-
-Workflows are optional. You can build and import your own local workflow whenever you want a repeatable setup:
-
-- A card can hold a checklist or table without running a model. Ask for help on that card when you want an agent.
-- Clickable checkboxes and time-bounded action buttons that run local scripts and update the Group without calling a model.
-- Shared cards outside the chat scrollback, so your agents can still read saved notes, preferences and checklists after context compaction.
-- Preview-before-apply steps, frozen review states and notes panels agents leave alone unless you ask.
-
-The [GitSense Workflows](https://github.com/gitsense/workflows) repository also includes [Conversation Workspace](https://github.com/gitsense/workflows/blob/main/conversation-workspace/README.md), [Agent Team](https://github.com/gitsense/workflows/blob/main/agent-team/README.md), [Distributed Agents](https://github.com/gitsense/workflows/blob/main/distributed-agents/README.md), [Intelligence Builder](https://github.com/gitsense/workflows/blob/main/intelligence-builder/README.md), [Session Assistant](https://github.com/gitsense/workflows/blob/main/session-assistant/lead-prompt.md) and [Workflow Builder](https://github.com/gitsense/workflows/blob/main/workflow-builder/README.md).
 
 ## Give your agents a breakout room
 
@@ -150,6 +146,14 @@ In this Group, each agent has its own card. Choose how you want to see them:
     <td width="33%" valign="top"><a href="assets/beyond-tabs-and-panes-tiles.png"><img src="assets/beyond-tabs-and-panes-tiles.png" alt="Tiles view showing all four agent cards in a two-by-two grid." width="100%"></a><br><strong>Tiles</strong><br>See every card at once, here in a two-by-two grid.</td>
   </tr>
 </table>
+
+## Define how you work with your agents
+
+A skill can teach an agent how to review a change. A GitSense Chat workflow lets you decide how the review runs: who checks the code, where their findings go, and what counts as reviewed.
+
+In the pizza demo, asking for reviews freezes the order so Claude Code and Codex see the same pizzas. Pi can't approve it until both have responded. Git Review uses a different rule: your agents can finish their checks, but a file is marked reviewed only when you ask.
+
+You can build and import your own workflow, too. Decide what a script can check, when you want an agent's judgment, and which decisions you want to keep for yourself. Start with one of the [GitSense workflows](https://github.com/gitsense/workflows) or ask your agent to run `gsc workflows help`.
 
 ## Runtime details
 
