@@ -93,7 +93,7 @@ There's only so much you can track in a scrolling terminal or a thread of inline
 
 <table>
   <tr>
-    <td width="33%" valign="top"><img src="assets/readme-v2/git-review-changes-placeholder.png" alt="Image placeholder: Changes table per repository with file numbers and Review Status verdicts." width="100%"><br><strong>Track the review</strong><br>Each file gets a number, and `Review Status` updates as agents finish.</td>
+    <td width="33%" valign="top"><img src="assets/readme-v2/git-review-changes-placeholder.png" alt="Image placeholder: Changes table per repository with file numbers and Review Status updates." width="100%"><br><strong>Track the review</strong><br>Each file gets a number, and `Review Status` updates as agents finish.</td>
     <td width="33%" valign="top"><img src="assets/readme-v2/git-review-board-placeholder.png" alt="Image placeholder: Diff and file summary loaded on demand beside Review Notes." width="100%"><br><strong>Pull up what you need</strong><br>Click **Diff** for a patch, or paste a **Load request** into your terminal for the full record.</td>
     <td width="33%" valign="top"><img src="assets/readme-v2/git-review-viewpoints-placeholder.png" alt="Image placeholder: Private reviewer findings shown side by side beside the diff." width="100%"><br><strong>Add another opinion</strong><br>Bring in another agent on a specific file and compare findings beside the diff.</td>
   </tr>
