@@ -17,9 +17,9 @@
 
 ## Build hello world, together
 
-Every demo needs a hello world. Ours takes four coding agents, because the handoffs are the point.
+Every demo needs a hello world. Ours takes four coding agents and you, because the handoffs are the point.
 
-Claude Code leads Pi, Codex and Antigravity by sending them instructions from outside their Group in GitSense Chat. Each tick in the Demo guide sends Claude the next step. Pi writes `hello.rs`, Codex copies it to `hey.rs` and changes Hello to Hey, and Antigravity signs off. Each one updates the same Status table, and one Artifacts card shows the code, diff and sign-off.
+You set the pace. Each tick in the Demo guide runs a hook that sends Claude Code the next step, and Claude Code tells Pi, Codex or Antigravity what to do. Pi writes `hello.rs`, Codex copies it to `hey.rs` and changes Hello to Hey, and Antigravity signs off. Each agent updates the same Status table, and one Artifacts card shows the code, diff and sign-off.
 
 <table>
   <tr>
