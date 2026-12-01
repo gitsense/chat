@@ -2,6 +2,8 @@
 
 <h3 align="center">Same agents. More possibilities.</h3>
 
+<p align="center">Your agents keep running where they are. GitSense Chat gives you new ways to work with them.</p>
+
 <p align="center">
   <a href="#no-lock-in-pi-is-the-proof">Pi sessions</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
@@ -10,8 +12,6 @@
   <a href="#try-it-with-your-own-agents">Try it</a> &nbsp;·&nbsp;
   <a href="#current-support-and-boundaries">What works today</a>
 </p>
-
-<p align="center">Your agents keep running where they are. GitSense Chat gives you new ways to work with them.</p>
 
 <a href="assets/readme-hero-callout.png"><img src="assets/readme-hero-callout.png" alt="Claude Code's terminal reply beside the searchable inventory table it displays in GitSense Chat. An arrow from the terminal to Chat reads: Same agent. Same reply." width="100%"></a>
 
