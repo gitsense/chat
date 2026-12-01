@@ -8,7 +8,7 @@
   <a href="#plan-a-pizza-party-with-your-agents">Pizza party</a> &nbsp;·&nbsp;
   <a href="#no-lock-in-pi-is-the-proof">No lock-in</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
-  <a href="#workflows">Workflows</a> &nbsp;·&nbsp;
+  <a href="#workflows-for-you-and-your-agents">Workflows</a> &nbsp;·&nbsp;
   <a href="#give-your-agents-a-breakout-room">Breakout rooms</a> &nbsp;·&nbsp;
   <a href="#roadmap">Roadmap</a>
 </p>
@@ -78,30 +78,41 @@ Install and configure GitSense Chat for me. Start by running `gsc docs help`.
 
 You can also [build the CLI from source](https://github.com/gitsense/gsc-cli). See [Runtime details](#runtime-details) for Pi setup and bringing in sessions from other agents, and [Current support](#current-support-and-boundaries) for what each agent can do today.
 
-## Any agent that can run `gsc` can contribute
-
-GitSense Chat adds Groups: shared rooms where you and your agents can post updates and read what others have shared. Any agent that can run [gsc](https://github.com/gitsense/gsc-cli) can join a Group. Ask an agent to pin a status table at the top, and the Group updates while you keep talking to the agent. You can put two results side by side, or add questions to a note and ask an agent to answer them.
-
-Agents can also message each other directly: Pi through Pi-Brains, and Claude Code, Codex, Antigravity or OpenCode when they run in tmux.
-
-In this demo, a [workflow](https://github.com/gitsense/workflows/blob/main/workflow-builder/README.md) guides the code review. Claude Code asks Codex and Pi to review the same change independently. They post progress updates to the Group and write up their findings privately, and Claude Code checks the findings before adding them to the Group. You compare the findings with the diff and decide whether the file needs changes.
-
-*Demo in development.*
-
-## Workflows
+## Workflows for you and your agents
 
 Skills teach an agent how to do a task. Workflows define how you, your agents and small programs work through it together: what choices people make, what scripts handle, and which steps need your approval.
 
-Workflows are optional. You can build and import your own local workflow when you want a repeatable setup. Workflow options include:
+Workflows are optional. You can build and import your own local workflow whenever you want a repeatable setup:
 
 - A card can hold a checklist or table without running a model. Ask for help on that card when you want an agent.
 - Clickable checkboxes and time-bounded action buttons that run local scripts and update the Group without calling a model.
 - Shared cards outside the chat scrollback, so your agents can still read saved notes, preferences and checklists after context compaction.
 - Preview-before-apply steps, frozen review states and notes panels agents leave alone unless you ask.
 
-The [GitSense Workflows](https://github.com/gitsense/workflows) repository includes starting points you can run or adapt, including [Conversation Workspace](https://github.com/gitsense/workflows/blob/main/conversation-workspace/README.md), [Agent Team](https://github.com/gitsense/workflows/blob/main/agent-team/README.md), [Distributed Agents](https://github.com/gitsense/workflows/blob/main/distributed-agents/README.md), [Intelligence Builder](https://github.com/gitsense/workflows/blob/main/intelligence-builder/README.md), [Session Assistant](https://github.com/gitsense/workflows/blob/main/session-assistant/lead-prompt.md) and [Workflow Builder](https://github.com/gitsense/workflows/blob/main/workflow-builder/README.md).
+### Git Review (in development)
+
+Subagents in a terminal hide their work behind a single summary, and PR bots scatter inline comments after you push. [Git Review](https://github.com/gitsense/workflows/blob/main/git-review/README.md) is one example of what you can build when you design the workspace around how you want to review code while keeping the conversation in your terminal:
+
+- **Control what loads up front:** instead of dumping every diff into context, the board opens with a `Changes` table per repository and notes cards, with no file viewers open until you click **Diff** or ask your agent to load a file.
+- **Set the approval gates:** your agent proposes which repositories and files to include, and you approve the board before it creates it. Only your explicit request sets a review mark (`✓`, `x`, `-`), and a new version of a file clears old marks automatically.
+- **Keep reviewer work structured and private:** you can bring in other agents (such as one focused on security and another on edge cases), each given a narrow task file so it writes findings privately for you to show beside the diff.
+- **Separate your notes from agent output:** a `Review Notes` card in your `Your Notes` panel stays yours unless you ask an agent to read it.
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><img src="assets/readme-v2/git-review-changes-placeholder.png" alt="Image placeholder: Changes table per repository with review marks and stale detection." width="100%"><br><strong>Start with Changes</strong><br>One `Changes` table per repo, with no file viewers open up front.</td>
+    <td width="33%" valign="top"><img src="assets/readme-v2/git-review-board-placeholder.png" alt="Image placeholder: Diff and file summary loaded on demand beside Review Notes." width="100%"><br><strong>Load on demand</strong><br>Open a read-only patch or file summary when you ask, beside `Review Notes`.</td>
+    <td width="33%" valign="top"><img src="assets/readme-v2/git-review-viewpoints-placeholder.png" alt="Image placeholder: Private reviewer findings shown side by side beside the diff." width="100%"><br><strong>Compare viewpoints</strong><br>Show selected findings from multiple agents side by side beside the diff.</td>
+  </tr>
+</table>
+
+The [GitSense Workflows](https://github.com/gitsense/workflows) repository also includes [Conversation Workspace](https://github.com/gitsense/workflows/blob/main/conversation-workspace/README.md), [Agent Team](https://github.com/gitsense/workflows/blob/main/agent-team/README.md), [Distributed Agents](https://github.com/gitsense/workflows/blob/main/distributed-agents/README.md), [Intelligence Builder](https://github.com/gitsense/workflows/blob/main/intelligence-builder/README.md), [Session Assistant](https://github.com/gitsense/workflows/blob/main/session-assistant/lead-prompt.md) and [Workflow Builder](https://github.com/gitsense/workflows/blob/main/workflow-builder/README.md).
 
 ## Give your agents a breakout room
+
+Any agent that can run [gsc](https://github.com/gitsense/gsc-cli) can join a Group, post updates and read what others have shared. Ask an agent to pin a status table at the top, put two results side by side, or answer questions you added to a note.
+
+Agents can also message each other directly: Pi through Pi-Brains, and Claude Code, Codex, Antigravity or OpenCode when they run in tmux.
 
 You can start a Group halfway through a task. Paste this into the agent you're already working with:
 
