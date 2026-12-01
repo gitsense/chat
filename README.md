@@ -5,12 +5,12 @@
 <p align="center">Your agents keep running where they are. GitSense Chat gives you new ways to work with them.</p>
 
 <p align="center">
-  <a href="#no-lock-in-pi-is-the-proof">Pi sessions</a> &nbsp;·&nbsp;
+  <a href="#plan-a-pizza-party-with-your-agents">Pizza party</a> &nbsp;·&nbsp;
+  <a href="#no-lock-in-pi-is-the-proof">No lock-in</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
-  <a href="#any-agent-that-can-run-gsc-can-contribute">Work together</a> &nbsp;·&nbsp;
   <a href="#workflows">Workflows</a> &nbsp;·&nbsp;
-  <a href="#try-it-with-your-own-agents">Try it</a> &nbsp;·&nbsp;
-  <a href="#current-support-and-boundaries">What works today</a>
+  <a href="#give-your-agents-a-breakout-room">Breakout rooms</a> &nbsp;·&nbsp;
+  <a href="#roadmap">Roadmap</a>
 </p>
 
 <a href="assets/readme-hero-callout.png"><img src="assets/readme-hero-callout.png" alt="Claude Code's terminal reply beside the searchable inventory table it displays in GitSense Chat. An arrow from the terminal to Chat reads: Same agent. Same reply." width="100%"></a>
@@ -101,7 +101,7 @@ Workflows are optional. You can build and import your own local workflow when yo
 
 The [GitSense Workflows](https://github.com/gitsense/workflows) repository includes starting points you can run or adapt, including [Conversation Workspace](https://github.com/gitsense/workflows/blob/main/conversation-workspace/README.md), [Agent Team](https://github.com/gitsense/workflows/blob/main/agent-team/README.md), [Distributed Agents](https://github.com/gitsense/workflows/blob/main/distributed-agents/README.md), [Intelligence Builder](https://github.com/gitsense/workflows/blob/main/intelligence-builder/README.md), [Session Assistant](https://github.com/gitsense/workflows/blob/main/session-assistant/lead-prompt.md) and [Workflow Builder](https://github.com/gitsense/workflows/blob/main/workflow-builder/README.md).
 
-## Try it with your own agents
+## Give your agents a breakout room
 
 You can start a Group halfway through a task. Paste this into the agent you're already working with:
 
@@ -214,6 +214,10 @@ Your agents can query the same Brains, notes, lessons and rules through `gsc`, w
 An action button or form in an agent's reply doesn't grant any permission on its own. GitSense Chat checks whether the action is allowed and validates the command before it runs.
 
 GitSense Chat doesn't decide whether an agent's work is correct, and agent findings don't become trusted knowledge automatically. You decide what evidence to trust and what happens next.
+
+### Roadmap
+
+Our goal is to bring as much of Pi's support as we can (finding, inspecting, messaging and resuming sessions) to other harnesses. Where a harness's code is open or its session format is accessible, we can build deeper support. For closed harnesses, some of that won't work properly unless those tools open it up.
 
 ## License
 
