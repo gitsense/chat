@@ -78,6 +78,20 @@ Your Pi sessions stay in Pi and keep running in your terminal. They're saved loc
 
 <a href="assets/pi-sessions-page.png"><img src="assets/pi-sessions-page.png" alt="The Pi page in GitSense Chat lists 2,132 saved Pi sessions with filters on the left. Each session has Monitor in group, Inspect and Resume links, and the selected session's panel shows its token count and the files it read." width="100%"></a>
 
+### Inspect your Pi sessions
+
+Select a session and open Inspect to see which files Pi read, check a failed tool call, or search its history.
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="assets/pi-session-files.png"><img src="assets/pi-session-files.png" alt="A Pi session's Files tab filtered by setup, showing 4 of 50 files. setup-operations is expanded to list three reads and three edits, each with how long ago it happened." width="100%"></a><br><strong>Files</strong><br>Filter by a file name to see each read and edit the session made to it, and when.</td>
+    <td width="33%" valign="top"><a href="assets/pi-session-error.png"><img src="assets/pi-session-error.png" alt="A Pi session's tool calls marked success or error. A failed npm exec call is expanded to show its command, with Command and Result tabs and a Copy button." width="100%"></a><br><strong>Errors</strong><br>See which tool calls failed. Open one to review its command and result, and copy either one.</td>
+    <td width="33%" valign="top"><a href="assets/pi-session-search.png"><img src="assets/pi-session-search.png" alt="A Pi session's Search tab with inbox.go entered and the type set to Tool calls, showing 4 results next to the matching tool call in the session." width="100%"></a><br><strong>Search</strong><br>Search the session for text, such as inbox.go, and narrow the results to tool calls.</td>
+  </tr>
+</table>
+
+We'd like to make other agents' sessions as easy to find, inspect and resume as Pi's, where those tools support it.
+
 ## Decide how you and your agents review code
 
 Code review is one example of what you can do with GitSense Chat workflows. A skill can teach an agent what to look for in a diff. With a workflow, you decide how the team reviews the change.
@@ -146,20 +160,6 @@ pi install npm:@gitsense/pi-brains
 ```
 
 Start Pi in a workspace and run `/brains`. Pi-Brains adds messaging, checkpoints and live session status.
-
-### Inspect your Pi sessions
-
-Select a session on the Pi page to see its token count and the files it read.
-
-<table>
-  <tr>
-    <td width="33%" valign="top"><a href="assets/pi-session-files.png"><img src="assets/pi-session-files.png" alt="A Pi session's Files tab filtered by setup, showing 4 of 50 files. setup-operations is expanded to list three reads and three edits, each with how long ago it happened." width="100%"></a><br><strong>Files</strong><br>Filter by a file name to see each read and edit the session made to it, and when.</td>
-    <td width="33%" valign="top"><a href="assets/pi-session-error.png"><img src="assets/pi-session-error.png" alt="A Pi session's tool calls marked success or error. A failed npm exec call is expanded to show its command, with Command and Result tabs and a Copy button." width="100%"></a><br><strong>Errors</strong><br>See which tool calls failed. Open one to review its command and result, and copy either one.</td>
-    <td width="33%" valign="top"><a href="assets/pi-session-search.png"><img src="assets/pi-session-search.png" alt="A Pi session's Search tab with inbox.go entered and the type set to Tool calls, showing 4 results next to the matching tool call in the session." width="100%"></a><br><strong>Search</strong><br>Search the session for text, such as inbox.go, and narrow the results to tool calls.</td>
-  </tr>
-</table>
-
-We'd like to make other agents' sessions as easy to find, inspect and resume as Pi's, where those tools support it.
 
 ### Mirror sessions from other agents
 
