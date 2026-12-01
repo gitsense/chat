@@ -78,26 +78,15 @@ Install and configure GitSense Chat for me. Start by running `gsc docs help`.
 
 You can also [build the CLI from source](https://github.com/gitsense/gsc-cli). See [Runtime details](#runtime-details) for Pi setup and bringing in sessions from other agents, and [Current support](#current-support-and-boundaries) for what each agent can do today.
 
-## Give yourself a new way to review code with your agents
+## Decide how you and your agents review code
 
-Skills teach an agent how to do a task. Workflows define how you, your agents and small programs work through it together: what choices people make, what scripts handle, and which steps need your approval.
+Code review is one example of what you can do with GitSense Chat workflows. A skill can teach an agent what to look for in a diff. With a workflow, you decide how the team reviews the change.
 
 ### Git Review (in development)
 
-There's only so much you can track in a scrolling terminal or a thread of inline PR comments. With [Git Review](https://github.com/gitsense/workflows/blob/main/git-review/README.md), your agents organize their findings by file on a board you control while you keep talking in your terminal:
+In the [Git Review](https://github.com/gitsense/workflows/blob/main/git-review/README.md) demo, Pi and Codex review the same change from their own terminals. When one file needs a closer look, you bring in Antigravity to check just that file. You can compare all three agents' findings for that file on the review board.
 
-- Each repository starts with a numbered `Changes` table and a `Review Status` card that updates as agents finish, with no file viewers open up front.
-- Click **Diff** for a read-only patch, or paste a file's **Load request** into your coordinator's terminal for the full review record without digging through logs.
-- Build a review team across harnesses and bring in another agent on a specific file when you need another opinion; each writes findings privately so you compare viewpoints beside the diff.
-- Keep your own `Review Notes` card separate in `Your Notes`, and set review marks (`✓`, `x`, `-`) only when you ask (clearing automatically if the code changes).
-
-<table>
-  <tr>
-    <td width="33%" valign="top"><img src="assets/readme-v2/git-review-changes-placeholder.png" alt="Image placeholder: Changes table per repository with file numbers and Review Status updates." width="100%"><br><strong>Track the review</strong><br>Each file gets a number, and `Review Status` updates as agents finish.</td>
-    <td width="33%" valign="top"><img src="assets/readme-v2/git-review-board-placeholder.png" alt="Image placeholder: Diff and file summary loaded on demand beside Review Notes." width="100%"><br><strong>Pull up what you need</strong><br>Click **Diff** for a patch, or paste a **Load request** into your terminal for the full record.</td>
-    <td width="33%" valign="top"><img src="assets/readme-v2/git-review-viewpoints-placeholder.png" alt="Image placeholder: Private reviewer findings shown side by side beside the diff." width="100%"><br><strong>Add another opinion</strong><br>Bring in another agent on a specific file and compare findings beside the diff.</td>
-  </tr>
-</table>
+<img src="assets/readme-v2/git-review-video-placeholder.png" alt="Git Review demo video coming soon." width="100%">
 
 ### Workflows for you and your agents
 
