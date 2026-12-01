@@ -23,7 +23,9 @@ ARG GSC_CLI_REPO=https://github.com/gitsense/gsc-cli.git
 WORKDIR /src
 
 # Clone the repository
-RUN git clone --depth 1 --branch ${GSC_CLI_VERSION} ${GSC_CLI_REPO} .
+RUN git clone --depth 1 --branch "${GSC_CLI_VERSION}" "${GSC_CLI_REPO}" .
+ARG GSC_CLI_COMMIT
+RUN test -z "$GSC_CLI_COMMIT" || test "$(git rev-parse HEAD)" = "$GSC_CLI_COMMIT"
 
 # Compile for multiple targets
 # Output filenames include OS and Arch for easy identification
@@ -34,6 +36,7 @@ RUN COMMIT=$(git rev-parse HEAD) && \
       -X github.com/gitsense/gsc-cli/internal/version.GitCommit=${COMMIT} \
       -X github.com/gitsense/gsc-cli/internal/version.BuildTime=${BUILD_TIME}" && \
     GOOS=linux   GOARCH=amd64 go build -ldflags="${LD_FLAGS}" -o gsc-linux-amd64       ./cmd/gsc && \
+    GOOS=linux   GOARCH=arm64 go build -ldflags="${LD_FLAGS}" -o gsc-linux-arm64       ./cmd/gsc && \
     GOOS=darwin  GOARCH=amd64 go build -ldflags="${LD_FLAGS}" -o gsc-darwin-amd64      ./cmd/gsc && \
     GOOS=darwin  GOARCH=arm64 go build -ldflags="${LD_FLAGS}" -o gsc-darwin-arm64      ./cmd/gsc && \
     GOOS=windows GOARCH=amd64 go build -ldflags="${LD_FLAGS}" -o gsc-windows-amd64.exe ./cmd/gsc
@@ -100,12 +103,14 @@ COPY --from=build /gsc-docker-app/base-state ./base-state
 # We place them in a 'dist' folder so the app can serve them or the host can pull them.
 RUN mkdir -p /gsc-docker-app/bin/dist
 COPY --from=gsc-cli-builder /src/gsc-linux-amd64 /gsc-docker-app/bin/dist/
+COPY --from=gsc-cli-builder /src/gsc-linux-arm64 /gsc-docker-app/bin/dist/
 COPY --from=gsc-cli-builder /src/gsc-darwin-amd64 /gsc-docker-app/bin/dist/
 COPY --from=gsc-cli-builder /src/gsc-darwin-arm64 /gsc-docker-app/bin/dist/
 COPY --from=gsc-cli-builder /src/gsc-windows-amd64.exe /gsc-docker-app/bin/dist/
 
 # Copy the Linux binary to the main bin directory for execution and PATH availability
-COPY --from=gsc-cli-builder /src/gsc-linux-amd64 /gsc-docker-app/bin/gsc
+ARG TARGETARCH
+COPY --from=gsc-cli-builder /src/gsc-linux-${TARGETARCH} /gsc-docker-app/bin/gsc
 
 RUN addgroup -g 1001 -S gitsense && \
     adduser -S -u 1001 -G gitsense gitsense
@@ -120,4 +125,4 @@ VOLUME ["/gsc-docker-app/data", "/gsc-docker-app/repos"]
 EXPOSE 3357
 
 ENTRYPOINT ["./docker-entrypoint.sh"]
-CMD ["gsc", "app", "start", "--foreground", "--app-dir", "/gsc-docker-app", "--data-dir", "/gsc-docker-app/data"]
+CMD ["node", "index.js", "--docker-preview"]

@@ -26,7 +26,7 @@ curl -fsSL https://raw.githubusercontent.com/gitsense/chat/refs/heads/main/insta
 To install and configure the GitSense Chat browser app, ask your coding agent:
 
 ```text
-Install and configure GitSense Chat for me. Start by running `gsc docs help`.
+Get GitSense Chat running locally for me. Start with `gsc docs install`. Check what is already installed, then give me the local URL once you have verified it opens. Leave API keys and model setup for later.
 ```
 
 [Build the CLI from source](https://github.com/gitsense/gsc-cli) · [Runtime details](#runtime-details) · [Current support](#current-support-and-boundaries)

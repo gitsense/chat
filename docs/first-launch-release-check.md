@@ -1,0 +1,9 @@
+# First-launch release check
+
+Test the built CLI and the matching Chat source tag, not a development CLI already on PATH. Use a disposable VM with no inbound network access, no API keys and no existing GitSense home. Do not use a developer's running instance or install over user data.
+
+1. Put the candidate `gsc` first on PATH. Check `command -v gsc` and `gsc --version` against the selected CLI tag/commit. Run `gsc docs install` and confirm it starts with the existing-state check and defers keys until after first launch.
+2. Follow the README prompt with a terminal agent. Before publication, substitute `gsc app native install --version <chat-tag>` at the install step so the test does not accidentally install the previous release. Confirm the terminal prompt yourself. With a non-interactive agent, confirm it hands off only the installer command and then resumes verification.
+3. Confirm `gsc app native doctor --format json` reports a running process; record the child PID and port. Confirm the local URL serves the Chat page and opens in the browser. Run `bash scripts/check-native-listener.sh <port>` to check the native listener and HTTP response (requires `lsof` and `curl`). No key entry, provider changes, shell-profile edit, or import should be necessary.
+4. Give the same agent the same prompt again. It should return the verified URL without installing, starting, or restarting the app. Check the PID and port are unchanged. Stop only this test instance, then discard the VM.
+5. Run `bash scripts/test-cli-bootstrap.sh`. Verify the release assets include `gsc-linux-{amd64,arm64}`, `gsc-darwin-{amd64,arm64}` and `gsc-windows-amd64.exe`. Publish from the approved Chat and CLI tags using `scripts/release.sh <chat-tag> <cli-tag>`. Repeat the fresh-install check using the public README bootstrap after publication.
