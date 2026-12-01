@@ -36,7 +36,7 @@ To set up your own guide, ask your agent to run `gsc sessions hooks --help`. It 
 
 Yes, a pizza party. You already know what goes into an order, so it's easy to see which rules a program should check.
 
-Antigravity picks the pizzas and you add them to the order. Pi decides whether there's enough pizza, and it can't approve until Claude Code and Codex have both signed off. Asking for their reviews freezes the order, so everyone judges the same pizzas. Restaurant options appear only after Pi approves.
+Antigravity picks the pizzas, and you can change them before you add them to the order. Pi decides whether there's enough pizza, and it can't approve until Claude Code and Codex have both signed off. Asking for their reviews freezes the order, so everyone judges the same pizzas. Restaurant options appear only after Pi approves.
 
 <img src="assets/readme-v2/pizza-click-placeholder.png" alt="Image placeholder: Pi's reply in its terminal, next to the same reply shown as links on its card in GitSense Chat." width="100%">
 
@@ -45,7 +45,7 @@ When you click a choice on Pi's card, GitSense Chat sends it as a message from y
 <table>
   <tr>
     <td width="50%" valign="top"><img src="assets/readme-v2/pizza-setup-placeholder.png" alt="Video placeholder for part 1: Pi's card on the home page next to the demo guide, with links to approve its plan and choose the party size." width="100%"><br><strong>Part 1: Set up</strong><br>Pi creates the Group and asks, and you answer with a click.</td>
-    <td width="50%" valign="top"><img src="assets/readme-v2/pizza-data-placeholder.png" alt="Video placeholder for part 2: Antigravity's picks on the board, the two reviews and Pi's decision." width="100%"><br><strong>Part 2: Build the order</strong><br>Claude Code, Codex and Antigravity join. Antigravity picks the pizzas and you add them, then Claude Code and Codex review the order.</td>
+    <td width="50%" valign="top"><img src="assets/readme-v2/pizza-data-placeholder.png" alt="Video placeholder for part 2: Antigravity's picks on the board, the two reviews and Pi's decision." width="100%"><br><strong>Part 2: Build the order</strong><br>Claude Code, Codex and Antigravity join. Antigravity picks the pizzas and you adjust and add them, then Claude Code and Codex review the order.</td>
   </tr>
 </table>
 
