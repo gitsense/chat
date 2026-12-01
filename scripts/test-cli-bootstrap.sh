@@ -28,6 +28,9 @@ for MODE in missing broken; do
 done
 MODE=ok bash "$root/install.sh" > "$tmp/out"
 test "$("$HOME/.local/bin/gsc" --version)" = test-cli
-prompt=$(grep '^Get GitSense Chat running' "$tmp/out")
-grep -Fxq "$prompt" "$root/README.md"
+# The README starts before CLI installation; the installer hands off after it.
+# Both should send the agent to the install guide embedded in the user's CLI.
+for source in "$tmp/out" "$root/README.md"; do
+    grep '^Get GitSense Chat running' "$source" | grep -Fq '`gsc docs install`'
+done
 printf 'Bootstrap tests passed.\n'

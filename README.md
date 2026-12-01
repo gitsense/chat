@@ -17,17 +17,19 @@
 
 ## Quick start
 
-Review the [install script](install.sh), then install the `gsc` CLI:
+Paste this into your coding agent's terminal:
+
+```text
+Get GitSense Chat running locally for me. Check whether `gsc` is installed. If it's missing, review the official install script at https://raw.githubusercontent.com/gitsense/chat/refs/heads/main/install.sh with me. If I approve, use it to install the CLI. Then follow `gsc docs install`. Reuse an existing installation if possible. If a step needs my terminal, tell me exactly what to run. Verify the app opens and give me the local URL. Leave API keys and model setup for later.
+```
+
+**Prefer to install the CLI yourself?** Review the [install script](install.sh), then run:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/gitsense/chat/refs/heads/main/install.sh | bash
 ```
 
-To install and configure the GitSense Chat browser app, ask your coding agent:
-
-```text
-Get GitSense Chat running locally for me. Start with `gsc docs install`. Check what is already installed, then give me the local URL once you have verified it opens. Leave API keys and model setup for later.
-```
+The installer prints a prompt you can give your agent to finish setting up the app.
 
 [Build the CLI from source](https://github.com/gitsense/gsc-cli) · [Runtime details](#runtime-details) · [Current support](#current-support-and-boundaries)
 
