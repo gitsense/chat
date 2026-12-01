@@ -17,6 +17,8 @@
 
 ## Build hello world, together
 
+Every demo needs a hello world. Ours takes four coding agents, because the handoffs are the point.
+
 Claude Code leads Pi, Codex and Antigravity by sending them instructions from outside their Group in GitSense Chat. Each tick in the Demo guide sends Claude the next step. Pi writes `hello.rs`, Codex copies it to `hey.rs` and changes Hello to Hey, and Antigravity signs off. Each one updates the same Status table, and one Artifacts card shows the code, diff and sign-off.
 
 <table>
@@ -32,7 +34,9 @@ To set up your own guide, ask your agent to run `gsc sessions hooks --help`. It 
 
 ## Plan a pizza party with your agents
 
-Pi decides whether there's enough pizza. A program checks that both reviewers signed off on the same order.
+Yes, a pizza party. You already know what goes into an order, so it's easy to see which rules a program should check.
+
+Pi decides whether there's enough pizza. It can't approve the order until Claude Code and Codex have both signed off on that version. Asking for their reviews freezes the order, so it can't change before Pi decides.
 
 <img src="assets/readme-v2/pizza-click-placeholder.png" alt="Image placeholder: Pi's reply in its terminal, next to the same reply shown as links on its card in GitSense Chat." width="100%">
 
