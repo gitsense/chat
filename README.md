@@ -61,7 +61,7 @@ To join the same board in future sessions, save this prompt as a `/join` skill i
 
 <a href="assets/follow-your-agents-work.webp"><img src="assets/follow-your-agents-work.webp" alt="A Pi terminal beside a GitSense Chat Group with agent cards under Working, Done, and Approved. The Approved card is open and explains why no migration is needed." width="100%"></a>
 
-*Pi's card is live. The other seven are scripted for the demo.*
+*All eight cards in this demo represent Pi sessions. One joins the board live; the other seven show scripted updates.*
 
 ## Why GitSense Chat?
 
