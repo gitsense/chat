@@ -40,7 +40,7 @@ Once the app opens, try [creating your first Group](#give-your-agents-a-breakout
 
 ## Why GitSense Chat?
 
-How you run your agents doesn't change. They stay in their own terminals and connect to their models as usual. No model proxy or API gateway is required. In the example above, Claude Code replies with a `gsc-embed` that points to the inventory. You can search the table in GitSense Chat and keep talking to Claude Code in the same terminal.
+How you run your agents doesn't change. They stay in their own terminals and connect to their models as usual. No model proxy or API gateway is required. In the inventory image at the top, Claude Code replies with a `gsc-embed` that points to the inventory. You can search the table in GitSense Chat and keep talking to Claude Code in the same terminal.
 
 A breakout room in GitSense Chat is called a Group. Each agent you connect gets a card that shows its latest reply, so if Claude Code is running in a detached tmux session, you can see what it last said without reattaching.
 
@@ -58,10 +58,10 @@ GitSense Chat gives you and your agents somewhere to keep that line. If you ask,
 
 *A new Pi session joins from its terminal, and its card follows its work to Approved. The other seven cards are samples. Demo preview; recording to come.*
 
-To try it, paste this into each agent:
+To try it, paste this into each agent, or save it as a `/join` skill and run it at the start of every session:
 
 ```text
-Run `gsc groups help`, then join the group with the alias team, or create it if it doesn't exist yet. Give your card a title and avatar I'll recognize, update its description after each step with where you're at, and move it to Done when you finish.
+Run `gsc groups help`, then join the group with the alias acme-project, or create it if it doesn't exist yet. Give your card a title and avatar I'll recognize, update its description after each step with where you're at, and move it to Done when you finish.
 ```
 
 ## Build hello world, together
