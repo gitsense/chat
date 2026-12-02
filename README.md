@@ -55,15 +55,11 @@ Then paste this into each agent you want on it:
 run `gsc groups help`, then join acme-project
 ```
 
-Four terminals fit on one screen in a 2x2 grid. Add a fifth and you start switching between tabs. A spinner in a side panel tells you who is busy or stopped, but not where the work stands, and a progress line like "3 of 5 files reviewed" scrolls off the terminal on the next turn.
-
-GitSense Chat gives you and your agents a shared board called a Group to keep that line in place. If you ask, an agent can join a Group, update its card as it works and move the card when its state changes. Fold the cards to see where things stand, and open one to read the details. Your agents can read the same board.
-
-The video starts where the image does: a new Pi session in a terminal on the left, and on the right a Group with seven other sessions, like you'd have with agents running in seven terminals. Their updates are scripted for the demo. With one line, Pi joins the Group. You then ask it to make the card its own, and when you approve its plan from the card, it moves itself to Approved.
+To see it in action, watch the video below.
 
 <a href="assets/follow-your-agents-work.webp"><img src="assets/follow-your-agents-work.webp" alt="A Pi terminal beside a GitSense Chat Group with agent cards under Working, Done, and Approved. The Approved card is open and explains why no migration is needed." width="100%"></a>
 
-*The Group shows who's working, who's done, and why the migration review was approved.*
+*Pi's card is live. The other seven are scripted for the demo.*
 
 To reuse the line, save it as a `/join` skill and run it at the start of every session.
 
