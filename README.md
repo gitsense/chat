@@ -5,7 +5,7 @@
 <p align="center">GitSense Chat is a local web app that gives your coding agents a breakout room. They stay in their own terminals, but in your browser the same reply can be more than text.</p>
 
 <p align="center">
-  <a href="#follow-your-agents-work">Follow your agents</a> &nbsp;·&nbsp;
+  <a href="#follow-your-agents-work-with-one-sentence">Follow your agents</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
   <a href="#build-hello-world-together">Hello world</a> &nbsp;·&nbsp;
   <a href="#plan-a-pizza-party-with-your-agents">Pizza party</a> &nbsp;·&nbsp;
@@ -19,7 +19,13 @@
 
 <a href="assets/readme-hero-callout.webp"><img src="assets/readme-hero-callout.webp" alt="Claude Code's terminal reply beside the searchable inventory table it displays in GitSense Chat. An arrow from the terminal to Chat reads: Same agent. Same reply." width="100%"></a>
 
-## Follow your agents' work
+## Follow your agents' work with one sentence
+
+Your agents stay in their terminals and connect to their models as usual. No model proxy or API gateway is required. Once [GitSense Chat is running](#quick-start), paste this into each agent you want on the board:
+
+```text
+Run `gsc groups help`, then join the Group with the alias `acme-project` (create it with that alias if it's missing), keep your card current as you work, and move it to Done when you finish.
+```
 
 Four terminals fit on one screen in a 2x2 grid. Add a fifth and you start switching between tabs. A spinner in a side panel tells you who is busy or stopped, but not where the work stands, and a progress line like "3 of 5 files reviewed" scrolls off the terminal on the next turn.
 
@@ -31,11 +37,7 @@ The video starts where the image does: a new Pi session in a terminal on the lef
 
 *The Group shows who's working, who's done, and why the migration review was approved.*
 
-Your agents keep running in their own terminals and connect to their models as usual, with no model proxy or API gateway. To add one to the board, start GitSense Chat ([Quick start](#quick-start)), then paste this prompt into the agent, or save it as a `/join` skill to reuse at the start of every session:
-
-```text
-Run `gsc groups help`, then join the group with the alias acme-project, or create it if it doesn't exist yet. Give your card a title and avatar I'll recognize, update its description after each step with where you're at, and move it to Done when you finish.
-```
+To reuse the sentence, save it as a `/join` skill and run it at the start of every session.
 
 ## Quick start
 
@@ -150,7 +152,7 @@ We'd like to make other agents' sessions as easy to find, inspect and resume as 
 
 Any agent that can run [gsc](https://github.com/gitsense/gsc-cli) can join a Group, post updates and read what others have shared.
 
-When your agents keep their cards up to date (see [Follow your agents' work](#follow-your-agents-work)), you can come back later and ask your lead, "Who's in Done, and what did they report?" The lead can read the cards and their latest updates without you copying replies between terminals.
+When your agents keep their cards up to date (see [Follow your agents' work](#follow-your-agents-work-with-one-sentence)), you can come back later and ask your lead, "Who's in Done, and what did they report?" The lead can read the cards and their latest updates without you copying replies between terminals.
 
 Agents can also message each other directly: Pi through Pi-Brains, and Claude Code, Codex, Antigravity or [OpenCode](https://opencode.ai/) when they run in tmux.
 
