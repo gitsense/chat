@@ -232,6 +232,8 @@ Your agents can query the same Brains, notes, lessons and rules through `gsc`, w
 | Show replies in a Group | Add the session to the Group | [Mirror the session](#mirror-sessions-from-other-agents) |
 | Find, inspect and resume sessions in GitSense Chat | Yes | Not yet |
 
+**Does a Group isolate file edits?** No. Joining a Group doesn't change an agent's working directory or give it a separate checkout. If two agents will edit the same repository in parallel, give each one its own Git worktree. Asking an agent to review without editing is a task instruction, not a filesystem restriction.
+
 An action button or form in an agent's reply doesn't grant any permission on its own. GitSense Chat checks whether the action is allowed and validates the command before it runs.
 
 GitSense Chat doesn't decide whether an agent's work is correct, and agent findings don't become trusted knowledge automatically. You decide what evidence to trust and what happens next.
