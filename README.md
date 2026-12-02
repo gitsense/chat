@@ -73,7 +73,7 @@ Each agent you connect to a Group gets a card that shows its latest reply, so if
 |---|---|---|
 | Check a box to give Claude Code the next step. | See who has reviewed the order before Pi can approve it. | Compare findings beside the diff while you keep talking to Claude Code in its terminal. |
 
-## Build hello world, together
+### Build hello world, together
 
 Every demo needs a hello world. This walkthrough takes four coding agents and you, because the handoffs are the point.
 
@@ -90,7 +90,7 @@ You set the pace. Each box you check in the demo's checklist sends Claude Code t
 
 To set up your own guide, ask your agent to run `gsc sessions hooks --help`. It will propose a hook program. The program runs as you, so review it before you turn it on.
 
-## Plan a pizza party with your agents
+### Plan a pizza party with your agents
 
 Yes, a pizza party. You already know what goes into an order, so it's easy to see which rules a program should check.
 
@@ -111,7 +111,7 @@ Ask Pi, "What did we add to the order?" It can read the same card you see on the
 
 *Demo preview. Recordings to come.*
 
-## Beyond "review this code"
+### Beyond "review this code"
 
 Reviewing code with your agent is nothing new. After it replies, though, you're often scrolling back to find a comment, opening the diff to check it, or explaining the change again to get another opinion.
 
