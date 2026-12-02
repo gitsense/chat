@@ -39,7 +39,7 @@ Once the app opens, try [creating your first Group](#give-your-agents-a-breakout
 
 ## Why GitSense Chat?
 
-How you run your agents doesn't change. They stay in their own terminals and connect to their models as usual. No model proxy or API gateway is required. In the example above, Claude Code's terminal shows a `gsc-embed` directive. GitSense Chat displays the inventory it points to as a searchable table.
+How you run your agents doesn't change. They stay in their own terminals and connect to their models as usual. No model proxy or API gateway is required. In the example above, Claude Code replies with a `gsc-embed` that points to the inventory. You can search the table in GitSense Chat and keep talking to Claude Code in the same terminal.
 
 A breakout room in GitSense Chat is called a Group. Connect a supported agent to a Group and its card shows its latest reply. If Claude Code is running in a detached tmux session, you can open the Group to see what it last said without reattaching. Each new reply updates the card while the session is connected.
 
@@ -72,7 +72,7 @@ In this walkthrough, Antigravity picks the pizzas, and you can change them befor
 
 <img src="assets/readme-v2/pizza-click-placeholder.png" alt="Image placeholder: Pi's reply in its terminal, next to the same reply shown as links on its card in GitSense Chat." width="100%">
 
-When you click a choice on Pi's card, GitSense Chat sends it as a message from you, so clicking Approve still counts as your approval.
+Click **Approve this plan** and Pi receives your go-ahead to create the Group in its terminal. **Add to order** works differently: a registered helper adds the pizza without calling a model. Later, the helper checks that both reviewers have responded before Pi can approve the order.
 
 <table>
   <tr>
