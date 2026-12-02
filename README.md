@@ -21,7 +21,7 @@
 
 ## Quick start
 
-Your agents stay in their terminals and connect to their models as usual. No model proxy or API gateway is required.
+Your agents stay in their terminals and connect to their models as usual. **No model proxy or API gateway is required.**
 
 To start GitSense Chat locally, paste this into your coding agent's terminal:
 
@@ -43,10 +43,16 @@ Once the app opens, [add your agents to a board](#follow-your-agents-work). If y
 
 ## Follow your agents' work
 
-Paste this one sentence into each agent you want on the board:
+Create the board once from your terminal:
+
+```sh
+gsc groups create --name "ACME project" --alias acme-project
+```
+
+Then paste this into each agent you want on it:
 
 ```text
-Run `gsc groups help`, then join the Group with the alias `acme-project` (create it with that alias if it's missing), keep your card current as you work, and move it to Done when you finish.
+run `gsc groups help`, then join acme-project
 ```
 
 Four terminals fit on one screen in a 2x2 grid. Add a fifth and you start switching between tabs. A spinner in a side panel tells you who is busy or stopped, but not where the work stands, and a progress line like "3 of 5 files reviewed" scrolls off the terminal on the next turn.
@@ -59,7 +65,7 @@ The video starts where the image does: a new Pi session in a terminal on the lef
 
 *The Group shows who's working, who's done, and why the migration review was approved.*
 
-To reuse the sentence, save it as a `/join` skill and run it at the start of every session.
+To reuse the line, save it as a `/join` skill and run it at the start of every session.
 
 ## Why GitSense Chat?
 
