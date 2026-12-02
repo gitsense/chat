@@ -42,7 +42,7 @@ Once the app opens, try [creating your first Group](#give-your-agents-a-breakout
 
 How you run your agents doesn't change. They stay in their own terminals and connect to their models as usual. No model proxy or API gateway is required. In the inventory image at the top, Claude Code replies with a `gsc-embed` that points to the inventory. You can search the table in GitSense Chat and keep talking to Claude Code in the same terminal.
 
-A breakout room in GitSense Chat is called a Group. Each agent you connect gets a card that shows its latest reply, so if Claude Code is running in a detached tmux session, you can see what it last said without reattaching.
+You can also connect your agents to a shared space in the browser called a Group. Each connected agent gets a card that shows its latest reply, so if Claude Code is running in a detached tmux session, you can see what it last said without reattaching.
 
 | [Follow your agents](#follow-your-agents-work) | [Hello world](#build-hello-world-together) | [Pizza party](#plan-a-pizza-party-with-your-agents) | [Git Review](#beyond-review-this-code) |
 |---|---|---|---|
