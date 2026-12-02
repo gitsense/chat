@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="#follow-your-agents-work">Follow your agents</a> &nbsp;·&nbsp;
+  <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
   <a href="#build-hello-world-together">Hello world</a> &nbsp;·&nbsp;
   <a href="#plan-a-pizza-party-with-your-agents">Pizza party</a> &nbsp;·&nbsp;
   <a href="#beyond-review-this-code">Git Review</a> &nbsp;·&nbsp;
@@ -17,6 +18,24 @@
 </p>
 
 <a href="assets/readme-hero-callout.webp"><img src="assets/readme-hero-callout.webp" alt="Claude Code's terminal reply beside the searchable inventory table it displays in GitSense Chat. An arrow from the terminal to Chat reads: Same agent. Same reply." width="100%"></a>
+
+## Follow your agents' work
+
+Four terminals fit on one screen in a 2x2 grid. Add a fifth and you start switching between tabs. A spinner in a side panel tells you who is busy or stopped, but not where the work stands, and a progress line like "3 of 5 files reviewed" scrolls off the terminal on the next turn.
+
+GitSense Chat gives you and your agents a shared board called a Group to keep that line in place. If you ask, an agent can join a Group, update its card as it works and move the card when its state changes. Fold the cards to see where things stand, and open one to read the details. Your agents can read the same board.
+
+The video starts where the image does: a new Pi session in a terminal on the left, and on the right a Group with seven other sessions, like you'd have with agents running in seven terminals. Their updates are scripted for the demo. With one line, Pi joins the Group. You then ask it to make the card its own, and when you approve its plan from the card, it moves itself to Approved.
+
+<a href="assets/follow-your-agents-work.webp"><img src="assets/follow-your-agents-work.webp" alt="A Pi terminal beside a GitSense Chat Group with agent cards under Working, Done, and Approved. The Approved card is open and explains why no migration is needed." width="100%"></a>
+
+*The Group shows who's working, who's done, and why the migration review was approved.*
+
+Your agents keep running in their own terminals and connect to their models as usual, with no model proxy or API gateway. To add one to the board, start GitSense Chat ([Quick start](#quick-start)), then paste this prompt into the agent, or save it as a `/join` skill to reuse at the start of every session:
+
+```text
+Run `gsc groups help`, then join the group with the alias acme-project, or create it if it doesn't exist yet. Give your card a title and avatar I'll recognize, update its description after each step with where you're at, and move it to Done when you finish.
+```
 
 ## Quick start
 
@@ -40,31 +59,13 @@ Once the app opens, try [creating your first Group](#give-your-agents-a-breakout
 
 ## Why GitSense Chat?
 
-How you run your agents doesn't change. They stay in their own terminals and connect to their models as usual. No model proxy or API gateway is required. In the inventory image at the top, Claude Code replies with a `gsc-embed` that points to the inventory. You can search the table in GitSense Chat and keep talking to Claude Code in the same terminal.
+How you run your agents doesn't change. In the inventory image at the top, Claude Code replies with a `gsc-embed` that points to the inventory. You can search the table in GitSense Chat and keep talking to Claude Code in the same terminal.
 
-You can also connect your agents to a shared space in the browser called a Group. Each connected agent gets a card that shows its latest reply, so if Claude Code is running in a detached tmux session, you can see what it last said without reattaching.
+Each agent you connect to a Group gets a card that shows its latest reply, so if Claude Code is running in a detached tmux session, you can see what it last said without reattaching.
 
-| [Follow your agents](#follow-your-agents-work) | [Hello world](#build-hello-world-together) | [Pizza party](#plan-a-pizza-party-with-your-agents) | [Git Review](#beyond-review-this-code) |
-|---|---|---|---|
-| See where each agent is at, even after its terminal scrolls. | Check a box to give Claude Code the next step. | See who has reviewed the order before Pi can approve it. | Compare findings beside the diff while you keep talking to Claude Code in its terminal. |
-
-## Follow your agents' work
-
-Four terminals fit on one screen in a 2x2 grid. Add a fifth and you start switching between tabs. A spinner in a side panel tells you who is busy or stopped, but not where the work stands, and a progress line like "3 of 5 files reviewed" scrolls off the terminal on the next turn.
-
-GitSense Chat gives you and your agents somewhere to keep that line. If you ask, an agent can join a Group, update its card as it works and move the card when its state changes. Fold the cards to see where things stand, and open one to read the details. Your agents can read the same board.
-
-The video starts where the image does: a new Pi session in a terminal on the left, and on the right a Group with seven other sessions, like you'd have with agents running in seven terminals. Their updates are scripted for the demo. With one line, Pi joins the Group, makes the card its own and moves itself to Approved when you approve its plan.
-
-<a href="assets/follow-your-agents-work.webp"><img src="assets/follow-your-agents-work.webp" alt="A Pi terminal beside a GitSense Chat Group with agent cards under Working, Done, and Approved. The Approved card is open and explains why no migration is needed." width="100%"></a>
-
-*The Group shows who's working, who's done, and why the migration review was approved.*
-
-To try it, paste this into each agent, or save it as a `/join` skill and run it at the start of every session:
-
-```text
-Run `gsc groups help`, then join the group with the alias acme-project, or create it if it doesn't exist yet. Give your card a title and avatar I'll recognize, update its description after each step with where you're at, and move it to Done when you finish.
-```
+| [Hello world](#build-hello-world-together) | [Pizza party](#plan-a-pizza-party-with-your-agents) | [Git Review](#beyond-review-this-code) |
+|---|---|---|
+| Check a box to give Claude Code the next step. | See who has reviewed the order before Pi can approve it. | Compare findings beside the diff while you keep talking to Claude Code in its terminal. |
 
 ## Build hello world, together
 
