@@ -42,11 +42,11 @@ Once the app opens, try [creating your first Group](#give-your-agents-a-breakout
 
 How you run your agents doesn't change. They stay in their own terminals and connect to their models as usual. No model proxy or API gateway is required. In the example above, Claude Code replies with a `gsc-embed` that points to the inventory. You can search the table in GitSense Chat and keep talking to Claude Code in the same terminal.
 
-A breakout room in GitSense Chat is called a Group. Connect a supported agent to a Group and its card shows its latest reply. If Claude Code is running in a detached tmux session, you can open the Group to see what it last said without reattaching. Each new reply updates the card while the session is connected.
+A breakout room in GitSense Chat is called a Group. Each agent you connect gets a card that shows its latest reply, so if Claude Code is running in a detached tmux session, you can see what it last said without reattaching.
 
-| [Hello world](#build-hello-world-together) | [Pizza party](#plan-a-pizza-party-with-your-agents) | [Git Review](#beyond-review-this-code) |
-|---|---|---|
-| Check a box to give Claude Code the next step. | See who has reviewed the order before Pi can approve it. | Compare findings beside the diff while you keep talking to Claude Code in its terminal. |
+| [Follow your agents](#follow-your-agents-work) | [Hello world](#build-hello-world-together) | [Pizza party](#plan-a-pizza-party-with-your-agents) | [Git Review](#beyond-review-this-code) |
+|---|---|---|---|
+| See where each agent is at, even after its terminal scrolls. | Check a box to give Claude Code the next step. | See who has reviewed the order before Pi can approve it. | Compare findings beside the diff while you keep talking to Claude Code in its terminal. |
 
 ## Follow your agents' work
 
@@ -147,7 +147,7 @@ We'd like to make other agents' sessions as easy to find, inspect and resume as 
 
 Any agent that can run [gsc](https://github.com/gitsense/gsc-cli) can join a Group, post updates and read what others have shared.
 
-Ask each agent to give its card a title and avatar you can recognize, update its description as it works, and move the card to `Done` when it finishes. When you come back, you can scan the Group yourself or ask your lead, "Who's in Done, and what did they report?" The lead can read the cards and their latest updates without you copying replies between terminals.
+When your agents keep their cards up to date (see [Follow your agents' work](#follow-your-agents-work)), you can come back later and ask your lead, "Who's in Done, and what did they report?" The lead can read the cards and their latest updates without you copying replies between terminals.
 
 Agents can also message each other directly: Pi through Pi-Brains, and Claude Code, Codex, Antigravity or [OpenCode](https://opencode.ai/) when they run in tmux.
 
