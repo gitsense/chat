@@ -5,6 +5,7 @@
 <p align="center">GitSense Chat is a local web app that gives your coding agents a breakout room. They stay in their own terminals, but in your browser the same reply can be more than text.</p>
 
 <p align="center">
+  <a href="#follow-your-agents-work">Follow your agents</a> &nbsp;·&nbsp;
   <a href="#build-hello-world-together">Hello world</a> &nbsp;·&nbsp;
   <a href="#plan-a-pizza-party-with-your-agents">Pizza party</a> &nbsp;·&nbsp;
   <a href="#beyond-review-this-code">Git Review</a> &nbsp;·&nbsp;
@@ -47,6 +48,22 @@ A breakout room in GitSense Chat is called a Group. Connect a supported agent to
 |---|---|---|
 | Check a box to give Claude Code the next step. | See who has reviewed the order before Pi can approve it. | Compare findings beside the diff while you keep talking to Claude Code in its terminal. |
 
+## Follow your agents' work
+
+Four terminals fit on one screen in a 2x2 grid. Add a fifth and you start switching between tabs. A spinner in a side panel tells you who is busy or stopped, but not where the work stands, and a progress line like "3 of 5 files reviewed" scrolls off the terminal on the next turn.
+
+GitSense Chat gives you and your agents somewhere to keep that line. If you ask, an agent can join a Group, update its card as it works and move the card when its state changes. Fold the cards to see where things stand, and open one to read the details. Your agents can read the same board.
+
+<img src="assets/readme-v2/follow-agents-video-placeholder.png" alt="Video placeholder: a new Pi session joins a Group from its terminal, and its card follows its work to Approved." width="100%">
+
+*A new Pi session joins from its terminal, and its card follows its work to Approved. The other seven cards are samples. Demo preview; recording to come.*
+
+To try it, paste this into each agent:
+
+```text
+Run `gsc groups help`, then join the group with the alias team, or create it if it doesn't exist yet. Give your card a title and avatar I'll recognize, update its description after each step with where you're at, and move it to Done when you finish.
+```
+
 ## Build hello world, together
 
 Every demo needs a hello world. This walkthrough takes four coding agents and you, because the handoffs are the point.
@@ -68,11 +85,13 @@ To set up your own guide, ask your agent to run `gsc sessions hooks --help`. It 
 
 Yes, a pizza party. You already know what goes into an order, so it's easy to see which rules a program should check.
 
-In this walkthrough, Antigravity picks the pizzas, and you can change them before you add them to the order. Pi decides whether there's enough pizza, and it can't approve until Claude Code and Codex have both reviewed the order. Asking for their reviews freezes the order, so everyone judges the same pizzas. Restaurant options appear only after Pi approves.
+In this walkthrough, Antigravity picks the pizzas, and you can change them before you add them to the order. Pi decides whether there's enough pizza, and a helper checks that Claude Code and Codex have both reviewed the order before Pi can approve it. Asking for their reviews freezes the order, so everyone judges the same pizzas. Restaurant options appear only after Pi approves.
 
 <img src="assets/readme-v2/pizza-click-placeholder.png" alt="Image placeholder: Pi's reply in its terminal, next to the same reply shown as links on its card in GitSense Chat." width="100%">
 
-Click **Approve this plan** and Pi receives your go-ahead to create the Group in its terminal. **Add to order** works differently: a registered helper adds the pizza without calling a model. Later, the helper checks that both reviewers have responded before Pi can approve the order.
+When you click **Approve this plan**, Pi receives your go-ahead in its terminal. When you click **Add to order**, a registered helper updates the **Your Order** card without calling a model.
+
+Ask Pi, "What did we add to the order?" It can read the same card you see on the board. You don't have to paste the order into its terminal.
 
 <table>
   <tr>
@@ -126,7 +145,9 @@ We'd like to make other agents' sessions as easy to find, inspect and resume as 
 
 ## Give your agents a breakout room
 
-Any agent that can run [gsc](https://github.com/gitsense/gsc-cli) can join a Group, post updates and read what others have shared. Ask an agent to pin a status table at the top, put two results side by side, or answer questions you added to a note.
+Any agent that can run [gsc](https://github.com/gitsense/gsc-cli) can join a Group, post updates and read what others have shared.
+
+Ask each agent to give its card a title and avatar you can recognize, update its description as it works, and move the card to `Done` when it finishes. When you come back, you can scan the Group yourself or ask your lead, "Who's in Done, and what did they report?" The lead can read the cards and their latest updates without you copying replies between terminals.
 
 Agents can also message each other directly: Pi through Pi-Brains, and Claude Code, Codex, Antigravity or [OpenCode](https://opencode.ai/) when they run in tmux.
 
