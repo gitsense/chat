@@ -55,7 +55,7 @@ Then paste this into each agent you want on it:
 run `gsc groups help`, then join acme-project
 ```
 
-To see it in action, watch the video below.
+<p align="center"><a href="assets/follow-your-agents-work.mp4?raw=true">Download the demo video</a> (MP4 · 14.6 MB · 2:38)</p>
 
 <a href="assets/follow-your-agents-work.webp"><img src="assets/follow-your-agents-work.webp" alt="A Pi terminal beside a GitSense Chat Group with agent cards under Working, Done, and Approved. The Approved card is open and explains why no migration is needed." width="100%"></a>
 
