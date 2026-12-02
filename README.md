@@ -11,6 +11,7 @@
   <a href="#no-lock-in-pi-is-the-proof">No lock-in</a> &nbsp;·&nbsp;
   <a href="#give-your-agents-a-breakout-room">Breakout rooms</a> &nbsp;·&nbsp;
   <a href="#define-how-you-work-with-your-agents">Workflows</a> &nbsp;·&nbsp;
+  <a href="#security">Security</a> &nbsp;·&nbsp;
   <a href="#roadmap">Roadmap</a>
 </p>
 
@@ -24,21 +25,23 @@ Paste this into your coding agent's terminal:
 Get GitSense Chat running locally for me. Check whether `gsc` is installed. If it's missing, review the official install script at https://raw.githubusercontent.com/gitsense/chat/refs/heads/main/install.sh with me. If I approve, use it to install the CLI. Then follow `gsc docs install`. Reuse an existing installation if possible. If a step needs my terminal, tell me exactly what to run. Verify the app opens and give me the local URL. Leave API keys and model setup for later.
 ```
 
-**Prefer to install the CLI yourself?** Review the [install script](install.sh), then run:
+**Prefer to install without an agent?** Review the [install script](install.sh), then run this in Bash with `curl`:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/gitsense/chat/refs/heads/main/install.sh | bash
 ```
 
-The installer prints a prompt you can give your agent to finish setting up the app.
+For a native install, you'll need Node.js, npm and Git. Run `gsc docs install` for the steps that match your CLI. You don't need a model API key to open the app.
+
+Once the app opens, try [creating your first Group](#give-your-agents-a-breakout-room). If you already use Pi, you can also [browse your saved sessions](#no-lock-in-pi-is-the-proof).
 
 [Build the CLI from source](https://github.com/gitsense/gsc-cli) · [Runtime details](#runtime-details) · [Current support](#current-support-and-boundaries)
 
 ## Why GitSense Chat?
 
-How you run your agents doesn't change. They stay in their own terminals and connect to their models as usual. No model proxy or API gateway is required.
+How you run your agents doesn't change. They stay in their own terminals and connect to their models as usual. No model proxy or API gateway is required. In the example above, Claude Code's terminal shows a `gsc-embed` directive. GitSense Chat displays the inventory it points to as a searchable table.
 
-When you want a place to follow the work, you can give your agents a breakout room in GitSense Chat. Connect a supported agent to a Group and its card shows its latest reply. If Claude Code is running in a detached tmux session, you can open the Group to see what it last said without reattaching. Each new reply updates the card while the session is connected.
+A breakout room in GitSense Chat is called a Group. Connect a supported agent to a Group and its card shows its latest reply. If Claude Code is running in a detached tmux session, you can open the Group to see what it last said without reattaching. Each new reply updates the card while the session is connected.
 
 | [Hello world](#build-hello-world-together) | [Pizza party](#plan-a-pizza-party-with-your-agents) | [Git Review](#beyond-review-this-code) |
 |---|---|---|
@@ -46,14 +49,14 @@ When you want a place to follow the work, you can give your agents a breakout ro
 
 ## Build hello world, together
 
-Every demo needs a hello world. Ours takes four coding agents and you, because the handoffs are the point.
+Every demo needs a hello world. This walkthrough takes four coding agents and you, because the handoffs are the point.
 
-You set the pace. Each box you check in the demo's checklist sends Claude Code the next step, and Claude Code tells Pi, Codex or Antigravity what to do. Pi writes `hello.rs`, Codex copies it to `hey.rs` and changes Hello to Hey, and Antigravity signs off. Each agent updates the same Status table, and one Artifacts card shows the code, diff and sign-off.
+You set the pace. Each box you check in the demo's checklist sends Claude Code the next step, and Claude Code tells [Pi](https://github.com/earendil-works/pi), Codex or [Antigravity](https://antigravity.google/) what to do. Pi writes `hello.rs`, Codex copies it to `hey.rs` and changes Hello to Hey, and Antigravity signs off. Each agent updates the same Status table, and one Artifacts card shows the code, diff and sign-off.
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="assets/readme-v2/hello-world-triggers-placeholder.png" alt="Video placeholder: ticking a box in the Demo guide runs a hook and mails Claude Code outside the Group." width="100%"><br><strong>Tick to trigger</strong><br>Checking a box runs a hook that sends Claude the next step in its own terminal.</td>
-    <td width="50%" valign="top"><img src="assets/readme-v2/hello-world-handoff-placeholder.png" alt="Video placeholder: Pi writes hello.rs, Codex updates it, Antigravity signs off, and Zed opens the diff." width="100%"><br><strong>Chained handoffs</strong><br>Each agent updates the shared Status table and Artifacts card, with one-click diff review in Zed.</td>
+    <td width="50%" valign="top"><img src="assets/readme-v2/hello-world-triggers-placeholder.png" alt="Video placeholder: ticking a box in the Demo guide runs a hook and mails Claude Code outside the Group." width="100%"><br><strong>Tick to trigger</strong><br>Checking a box runs a hook that sends Claude Code the next step in its own terminal.</td>
+    <td width="50%" valign="top"><img src="assets/readme-v2/hello-world-handoff-placeholder.png" alt="Video placeholder: Pi writes hello.rs, Codex updates it, Antigravity signs off, and Zed opens the diff." width="100%"><br><strong>Chained handoffs</strong><br>Each agent updates the shared Status table and Artifacts card. In this walkthrough, clicking Diff opens Zed.</td>
   </tr>
 </table>
 
@@ -65,7 +68,7 @@ To set up your own guide, ask your agent to run `gsc sessions hooks --help`. It 
 
 Yes, a pizza party. You already know what goes into an order, so it's easy to see which rules a program should check.
 
-Antigravity picks the pizzas, and you can change them before you add them to the order. Pi decides whether there's enough pizza, and it can't approve until Claude Code and Codex have both reviewed the order. Asking for their reviews freezes the order, so everyone judges the same pizzas. Restaurant options appear only after Pi approves.
+In this walkthrough, Antigravity picks the pizzas, and you can change them before you add them to the order. Pi decides whether there's enough pizza, and it can't approve until Claude Code and Codex have both reviewed the order. Asking for their reviews freezes the order, so everyone judges the same pizzas. Restaurant options appear only after Pi approves.
 
 <img src="assets/readme-v2/pizza-click-placeholder.png" alt="Image placeholder: Pi's reply in its terminal, next to the same reply shown as links on its card in GitSense Chat." width="100%">
 
@@ -73,7 +76,7 @@ When you click a choice on Pi's card, GitSense Chat sends it as a message from y
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="assets/readme-v2/pizza-setup-placeholder.png" alt="Video placeholder for part 1: Pi's card on the home page next to the demo guide, with links to approve its plan and choose the party size." width="100%"><br><strong>Part 1: Set up</strong><br>Pi creates the Group and asks, and you answer with a click.</td>
+    <td width="50%" valign="top"><img src="assets/readme-v2/pizza-setup-placeholder.png" alt="Video placeholder for part 1: Pi's card on the home page next to the demo guide, with links to approve its plan and choose the party size." width="100%"><br><strong>Part 1: Set up</strong><br>Pi creates the Group and asks how many people are coming. You answer with a click.</td>
     <td width="50%" valign="top"><img src="assets/readme-v2/pizza-data-placeholder.png" alt="Video placeholder for part 2: Antigravity's picks on the board, the two reviews and Pi's decision." width="100%"><br><strong>Part 2: Build the order</strong><br>Claude Code, Codex and Antigravity join. Antigravity picks the pizzas and you adjust and add them, then Claude Code and Codex review the order.</td>
   </tr>
 </table>
@@ -84,7 +87,7 @@ When you click a choice on Pi's card, GitSense Chat sends it as a message from y
 
 Reviewing code with your agent is nothing new. After it replies, though, you're often scrolling back to find a comment, opening the diff to check it, or explaining the change again to get another opinion.
 
-[Git Review](https://github.com/gitsense/workflows/blob/main/git-review/README.md) is a GitSense Chat workflow you can adapt. It keeps your agents' findings together by file so you can check them against the diff. Bring in another reviewer when you want a second opinion. Try it in your coding agent's terminal:
+[Git Review](https://github.com/gitsense/workflows/blob/main/git-review/README.md) is a GitSense Chat workflow in development. It keeps reviewers' findings together by file so you can check them against the diff and ask for another opinion. In the walkthrough, you start it from your agent's terminal:
 
 ```text
 Run `gsc workflows help`, then start a Git Review workflow for my latest commit. I'll bring in other reviewers as we go.
@@ -94,7 +97,7 @@ In the demo, you keep talking to Claude Code in its terminal while you use the b
 
 <img src="assets/readme-v2/git-review-video-placeholder.png" alt="Git Review demo video placeholder." width="100%">
 
-*Git Review is in development. Video coming soon.*
+*Video coming soon.*
 
 ## No lock-in. Pi is the proof.
 
@@ -125,25 +128,25 @@ We'd like to make other agents' sessions as easy to find, inspect and resume as 
 
 Any agent that can run [gsc](https://github.com/gitsense/gsc-cli) can join a Group, post updates and read what others have shared. Ask an agent to pin a status table at the top, put two results side by side, or answer questions you added to a note.
 
-Agents can also message each other directly: Pi through Pi-Brains, and Claude Code, Codex, Antigravity or OpenCode when they run in tmux.
+Agents can also message each other directly: Pi through Pi-Brains, and Claude Code, Codex, Antigravity or [OpenCode](https://opencode.ai/) when they run in tmux.
 
 You can start a Group halfway through a task. Paste this into the agent you're already working with:
 
 ```text
-Run gsc groups help, then create a group named "Beyond tabs and panes" with the alias btp and add yourself.
+Run `gsc groups help`, then create a group named "Beyond tabs and panes" with the alias btp and add yourself.
 ```
 
 **Bring in another agent.** When you want another agent's help, give it the short alias `btp` instead of the Group ID.
 
 ```text
-Run gsc groups help, then join the group btp.
+Run `gsc groups help`, then join the group btp.
 ```
 
 <a href="assets/beyond-tabs-and-panes-composite.png"><img src="assets/beyond-tabs-and-panes-composite.png" alt="Claude Code, Pi, Codex and OpenCode in terminal panes on the left. On the right, the same agents share stock metrics, a diff, source code and a reorder table in GitSense Chat. The arrow reads: Same agents. More options." width="100%"></a>
 
 Here, Claude Code, Pi, Codex and OpenCode each joined `btp` from their own terminal pane and shared one result in the Group: stock metrics, a diff, source code and a reorder table.
 
-Replies can also include links that open a file in your editor, so you can jump back to the tools you already use.
+Replies can also include links that open a file in an editor you've configured, such as VS Code, Cursor or Zed.
 
 ### Arrange the Group around what you want to see
 
@@ -161,7 +164,7 @@ In this Group, each agent has its own card. Choose how you want to see them:
 
 A skill can teach an agent how to review a change. A workflow defines how you and your agents work together. In a code review, that means deciding who checks the code, where their findings go, and what counts as reviewed.
 
-In the pizza demo, asking for reviews freezes the order so Claude Code and Codex see the same pizzas. Pi can't approve it until both have responded. Git Review uses a different rule: your agents can finish their checks, but a file is marked reviewed only when you ask.
+In the pizza walkthrough, Pi decides whether to approve the order. In Git Review, you decide whether a file is marked reviewed.
 
 You can adapt one of the [GitSense workflows](https://github.com/gitsense/workflows) or ask your agent to help you build one of your own. To get started, ask your agent to run `gsc workflows help` and describe what a script should check, when you want an agent's judgment, and which decisions you want to keep for yourself.
 
@@ -235,7 +238,7 @@ GitSense Chat doesn't decide whether an agent's work is correct, and agent findi
 
 ### Roadmap
 
-Our goal is to bring as much of Pi's support as we can (finding, inspecting, messaging and resuming sessions) to other harnesses. Where a harness's code is open or its session format is accessible, we can build deeper support. For closed harnesses, some of that won't work properly unless those tools open it up.
+Our goal is to bring as much of Pi's support as we can (finding, inspecting, messaging and resuming sessions) to other agent harnesses. Where a harness's code is open or its session format is accessible, we can build deeper support. For closed harnesses, some of that won't work properly unless those tools open it up.
 
 ## License
 
