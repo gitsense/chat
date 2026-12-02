@@ -54,9 +54,9 @@ Four terminals fit on one screen in a 2x2 grid. Add a fifth and you start switch
 
 GitSense Chat gives you and your agents somewhere to keep that line. If you ask, an agent can join a Group, update its card as it works and move the card when its state changes. Fold the cards to see where things stand, and open one to read the details. Your agents can read the same board.
 
-<img src="assets/readme-v2/follow-agents-video-placeholder.png" alt="Video placeholder: a new Pi session joins a Group from its terminal, and its card follows its work to Approved." width="100%">
+<a href="assets/follow-your-agents-work.webp"><img src="assets/follow-your-agents-work.webp" alt="A Pi terminal beside a GitSense Chat Group with agent cards under Working, Done, and Approved. The Approved card is open and explains why no migration is needed." width="100%"></a>
 
-*A new Pi session joins from its terminal, and its card follows its work to Approved. The other seven cards are samples. Demo preview; recording to come.*
+*The Group shows who's working, who's done, and why the migration review was approved.*
 
 To try it, paste this into each agent, or save it as a `/join` skill and run it at the start of every session:
 
