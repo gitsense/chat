@@ -5,8 +5,8 @@
 <p align="center">GitSense Chat is a local web app that gives your coding agents a breakout room. They stay in their own terminals, but in your browser the same reply can be more than text.</p>
 
 <p align="center">
-  <a href="#follow-your-agents-work-with-one-sentence">Follow your agents</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
+  <a href="#follow-your-agents-work">Follow your agents</a> &nbsp;·&nbsp;
   <a href="#build-hello-world-together">Hello world</a> &nbsp;·&nbsp;
   <a href="#plan-a-pizza-party-with-your-agents">Pizza party</a> &nbsp;·&nbsp;
   <a href="#beyond-review-this-code">Git Review</a> &nbsp;·&nbsp;
@@ -19,9 +19,31 @@
 
 <a href="assets/readme-hero-callout.webp"><img src="assets/readme-hero-callout.webp" alt="Claude Code's terminal reply beside the searchable inventory table it displays in GitSense Chat. An arrow from the terminal to Chat reads: Same agent. Same reply." width="100%"></a>
 
-## Follow your agents' work with one sentence
+## Quick start
 
-Your agents stay in their terminals and connect to their models as usual. No model proxy or API gateway is required. Once [GitSense Chat is running](#quick-start), paste this into each agent you want on the board:
+Your agents stay in their terminals and connect to their models as usual. No model proxy or API gateway is required.
+
+To start GitSense Chat locally, paste this into your coding agent's terminal:
+
+```text
+Get GitSense Chat running locally for me. Check whether `gsc` is installed. If it's missing, review the official install script at https://raw.githubusercontent.com/gitsense/chat/refs/heads/main/install.sh with me. If I approve, use it to install the CLI. Then follow `gsc docs install`. Reuse an existing installation if possible. If a step needs my terminal, tell me exactly what to run. Verify the app opens and give me the local URL. Leave API keys and model setup for later.
+```
+
+**Prefer to install without an agent?** Review the [install script](install.sh), then run this in Bash with `curl`:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/gitsense/chat/refs/heads/main/install.sh | bash
+```
+
+For a native install, you'll need Node.js, npm and Git. Run `gsc docs install` for the steps that match your CLI. You don't need a model API key to open the app.
+
+Once the app opens, [add your agents to a board](#follow-your-agents-work). If you already use Pi, you can also [browse your saved sessions](#no-lock-in-pi-is-the-proof).
+
+[Build the CLI from source](https://github.com/gitsense/gsc-cli) · [Runtime details](#runtime-details) · [Current support](#current-support-and-boundaries)
+
+## Follow your agents' work
+
+Paste this one sentence into each agent you want on the board:
 
 ```text
 Run `gsc groups help`, then join the Group with the alias `acme-project` (create it with that alias if it's missing), keep your card current as you work, and move it to Done when you finish.
@@ -39,29 +61,9 @@ The video starts where the image does: a new Pi session in a terminal on the lef
 
 To reuse the sentence, save it as a `/join` skill and run it at the start of every session.
 
-## Quick start
-
-Paste this into your coding agent's terminal:
-
-```text
-Get GitSense Chat running locally for me. Check whether `gsc` is installed. If it's missing, review the official install script at https://raw.githubusercontent.com/gitsense/chat/refs/heads/main/install.sh with me. If I approve, use it to install the CLI. Then follow `gsc docs install`. Reuse an existing installation if possible. If a step needs my terminal, tell me exactly what to run. Verify the app opens and give me the local URL. Leave API keys and model setup for later.
-```
-
-**Prefer to install without an agent?** Review the [install script](install.sh), then run this in Bash with `curl`:
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/gitsense/chat/refs/heads/main/install.sh | bash
-```
-
-For a native install, you'll need Node.js, npm and Git. Run `gsc docs install` for the steps that match your CLI. You don't need a model API key to open the app.
-
-Once the app opens, try [creating your first Group](#give-your-agents-a-breakout-room). If you already use Pi, you can also [browse your saved sessions](#no-lock-in-pi-is-the-proof).
-
-[Build the CLI from source](https://github.com/gitsense/gsc-cli) · [Runtime details](#runtime-details) · [Current support](#current-support-and-boundaries)
-
 ## Why GitSense Chat?
 
-How you run your agents doesn't change. In the inventory image at the top, Claude Code replies with a `gsc-embed` that points to the inventory. You can search the table in GitSense Chat and keep talking to Claude Code in the same terminal.
+In the inventory image at the top, Claude Code replies with a `gsc-embed` that points to the inventory. You can search the table in GitSense Chat and keep talking to Claude Code in the same terminal.
 
 Each agent you connect to a Group gets a card that shows its latest reply, so if Claude Code is running in a detached tmux session, you can see what it last said without reattaching.
 
@@ -152,7 +154,7 @@ We'd like to make other agents' sessions as easy to find, inspect and resume as 
 
 Any agent that can run [gsc](https://github.com/gitsense/gsc-cli) can join a Group, post updates and read what others have shared.
 
-When your agents keep their cards up to date (see [Follow your agents' work](#follow-your-agents-work-with-one-sentence)), you can come back later and ask your lead, "Who's in Done, and what did they report?" The lead can read the cards and their latest updates without you copying replies between terminals.
+When your agents keep their cards up to date (see [Follow your agents' work](#follow-your-agents-work)), you can come back later and ask your lead, "Who's in Done, and what did they report?" The lead can read the cards and their latest updates without you copying replies between terminals.
 
 Agents can also message each other directly: Pi through Pi-Brains, and Claude Code, Codex, Antigravity or [OpenCode](https://opencode.ai/) when they run in tmux.
 
