@@ -16,7 +16,7 @@
   <a href="#roadmap">Roadmap</a>
 </p>
 
-<a href="assets/readme-hero-callout.png"><img src="assets/readme-hero-callout.png" alt="Claude Code's terminal reply beside the searchable inventory table it displays in GitSense Chat. An arrow from the terminal to Chat reads: Same agent. Same reply." width="100%"></a>
+<a href="assets/readme-hero-callout.webp"><img src="assets/readme-hero-callout.webp" alt="Claude Code's terminal reply beside the searchable inventory table it displays in GitSense Chat. An arrow from the terminal to Chat reads: Same agent. Same reply." width="100%"></a>
 
 ## Quick start
 
@@ -53,6 +53,8 @@ You can also connect your agents to a shared space in the browser called a Group
 Four terminals fit on one screen in a 2x2 grid. Add a fifth and you start switching between tabs. A spinner in a side panel tells you who is busy or stopped, but not where the work stands, and a progress line like "3 of 5 files reviewed" scrolls off the terminal on the next turn.
 
 GitSense Chat gives you and your agents somewhere to keep that line. If you ask, an agent can join a Group, update its card as it works and move the card when its state changes. Fold the cards to see where things stand, and open one to read the details. Your agents can read the same board.
+
+The video starts where the image does: a new Pi session in a terminal on the left, and on the right a Group with seven other sessions, like you'd have with agents running in seven terminals. Their updates are scripted for the demo. With one line, Pi joins the Group, makes the card its own and moves itself to Approved when you approve its plan.
 
 <a href="assets/follow-your-agents-work.webp"><img src="assets/follow-your-agents-work.webp" alt="A Pi terminal beside a GitSense Chat Group with agent cards under Working, Done, and Approved. The Approved card is open and explains why no migration is needed." width="100%"></a>
 
