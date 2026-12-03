@@ -131,7 +131,7 @@ In the demo, you keep talking to Claude Code in its terminal while you use the b
 
 ## No lock-in. Pi is the proof.
 
-Your Pi sessions stay in Pi and keep running in your terminal. They're saved locally, so you can resume them without opening GitSense Chat. In GitSense Chat, you can:
+If you stop using GitSense Chat, you can still talk to your agents in their own terminals. Pi saves its sessions locally, so you can resume a conversation without opening GitSense Chat. When you do open it, you can:
 
 - Search your sessions for "bug", create a Group from the matches, and add a lead agent to help you review them.
 - Open a session's Inspect view to see tool calls and their results.
