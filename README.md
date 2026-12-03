@@ -77,18 +77,15 @@ A reply tells you what an agent last said. Its card can also tell you where the 
 
 ### Build hello world, together
 
-Every demo needs a hello world. This walkthrough takes four coding agents and you, because the handoffs are the point.
+Every demo needs a hello world. When you need another provider's model or coding tool for one step, opening another pane is easy. A few handoffs later, you may be scrolling through several panes to find the diff or see who's waiting for whom.
 
-You set the pace. Each box you check sends Claude Code the next step. From its own terminal, Claude Code messages the agent whose turn it is: [Pi](https://github.com/earendil-works/pi) writes `hello.rs`, Codex copies it to `hey.rs` and changes Hello to Hey, and [Antigravity](https://antigravity.google/) signs off. You don't have to relay the instructions between terminals. Each agent updates the same Status table, and one Artifacts card shows the code, diff and sign-off.
+GitSense lets Claude Code, [Pi](https://github.com/earendil-works/pi), Codex and [Antigravity](https://antigravity.google/) message each other from their own terminals. In GitSense Chat, you can cue the next handoff from the board and see who's waiting for whom. Cue Codex while Pi is still compiling, and the Status table shows Codex waiting for Pi. When they're done, you can review the code, diff and sign-off in one place, then keep working in the same terminals.
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><img src="assets/readme-v2/hello-world-triggers-placeholder.png" alt="Video placeholder: ticking a box in the Demo guide runs a hook and mails Claude Code outside the Group." width="100%"><br><strong>Tick to trigger</strong><br>Checking a box runs a hook that sends Claude Code the next step in its own terminal.</td>
-    <td width="50%" valign="top"><img src="assets/readme-v2/hello-world-handoff-placeholder.png" alt="Video placeholder: Pi writes hello.rs, Codex updates it, Antigravity signs off, and Zed opens the diff." width="100%"><br><strong>Chained handoffs</strong><br>Each agent updates the shared Status table and Artifacts card. In this walkthrough, clicking Diff opens Zed.</td>
-  </tr>
-</table>
+<p align="center">
+  <a href="assets/readme-v2/hello-world-terminal-composite.png"><img src="assets/readme-v2/hello-world-terminal-composite.png" alt="Claude Code, Pi, Codex and Antigravity in a grid of terminal panes. The right side repeats the grid as a placeholder for the results screenshot." width="720"></a>
+</p>
 
-*Demo preview. Recordings to come.*
+*Layout preview. The right side will show the results when the demo is recorded.*
 
 To set up your own guide, ask your agent to run `gsc sessions hooks --help`. It will propose a hook program. The program runs as you, so review it before you turn it on.
 
