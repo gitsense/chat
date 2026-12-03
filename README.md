@@ -84,7 +84,7 @@ When you need another provider's model or coding tool for one step, opening anot
 GitSense lets the agents message each other from their terminals. GitSense Chat gives you a board to follow the work. Check the box for Codex while Pi is still compiling, and the Status table shows Codex waiting for Pi. When the work is done, you can review the code, diff and sign-off on the same board.
 
 <p align="center">
-  <a href="assets/readme-v2/hello-world-terminal-composite.png"><img src="assets/readme-v2/hello-world-terminal-composite.png" alt="Claude Code, Pi, Codex and Antigravity in a grid of terminal panes. The right side repeats the grid as a placeholder for the results screenshot." width="720"></a>
+  <a href="assets/readme-v2/hello-world-terminal-composite.png"><img src="assets/readme-v2/hello-world-terminal-composite.png" alt="Claude Code, Pi, Codex and Antigravity in a grid of terminal panes. The right side repeats the grid as a placeholder for the results screenshot."></a>
 </p>
 
 *Layout preview. The right side will show the results when the demo is recorded.*
