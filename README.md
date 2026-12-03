@@ -43,7 +43,9 @@ Once the app opens, [add your agents to a board](#follow-your-agents-work). If y
 
 ## Follow your agents' work
 
-Create the board once from your terminal:
+See what your agents last said on one board. If Claude Code is running in a detached tmux session, you can [mirror its replies](#mirror-sessions-from-other-agents) to the board without reattaching. The mirror shares the agent's replies, not your prompts or its tool logs. Pi sessions can be added directly.
+
+To try it, create a shared board called a Group from your terminal:
 
 ```sh
 gsc groups create --name "ACME project" --alias acme-project
@@ -67,7 +69,7 @@ To join the same board in future sessions, save this prompt as a `/join` skill i
 
 In the inventory image at the top, Claude Code replies with a `gsc-embed` that points to the inventory. You can search the table in GitSense Chat and keep talking to Claude Code in the same terminal.
 
-Each agent you connect to a Group gets a card that shows its latest reply, so if Claude Code is running in a detached tmux session, you can see what it last said without reattaching.
+A reply tells you what an agent last said. Its card can also tell you where the work stands. Ask the agent to update the card as it works and move it from Working to Done when it finishes. You and your other agents can read the same board.
 
 | [Hello world](#build-hello-world-together) | [Pizza party](#plan-a-pizza-party-with-your-agents) | [Git Review](#beyond-review-this-code) |
 |---|---|---|
@@ -77,7 +79,7 @@ Each agent you connect to a Group gets a card that shows its latest reply, so if
 
 Every demo needs a hello world. This walkthrough takes four coding agents and you, because the handoffs are the point.
 
-You set the pace. Each box you check in the demo's checklist sends Claude Code the next step, and Claude Code tells [Pi](https://github.com/earendil-works/pi), Codex or [Antigravity](https://antigravity.google/) what to do. Pi writes `hello.rs`, Codex copies it to `hey.rs` and changes Hello to Hey, and Antigravity signs off. Each agent updates the same Status table, and one Artifacts card shows the code, diff and sign-off.
+You set the pace. Each box you check sends Claude Code the next step. From its own terminal, Claude Code messages the agent whose turn it is: [Pi](https://github.com/earendil-works/pi) writes `hello.rs`, Codex copies it to `hey.rs` and changes Hello to Hey, and [Antigravity](https://antigravity.google/) signs off. You don't have to relay the instructions between terminals. Each agent updates the same Status table, and one Artifacts card shows the code, diff and sign-off.
 
 <table>
   <tr>
