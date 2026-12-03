@@ -2,7 +2,7 @@
 
 <h3 align="center">Same agents. More possibilities.</h3>
 
-<p align="center">GitSense Chat is a local web app where you can follow the same coding agents across projects and reviews. They stay in their own terminals, and in your browser you can do more with the same reply.</p>
+<p align="center">GitSense Chat is a local web app where you can follow your coding agents across projects and reviews. They stay in their own terminals, and in your browser you can do more with the same reply.</p>
 
 <p align="center">
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
