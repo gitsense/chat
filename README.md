@@ -77,9 +77,11 @@ A reply tells you what an agent last said. Its card can also tell you where the 
 
 ### Build hello world, together
 
-Every demo needs a hello world. When you need another provider's model or coding tool for one step, opening another pane is easy. A few handoffs later, you may be scrolling through several panes to find the diff or see who's waiting for whom.
+Every demo needs a hello world. In this one, Claude Code, [Pi](https://github.com/earendil-works/pi), Codex and [Antigravity](https://antigravity.google/) build and review a tiny Rust program from their own terminals. You choose when to cue the next agent.
 
-GitSense lets Claude Code, [Pi](https://github.com/earendil-works/pi), Codex and [Antigravity](https://antigravity.google/) message each other from their own terminals. In GitSense Chat, you can cue the next handoff from the board and see who's waiting for whom. Cue Codex while Pi is still compiling, and the Status table shows Codex waiting for Pi. When they're done, you can review the code, diff and sign-off in one place, then keep working in the same terminals.
+When you need another provider's model or coding tool for one step, opening another pane is easy. A few handoffs later, you may be scrolling through several panes to find the diff or see who's waiting for whom.
+
+GitSense lets the agents message each other from their terminals. GitSense Chat gives you a board to follow the work. Check the box for Codex while Pi is still compiling, and the Status table shows Codex waiting for Pi. When the work is done, you can review the code, diff and sign-off on the same board.
 
 <p align="center">
   <a href="assets/readme-v2/hello-world-terminal-composite.png"><img src="assets/readme-v2/hello-world-terminal-composite.png" alt="Claude Code, Pi, Codex and Antigravity in a grid of terminal panes. The right side repeats the grid as a placeholder for the results screenshot." width="720"></a>
