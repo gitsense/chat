@@ -87,7 +87,7 @@ A reply tells you what an agent last said. Its card can also tell you where the 
 
 ### Build hello world, together
 
-See how four different coding tools work together on one tiny Rust program. Claude Code leads, [Pi](https://github.com/earendil-works/pi) writes hello world, Codex changes "Hello" to "Hey", and [Antigravity](https://antigravity.google/) checks the change. With GitSense, they can message each other and do the work from their own terminals.
+See how four different coding tools work together on one tiny Rust program. [Claude Code](https://github.com/anthropics/claude-code) leads, [Pi](https://github.com/earendil-works/pi) writes hello world, [Codex](https://github.com/openai/codex) changes "Hello" to "Hey", and [Antigravity](https://github.com/google-antigravity/antigravity-cli) checks the change. With GitSense, they can message each other and do the work from their own terminals.
 
 <p align="center">
   <a href="assets/readme-v2/hello-world-terminal-composite.webp"><img src="assets/readme-v2/hello-world-terminal-composite.webp" alt="A grid of four terminal panes before and after the demo. The left shows Claude Code, Pi, Codex and Antigravity ready to work. The right shows their terminal replies after the handoffs."></a>
