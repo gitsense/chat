@@ -69,13 +69,13 @@ If Claude Code is running in a detached tmux session, you can [mirror its replie
 
 ## Why GitSense Chat?
 
-- [Same session, different perspectives](#give-yourself-more-ways-to-follow-the-work): Follow one project or see who needs you across projects.
+- [Same session, different perspectives](#same-session-different-perspectives): Follow one project or see who needs you across projects.
 - [Scale your attention](#scale-your-attention): See who's working and who's waiting without checking every terminal.
 - [Best tool for the job](#best-tool-for-the-job): Review on the board or open the result in a tool you already use.
 - [Work better together](#work-better-together): See what your agents have reviewed and where they need your input.
 - [No lock-in](#no-lock-in): Close Chat and keep working in the same terminal sessions.
 
-### Give yourself more ways to follow the work
+### Same session, different perspectives
 
 Tabs and sidebars help you switch between sessions. Groups let you follow related agents on one board, and the same session can appear in more than one Group.
 
