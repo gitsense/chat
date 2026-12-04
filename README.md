@@ -17,14 +17,22 @@
   <a href="#roadmap">Roadmap</a>
 </p>
 
-<p align="center"><strong>Same agent. Same reply.</strong></p>
+<p align="center"><strong>Your agents stay in their terminals.</strong></p>
 
-<a href="assets/readme-hero.webp"><img src="assets/readme-hero.webp" alt="Claude Code's terminal reply beside the searchable inventory table it displays in GitSense Chat." width="100%"></a>
+<a href="assets/readme-v2/imports-terminals-placeholder.png"><img src="assets/readme-v2/imports-terminals-placeholder.png" alt="Image placeholder: two terminal tabs side by side. One has Claude Code, Codex and Antigravity. The other has Pi and OpenCode." width="100%"></a>
+
+<p align="center">Five agents in two tabs, working as they always do.</p>
+
+<p align="center"><strong>With GitSense Chat, your agents can do more than you think.</strong></p>
+
+<a href="assets/readme-v2/imports-board-placeholder.png"><img src="assets/readme-v2/imports-board-placeholder.png" alt="Image placeholder: the same five agents on a GitSense Chat board. OpenCode is in Working, Antigravity and Pi are in Needs attention, and Claude Code and Codex are in Done, showing a searchable table and a diff." width="100%"></a>
+
+<p align="center">Your agents organize themselves, and you can work with more than a text reply.</p>
 
 <table>
   <tr>
-    <td width="50%" valign="top" align="center"><strong>More than spinners</strong><br><a href="assets/readme-v2/more-than-spinners-placeholder.png"><img src="assets/readme-v2/more-than-spinners-placeholder.png" alt="Video placeholder for part 1: five agents in two terminal tabs move their own cards. Claude Code and Codex finish in Done, and Antigravity and Pi ask questions in Needs attention." width="100%"></a></td>
-    <td width="50%" valign="top" align="center"><strong>More ways to work together</strong><br><a href="assets/readme-v2/more-ways-to-work-together-placeholder.png"><img src="assets/readme-v2/more-ways-to-work-together-placeholder.png" alt="Video placeholder for part 2: you answer Antigravity in its terminal and Pi in its card, and both move themselves to Done." width="100%"></a></td>
+    <td width="50%" valign="top" align="center"><strong>More than spinners</strong><br><a href="assets/readme-v2/more-than-spinners-placeholder.png"><img src="assets/readme-v2/more-than-spinners-placeholder.png" alt="Video placeholder for part 1: five agents in two terminal tabs move their own cards. Claude Code and Codex finish in Done, and Antigravity and Pi ask questions in Needs attention." width="100%"></a><br>Watch the agents move their own cards.</td>
+    <td width="50%" valign="top" align="center"><strong>More ways to work together</strong><br><a href="assets/readme-v2/more-ways-to-work-together-placeholder.png"><img src="assets/readme-v2/more-ways-to-work-together-placeholder.png" alt="Video placeholder for part 2: you answer Antigravity in its terminal and Pi in its card, and both move themselves to Done." width="100%"></a><br>Answer Antigravity in its terminal and Pi in its card.</td>
   </tr>
 </table>
 
