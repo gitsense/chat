@@ -7,10 +7,10 @@
 <p align="center">
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
   <a href="#follow-your-agents-work">Follow your agents</a> &nbsp;·&nbsp;
-  <a href="#build-hello-world-together">Hello world</a> &nbsp;·&nbsp;
-  <a href="#plan-a-pizza-party-with-your-agents">Pizza party</a> &nbsp;·&nbsp;
-  <a href="#beyond-review-this-code">Git Review</a> &nbsp;·&nbsp;
-  <a href="#no-lock-in-pi-is-the-proof">No lock-in</a> &nbsp;·&nbsp;
+  <a href="#scale-your-attention">Hello world</a> &nbsp;·&nbsp;
+  <a href="#best-tool-for-the-job">Your tools</a> &nbsp;·&nbsp;
+  <a href="#work-better-together">Pizza party</a> &nbsp;·&nbsp;
+  <a href="#no-lock-in">No lock-in</a> &nbsp;·&nbsp;
   <a href="#give-your-agents-a-breakout-room">Breakout rooms</a> &nbsp;·&nbsp;
   <a href="#define-how-you-work-with-your-agents">Workflows</a> &nbsp;·&nbsp;
   <a href="#security">Security</a> &nbsp;·&nbsp;
@@ -37,7 +37,7 @@ curl -fsSL https://raw.githubusercontent.com/gitsense/chat/refs/heads/main/insta
 
 For a native install, you'll need Node.js, npm and Git. Run `gsc docs install` for the steps that match your CLI. You don't need a model API key to open the app.
 
-Once the app opens, [add your agents to a board](#follow-your-agents-work). If you already use Pi, you can also [browse your saved sessions](#no-lock-in-pi-is-the-proof).
+Once the app opens, [add your agents to a board](#follow-your-agents-work). If you already use Pi, you can also [browse your saved sessions](#no-lock-in).
 
 [Build the CLI from source](https://github.com/gitsense/gsc-cli) · [Runtime details](#runtime-details) · [Current support](#current-support-and-boundaries)
 
@@ -77,35 +77,36 @@ Below, Pi and Antigravity run in their terminals on the left. On the right, two 
 
 ## Why GitSense Chat?
 
-In the inventory image at the top, Claude Code replies with a `gsc-embed` that points to the inventory. You can search the table in GitSense Chat and keep talking to Claude Code in the same terminal.
+### Scale your attention
 
-A reply tells you what an agent last said. Its card can also tell you where the work stands. Ask the agent to update the card as it works and move it from Working to Done when it finishes. You and your other agents can read the same board.
-
-| [Hello world](#build-hello-world-together) | [Pizza party](#plan-a-pizza-party-with-your-agents) | [Git Review](#beyond-review-this-code) |
-|---|---|---|
-| Check a box to give Claude Code the next step. | See who has reviewed the order before Pi can approve it. | Compare findings beside the diff while you keep talking to Claude Code in its terminal. |
-
-### Build hello world, together
-
-See four coding agents work together on a tiny Rust program, each running in a different harness. [Claude Code](https://github.com/anthropics/claude-code) leads, [Pi](https://github.com/earendil-works/pi) writes hello world, [Codex](https://github.com/openai/codex) changes "Hello" to "Hey", and [Antigravity](https://github.com/google-antigravity/antigravity-cli) checks the change. With GitSense, they can message each other and do the work from their own terminals.
+In the hello world demo, four coding agents, each running in a different harness, build and review a tiny Rust program from their own terminals. [Claude Code](https://github.com/anthropics/claude-code) leads, [Pi](https://github.com/earendil-works/pi) writes hello world, [Codex](https://github.com/openai/codex) changes "Hello" to "Hey", and [Antigravity](https://github.com/google-antigravity/antigravity-cli) checks the change. They use GitSense to message each other.
 
 <p align="center">
   <a href="assets/readme-v2/hello-world-terminal-composite.webp"><img src="assets/readme-v2/hello-world-terminal-composite.webp" alt="A grid of four terminal panes before and after the demo. The left shows Claude Code, Pi, Codex and Antigravity ready to work. The right shows their terminal replies after the handoffs."></a>
 </p>
 
-A few messages in, you may be scrolling through several panes to see who's waiting for whom or find the diff. GitSense Chat gives you one board to follow the work. When you're ready to review, read the code, diff and sign-off on the board, or open the diff in your editor.
+The terminal panes show what each agent said. On the board, you can follow the handoff as it happens: cue Codex while Pi is compiling, and the Status table shows "Waiting for Pi."
 
-<p align="center">See it in action: <a href="#build-hello-world-together">Download the demo video</a> (MP4 · 0 MB · 0s)</p>
+<p align="center">See it in action: <a href="#scale-your-attention">Download the demo video</a> (MP4 · 0 MB · 0s)</p>
 
 <p align="center">
   <a href="assets/readme-v2/hello-world-final-board.webp"><img src="assets/readme-v2/hello-world-final-board.webp" alt="The finished GitSense Chat board. Artifacts and Status sit above Pi's Rust source, Codex's one-line diff and Antigravity's sign-off."></a>
 </p>
 
-### Plan a pizza party with your agents
+### Best tool for the job
 
-Yes, a pizza party. You already know what goes into an order, so it's easy to see which rules a program should check.
+Once Antigravity signs off, you can review the work at your own pace. Read Codex's one-line change on the board, or click **Diff** to open the same comparison in Zed. You can also open source files in your preferred editor or CSV files in your spreadsheet app.
 
-In this walkthrough, Antigravity picks the pizzas, and you can change them before you add them to the order. Pi decides whether there's enough pizza, and a helper checks that Claude Code and Codex have both reviewed the order before Pi can approve it. Asking for their reviews freezes the order, so everyone judges the same pizzas. Restaurant options appear only after Pi approves.
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/readme-v2/hello-world-review-in-chat-placeholder.png" alt="Screenshot placeholder for the expanded diff in GitSense Chat." width="100%"><br><strong>Review in GitSense Chat</strong></td>
+    <td width="50%" valign="top"><img src="assets/readme-v2/hello-world-open-in-zed-placeholder.gif" alt="GIF placeholder for clicking Diff in Artifacts and opening the change in Zed." width="100%"><br><strong>Open in Zed</strong></td>
+  </tr>
+</table>
+
+### Work better together
+
+In the pizza party demo, you stay in the loop while your agents put together an order. Antigravity picks the pizzas, and you can change them before you add them to the order. Pi decides whether there's enough pizza, and a helper checks that Claude Code and Codex have both reviewed the order before Pi can approve it. Asking for their reviews freezes the order, so everyone judges the same pizzas. Restaurant options appear only after Pi approves.
 
 <img src="assets/readme-v2/pizza-click-placeholder.png" alt="Image placeholder: Pi's reply in its terminal, next to the same reply shown as links on its card in GitSense Chat." width="100%">
 
@@ -122,25 +123,9 @@ Ask Pi, "What did we add to the order?" It can read the same card you see on the
 
 *Demo preview. Recordings to come.*
 
-### Beyond "review this code"
+### No lock-in
 
-Reviewing code with your agent is nothing new. After it replies, though, you're often scrolling back to find a comment, opening the diff to check it, or explaining the change again to get another opinion.
-
-[Git Review](https://github.com/gitsense/workflows/blob/main/git-review/README.md) is a GitSense Chat workflow in development. It keeps reviewers' findings together by file so you can check them against the diff and ask for another opinion. In the walkthrough, you start it from your agent's terminal:
-
-```text
-Run `gsc workflows help`, then start a Git Review workflow for my latest commit. I'll bring in other reviewers as we go.
-```
-
-In the demo, you keep talking to Claude Code in its terminal while you use the board to check what the reviewers found.
-
-<img src="assets/readme-v2/git-review-video-placeholder.png" alt="Git Review demo video placeholder." width="100%">
-
-*Video coming soon.*
-
-## No lock-in. Pi is the proof.
-
-If you stop using GitSense Chat, you can still talk to your agents in their own terminals. Pi saves its sessions locally, so you can resume a conversation without opening GitSense Chat. When you do open it, you can:
+Close GitSense Chat and keep talking to your agents in their own terminals. Pi is the proof: it saves its sessions locally, so you can resume a conversation without opening GitSense Chat. When you do open it, you can:
 
 - Search your sessions for "bug", create a Group from the matches, and add a lead agent to help you review them.
 - Open a session's Inspect view to see tool calls and their results.
@@ -149,7 +134,7 @@ If you stop using GitSense Chat, you can still talk to your agents in their own 
 
 <a href="assets/pi-sessions-page.png"><img src="assets/pi-sessions-page.png" alt="The Pi page in GitSense Chat lists 2,132 saved Pi sessions with filters on the left. Each session has Monitor in group, Inspect and Resume links, and the selected session's panel shows its token count and the files it read." width="100%"></a>
 
-### Inspect your Pi sessions
+#### Inspect your Pi sessions
 
 Select a session and open Inspect to see which files Pi read, check a failed tool call, or search its history.
 
@@ -205,7 +190,7 @@ In this Group, each agent has its own card. Choose how you want to see them:
 
 A skill can teach an agent how to review a change. A workflow defines how you and your agents work together. In a code review, that means deciding who checks the code, where their findings go, and what counts as reviewed.
 
-In the pizza walkthrough, Pi decides whether to approve the order. In Git Review, you decide whether a file is marked reviewed.
+In the pizza walkthrough, Pi decides whether to approve the order. In [Git Review](https://github.com/gitsense/workflows/blob/main/git-review/README.md), you decide whether a file is marked reviewed.
 
 You can adapt one of the [GitSense workflows](https://github.com/gitsense/workflows) or ask your agent to help you build one of your own. To get started, ask your agent to run `gsc workflows help` and describe what a script should check, when you want an agent's judgment, and which decisions you want to keep for yourself.
 
