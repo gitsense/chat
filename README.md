@@ -11,15 +11,9 @@
   <a href="#current-support-and-boundaries">Current support</a>
 </p>
 
-<p align="center"><strong>Your agents stay in their terminals.</strong></p>
+<p align="center"><strong>Your agents stay in their terminals. With GitSense Chat, they can do more.</strong></p>
 
-<a href="assets/readme-v2/imports-terminals-placeholder.png"><img src="assets/readme-v2/imports-terminals-placeholder.png" alt="Image placeholder: two terminal tabs side by side. One has Claude Code, Codex and Antigravity. The other has Pi and OpenCode." width="100%"></a>
-
-<p align="center">Five agents in two tabs, working as they always do.</p>
-
-<p align="center"><strong>With GitSense Chat, your agents can do more than you think.</strong></p>
-
-<a href="assets/readme-v2/imports-board-placeholder.png"><img src="assets/readme-v2/imports-board-placeholder.png" alt="Image placeholder: the same five agents on a GitSense Chat board. OpenCode is in Working, Antigravity and Pi are in Needs attention, and Claude Code and Codex are in Done, showing a searchable table and a diff." width="100%"></a>
+<a href="assets/readme-v2/imports-composite-placeholder.png"><img src="assets/readme-v2/imports-composite-placeholder.png" alt="Image placeholder: Claude Code, Codex, Antigravity, Pi and OpenCode in five terminals in one row. An arrow points down to the same agents on a GitSense Chat board: OpenCode in Working, Antigravity and Pi in Needs attention, and Claude Code and Codex in Done, showing a searchable table and a diff." width="100%"></a>
 
 <p align="center">Your agents organize themselves, and you can work with more than a text reply.</p>
 
