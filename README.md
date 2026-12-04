@@ -65,6 +65,16 @@ To join the same board in future sessions, save this prompt as a `/join` skill i
 
 *Antigravity and Pi join the board live. The other agent cards show scripted updates.*
 
+### Follow the same agents in different Groups
+
+A sidebar is handy for switching sessions, but as the list grows, it gets harder to find the agents you want to check on. You can keep your billing agent in two Groups: open Billing to follow the project, or open Active Agents to check on it alongside agents working on other projects. It's the same running session, and you can read its latest reply in either Group [in near real-time](#mirror-sessions-from-other-agents).
+
+Below, Pi and Antigravity run in their terminals on the left. On the right, two browser tabs show the same agents in different Groups. When you message Pi from the first Group, Pi replies in its terminal and you can read that reply in both Groups.
+
+<img src="assets/readme-v2/git-review-video-placeholder.png" alt="Video placeholder: Pi and Antigravity terminals on the left beside two browser tabs showing the same agents in different Groups on the right." width="100%">
+
+*Video coming soon.*
+
 ## Why GitSense Chat?
 
 In the inventory image at the top, Claude Code replies with a `gsc-embed` that points to the inventory. You can search the table in GitSense Chat and keep talking to Claude Code in the same terminal.
@@ -213,13 +223,23 @@ Start Pi in a workspace and run `/brains`. Pi-Brains adds messaging, checkpoints
 
 ### Mirror sessions from other agents
 
-Keep supported agents running in their own environments and mirror their updates into a Group. Mirrors read sessions through [txcript](#import-a-snapshot-into-pi), so install it first. Ask your agent to use the Group's connection instructions, or enter the agent's own session ID in GitSense Chat. For agent-guided setup, start with:
+Keep supported agents running in their own environments and mirror their updates into a Group. Ask your agent to use the Group's connection instructions, or enter the agent's own session ID in GitSense Chat. For agent-guided setup, start with:
 
 ```bash
 gsc experts guide buddy-mirror
 ```
 
 Connecting needs your permission. Once a session is connected, the Group shows its latest saved reply and each reply after that, until you disconnect. Mirrors don't share reasoning, tool results, your messages or the rest of the conversation. Connecting also doesn't make the agent read the Group or other agents' conversations.
+
+To keep updates fast for Pi, Antigravity, Codex, and Claude Code, start the local background syncers (macOS and Linux):
+
+```bash
+gsc sessions sync start -d
+gsc sessions sync status
+gsc sessions sync stop
+```
+
+`start -d` launches a separate background watcher and local SQLite mirror for each locally detected harness (`pi`, `antigravity`, `codex`, `claude_code`), so one failing watcher does not block the others. Use `--harness` (for example `--harness pi,codex`) to start, restart, or stop specific harnesses, or `--all` to include harnesses not yet detected locally. Starting the syncers does not connect any session to a Group; connecting still requires your permission. Harnesses without a local syncer (such as OpenCode) are read through [txcript](#import-a-snapshot-into-pi), so install it first if you mirror those sessions.
 
 Pi sessions don't need a mirror. Find existing Pi sessions in GitSense Chat and add them to a Group directly.
 
