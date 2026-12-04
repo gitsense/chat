@@ -67,7 +67,7 @@ To join the same board in future sessions, save this prompt as a `/join` skill i
 
 ### Follow the same agents in different Groups
 
-Tabs and sidebars help you find a session at a glance. Groups let you read several agents' replies together [in near real-time](#mirror-sessions-from-other-agents). Open Billing to compare a change with the reviewers' findings, or open Active Agents to see who needs an answer across projects. The same billing session can appear in both Groups.
+Tabs and sidebars help you switch between sessions. When you want to know where Billing stands, you still have to piece together what the agents said in their terminals. Open a Billing Group to read the billing agent's update alongside the reviewer's reply [in near real-time](#mirror-sessions-from-other-agents), without updates from unrelated projects. Keep the same billing session in Active Agents, too, so you can see who needs an answer when you check in across projects.
 
 Below, Pi and Antigravity run in their terminals on the left. On the right, two browser tabs show the same agents in different Groups. When you message Pi from the first Group, Pi replies in its terminal and you can read that reply in both Groups.
 
