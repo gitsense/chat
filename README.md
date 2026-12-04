@@ -6,15 +6,9 @@
 
 <p align="center">
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
-  <a href="#let-your-agents-keep-you-up-to-date">Follow your agents</a> &nbsp;·&nbsp;
-  <a href="#scale-your-attention">Hello world</a> &nbsp;·&nbsp;
-  <a href="#best-tool-for-the-job">Your tools</a> &nbsp;·&nbsp;
-  <a href="#work-better-together">Pizza party</a> &nbsp;·&nbsp;
-  <a href="#no-lock-in">No lock-in</a> &nbsp;·&nbsp;
-  <a href="#give-your-agents-a-breakout-room">Breakout rooms</a> &nbsp;·&nbsp;
-  <a href="#define-how-you-work-with-your-agents">Workflows</a> &nbsp;·&nbsp;
+  <a href="#why-gitsense-chat">Why GitSense Chat</a> &nbsp;·&nbsp;
   <a href="#security">Security</a> &nbsp;·&nbsp;
-  <a href="#roadmap">Roadmap</a>
+  <a href="#current-support-and-boundaries">Current support</a>
 </p>
 
 <p align="center"><strong>Your agents stay in their terminals.</strong></p>
