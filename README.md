@@ -11,7 +11,7 @@
   <a href="#current-support-and-boundaries">Current support</a>
 </p>
 
-<a href="assets/readme-v2/imports-composite-placeholder.png"><img src="assets/readme-v2/imports-composite-placeholder.png" alt="Image placeholder: Claude Code, Codex, Antigravity, Pi and OpenCode in five terminals in one row. An arrow points down to the same agents on a GitSense Chat board: OpenCode in Working, Antigravity and Pi in Needs attention, and Claude Code and Codex in Done, showing a searchable table and a diff." width="100%"></a>
+<a href="assets/readme-v2/imports-composite-placeholder.png"><img src="assets/readme-v2/imports-composite-placeholder.png" alt="Image placeholder: Claude Code, Antigravity, Codex, Pi and OpenCode in five terminals in one row, above the same agents on a GitSense Chat board: OpenCode in Working, Antigravity and Pi in Needs attention, and Claude Code and Codex in Done, showing a searchable table and a diff." width="100%"></a>
 
 <p align="center">Your agents organize themselves, and you can work with more than a text reply.</p>
 
