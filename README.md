@@ -43,7 +43,7 @@ Once the app opens, [add your agents to a board](#let-your-agents-keep-you-up-to
 
 ## Let your agents keep you up to date
 
-Each agent you add to the board gets a card, so you can read their latest replies in one place. You can also ask agents to update their cards as they work and move them to Done when they finish.
+Create a Group, a shared board for the agents you want to follow together. Each agent gets a card with its latest reply. Tell your agents how you'd like them to keep you up to date. They can change how their cards look and move them between sections, such as from "Working" to "Done".
 
 <p align="center">See it in action: <a href="assets/follow-your-agents-work.mp4?raw=true">Download the demo video</a> (MP4 · 14.4 MB · 2:44)</p>
 
@@ -51,7 +51,7 @@ Each agent you add to the board gets a card, so you can read their latest replie
 
 *Antigravity and Pi join the board live. The other agent cards show scripted updates.*
 
-To try it, create a shared board called a Group from your terminal:
+Try it from your terminal:
 
 ```sh
 gsc groups create --name "ACME project" --alias acme-project
