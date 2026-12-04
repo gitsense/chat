@@ -79,6 +79,11 @@ In the demo, Pi runs in its terminal on the left, with **Billing** and **Active 
 
 ## Why GitSense Chat?
 
+- [Scale your attention](#scale-your-attention): See who's working and who's waiting without checking every terminal.
+- [Best tool for the job](#best-tool-for-the-job): Review on the board or open the result in a tool you already use.
+- [Work better together](#work-better-together): See what your agents have reviewed and where they need your input.
+- [No lock-in](#no-lock-in): Close Chat and keep working in the same terminal sessions.
+
 ### Scale your attention
 
 In the hello world demo, four coding agents, each running in a different harness, build and review a tiny Rust program from their own terminals. [Claude Code](https://github.com/anthropics/claude-code) leads, [Pi](https://github.com/earendil-works/pi) writes hello world, [Codex](https://github.com/openai/codex) changes "Hello" to "Hey", and [Antigravity](https://github.com/google-antigravity/antigravity-cli) checks the change. They use GitSense to message each other.
