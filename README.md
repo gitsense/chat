@@ -87,17 +87,17 @@ A reply tells you what an agent last said. Its card can also tell you where the 
 
 ### Build hello world, together
 
-Every demo needs a hello world. In this one, Claude Code, [Pi](https://github.com/earendil-works/pi), Codex and [Antigravity](https://antigravity.google/) build and review a tiny Rust program from their own terminals. You choose when to cue the next agent.
-
-When you need another provider's model or coding tool for one step, opening another pane is easy. A few handoffs later, you may be scrolling through several panes to find the diff or see who's waiting for whom.
-
-GitSense lets the agents message each other from their terminals. GitSense Chat gives you a board to follow the work. Check the box for Codex while Pi is still compiling, and the Status table shows Codex waiting for Pi. When the work is done, you can review the code, diff and sign-off on the same board.
+See how four different coding tools work together on one tiny Rust program. Claude Code leads, [Pi](https://github.com/earendil-works/pi) writes hello world, Codex changes "Hello" to "Hey", and [Antigravity](https://antigravity.google/) checks the change. With GitSense, they can message each other and do the work from their own terminals.
 
 <p align="center">
-  <a href="assets/readme-v2/hello-world-terminal-composite.png"><img src="assets/readme-v2/hello-world-terminal-composite.png" alt="Claude Code, Pi, Codex and Antigravity in a grid of terminal panes. The right side repeats the grid as a placeholder for the results screenshot."></a>
+  <a href="assets/readme-v2/hello-world-terminal-composite.webp"><img src="assets/readme-v2/hello-world-terminal-composite.webp" alt="A grid of four terminal panes before and after the demo. The left shows Claude Code, Pi, Codex and Antigravity ready to work. The right shows their terminal replies after the handoffs."></a>
 </p>
 
-*Layout preview. The right side will show the results when the demo is recorded.*
+A few messages in, you may be scrolling through several panes to see who's waiting for whom or find the diff. GitSense Chat gives you one board to follow the work. When you're ready to review, read the code, diff and sign-off on the board, or open the diff in your editor.
+
+<p align="center">
+  <a href="assets/readme-v2/hello-world-final-board.webp"><img src="assets/readme-v2/hello-world-final-board.webp" alt="The finished GitSense Chat board. Artifacts and Status sit above Pi's Rust source, Codex's one-line diff and Antigravity's sign-off."></a>
+</p>
 
 To set up your own guide, ask your agent to run `gsc sessions hooks --help`. It will propose a hook program. The program runs as you, so review it before you turn it on.
 
