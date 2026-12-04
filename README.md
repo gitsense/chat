@@ -67,7 +67,15 @@ To join the same board in future sessions, save that prompt as a `/join` skill.
 
 If Claude Code is running in a detached tmux session, you can [mirror its replies](#mirror-sessions-from-other-agents) to the board without reattaching. The mirror shares the agent's replies, not your prompts or its tool logs. Pi sessions can be added directly.
 
-## Give yourself more ways to follow the work
+## Why GitSense Chat?
+
+- [Same session, different perspectives](#give-yourself-more-ways-to-follow-the-work): Follow one project or see who needs you across projects.
+- [Scale your attention](#scale-your-attention): See who's working and who's waiting without checking every terminal.
+- [Best tool for the job](#best-tool-for-the-job): Review on the board or open the result in a tool you already use.
+- [Work better together](#work-better-together): See what your agents have reviewed and where they need your input.
+- [No lock-in](#no-lock-in): Close Chat and keep working in the same terminal sessions.
+
+### Give yourself more ways to follow the work
 
 Tabs and sidebars help you switch between sessions. Groups let you follow related agents on one board, and the same session can appear in more than one Group.
 
@@ -76,13 +84,6 @@ Put the billing agent and its reviewer in **Billing** to read their updates toge
 In the demo, Pi runs in its terminal on the left, with **Billing** and **Active Agents** side by side on the right. We ask Pi for a UUID in its terminal. The same reply appears on both boards in near real time.
 
 *Video coming soon.*
-
-## Why GitSense Chat?
-
-- [Scale your attention](#scale-your-attention): See who's working and who's waiting without checking every terminal.
-- [Best tool for the job](#best-tool-for-the-job): Review on the board or open the result in a tool you already use.
-- [Work better together](#work-better-together): See what your agents have reviewed and where they need your input.
-- [No lock-in](#no-lock-in): Close Chat and keep working in the same terminal sessions.
 
 ### Scale your attention
 
