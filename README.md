@@ -65,13 +65,13 @@ To join the same board in future sessions, save this prompt as a `/join` skill i
 
 *Antigravity and Pi join the board live. The other agent cards show scripted updates.*
 
-### Follow the same agents in different Groups
+## Give yourself more ways to follow the work
 
-Tabs and sidebars help you switch between sessions. When you want to know where Billing stands, you still have to piece together what the agents said in their terminals. Open a Billing Group to read the billing agent's update alongside the reviewer's reply [in near real-time](#mirror-sessions-from-other-agents), without updates from unrelated projects. Keep the same billing session in Active Agents, too, so you can see who needs an answer when you check in across projects.
+Tabs and sidebars help you switch between sessions. Groups let you follow related agents on one board, and the same session can appear in more than one Group.
 
-Below, Pi and Antigravity run in their terminals on the left. On the right, two browser tabs show the same agents in different Groups. When you message Pi from the first Group, Pi replies in its terminal and you can read that reply in both Groups.
+Put the billing agent and its reviewer in **Billing** to read their updates together. Add the same billing session to **Active Agents**, too, so you can see who needs an answer across projects.
 
-<img src="assets/readme-v2/git-review-video-placeholder.png" alt="Video placeholder: Pi and Antigravity terminals on the left beside two browser tabs showing the same agents in different Groups on the right." width="100%">
+In the demo, Pi runs in its terminal on the left, with **Billing** and **Active Agents** side by side on the right. We ask Pi for a UUID in its terminal. The same reply appears on both boards in near real time.
 
 *Video coming soon.*
 
