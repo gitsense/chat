@@ -95,11 +95,11 @@ See four coding agents work together on a tiny Rust program, each running in a d
 
 A few messages in, you may be scrolling through several panes to see who's waiting for whom or find the diff. GitSense Chat gives you one board to follow the work. When you're ready to review, read the code, diff and sign-off on the board, or open the diff in your editor.
 
+<p align="center">See it in action: <a href="#build-hello-world-together">Download the demo video</a> (MP4 · 0 MB · 0s)</p>
+
 <p align="center">
   <a href="assets/readme-v2/hello-world-final-board.webp"><img src="assets/readme-v2/hello-world-final-board.webp" alt="The finished GitSense Chat board. Artifacts and Status sit above Pi's Rust source, Codex's one-line diff and Antigravity's sign-off."></a>
 </p>
-
-To set up your own guide, ask your agent to run `gsc sessions hooks --help`. It will propose a hook program. The program runs as you, so review it before you turn it on.
 
 ### Plan a pizza party with your agents
 
