@@ -1,6 +1,6 @@
 <h1 align="center">GitSense Chat</h1>
 
-<p align="center">GitSense Chat is a local web app where you decide how your coding agents keep you up to date. They stay in their own terminals, and in your browser you can do more with the same reply.</p>
+<p align="center">GitSense Chat is a local web app for keeping track of your coding agents. They stay in their own terminals, and you can do more with the same reply in your browser.</p>
 
 <p align="center">
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
