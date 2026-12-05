@@ -19,15 +19,15 @@
 
 ## GitSense Chat in 60 seconds
 
-Watch five coding agents, each in a different harness, join the same board.
+Watch five coding agents, each in a different harness, join the same board. See who needs an answer and reply right there.
 
 <table>
   <tr>
-    <td width="40%" valign="middle"><strong>More ways for your agents to help you</strong><br>See what Claude Code and Codex finished and why Pi is waiting for you.</td>
+    <td width="40%" valign="middle"><strong>Give your agents more ways to help you</strong><br>See what Claude Code and Codex finished and why Pi is waiting for you.</td>
     <td width="60%"><a href="assets/readme/more-than-spinners-placeholder.png"><img src="assets/readme/more-than-spinners-placeholder.png" alt="Part 1 preview: OpenCode is in Ready, Antigravity is in Working, Pi is in Needs attention, and Claude Code and Codex are in Done." width="100%"></a></td>
   </tr>
   <tr>
-    <td width="40%" valign="middle"><strong>More ways to work with your agents</strong><br>Answer Pi right in its card without switching to the Customers tab.</td>
+    <td width="40%" valign="middle"><strong>Give yourself more ways to work with your agents</strong><br>Answer Pi right in its card without switching to the Customers tab.</td>
     <td width="60%"><a href="assets/readme/more-ways-to-work-together-placeholder.png"><img src="assets/readme/more-ways-to-work-together-placeholder.png" alt="Part 2 preview: you answer Pi in its card, and Pi moves itself to Done." width="100%"></a></td>
   </tr>
 </table>
