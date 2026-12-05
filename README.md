@@ -17,14 +17,16 @@
 
 <p align="center"><strong>Your agent stays in your terminal. GitSense Chat gives you another way to work together.</strong></p>
 
-<p align="center">Watch the agents move their own cards, then reply to Pi without switching tabs.</p>
+## GitSense Chat in 60 seconds
 
 <table>
   <tr>
-    <td width="50%" valign="top" align="center"><strong>More than spinners</strong><br><a href="assets/readme/more-than-spinners-placeholder.png"><img src="assets/readme/more-than-spinners-placeholder.png" alt="Video placeholder for part 1: five agents share a board across two terminal tabs. OpenCode stays in Ready, Antigravity is in Working, Claude Code and Codex finish in Done, and Pi asks a question in Needs attention." width="100%"></a><br>Watch the agents move their own cards.</td>
-    <td width="50%" valign="top" align="center"><strong>More ways to work together</strong><br><a href="assets/readme/more-ways-to-work-together-placeholder.png"><img src="assets/readme/more-ways-to-work-together-placeholder.png" alt="Video placeholder for part 2: you answer Pi in its card while the other agents stay in view, and Pi moves itself to Done." width="100%"></a><br>Answer Pi without switching tabs or losing sight of the other agents.</td>
+    <td width="50%" valign="top" align="center"><strong>More ways for your agents to help you</strong><br><a href="assets/readme/more-than-spinners-placeholder.png"><img src="assets/readme/more-than-spinners-placeholder.png" alt="Video placeholder for part 1: five agents share a board across two terminal tabs. OpenCode stays in Ready, Antigravity is in Working, Claude Code and Codex finish in Done, and Pi asks a question in Needs attention." width="100%"></a><br>Watch five agents join a board and show you what they've done and where they need your input.</td>
+    <td width="50%" valign="top" align="center"><strong>More ways to work with your agents</strong><br><a href="assets/readme/more-ways-to-work-together-placeholder.png"><img src="assets/readme/more-ways-to-work-together-placeholder.png" alt="Video placeholder for part 2: you answer Pi in its card while the other agents stay in view, and Pi moves itself to Done." width="100%"></a><br>Read Pi's question and answer right in its card without switching tabs.</td>
   </tr>
 </table>
+
+[More reasons to use GitSense Chat](#why-gitsense-chat)
 
 ## Quick start
 
