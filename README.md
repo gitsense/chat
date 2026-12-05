@@ -9,9 +9,9 @@
   <a href="#current-support-and-boundaries">Current support</a>
 </p>
 
-<h3 align="center">Same agents. More possibilities.</h3>
-
 <a href="assets/readme/hero-demo-start-terminals.png"><img src="assets/readme/hero-demo-start-terminals.png" alt="Claude Code, Antigravity, Codex, Pi and OpenCode side by side in five terminal panes." width="100%"></a>
+
+<h3 align="center">Same agents. More possibilities.</h3>
 
 <img src="assets/readme/hero-demo-down-arrow.png" alt="" width="100%">
 
