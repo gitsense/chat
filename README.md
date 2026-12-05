@@ -9,6 +9,8 @@
   <a href="#current-support-and-boundaries">Current support</a>
 </p>
 
+<h3 align="center">Same agents. Same replies. More possibilities.</h3>
+
 <a href="assets/readme/hero-terminal-composite-full.webp"><img src="assets/readme/hero-terminal-composite.webp" alt="Five agents in the same terminal panes at two points in the demo: new sessions on the left and their updates after work starts on the right." width="100%"></a>
 
 <a href="assets/readme/hero-demo-final-app.png"><img src="assets/readme/hero-demo-final-app.png" alt="The same agents on a GitSense Chat board. OpenCode is in Ready, Antigravity is in Working, and Pi is in Needs attention. In Done, Codex shows an importer diff and Claude Code shows a searchable table of order imports." width="100%"></a>
