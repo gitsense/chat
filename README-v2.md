@@ -3,8 +3,9 @@
 <p align="center">GitSense Chat is a local web app for following your coding agents. They stay in their terminals. In your browser, you can do more with the same replies and set up workflows that define who does what and who approves it.</p>
 
 <p align="center">
+  <a href="#plan-a-pizza-party">Plan a pizza party</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
-  <a href="#scale-your-attention">Scale your attention</a> &nbsp;·&nbsp;
+  <a href="#work-with-your-agents-on-a-board">Agent boards</a> &nbsp;·&nbsp;
   <a href="#no-lock-in">No lock-in</a> &nbsp;·&nbsp;
   <a href="#security">Security</a>
 </p>
@@ -15,7 +16,9 @@
 
 <a href="assets/readme/hero-demo-final-app.png"><img src="assets/readme/hero-demo-final-app.png" alt="On the board, OpenCode is in Ready, Antigravity is in Working, and Pi is in Needs attention. In Done, Codex shows an importer diff and Claude Code shows a searchable table of order imports." width="100%"></a>
 
-## Same agents. Better pizza party?
+## Plan a pizza party
+
+Ask Pi to set up the board, then bring in your team. Work with Antigravity to pick the pizzas and adjust the toppings yourself. Every card is an agent, including **Your Order**, which shows the choices you've saved.
 
 <table>
   <tr>
@@ -28,13 +31,15 @@
 
 <!-- Capture before requesting reviews: show the two pizza types in Your Order, the notice on Add controls, and the unsent review request in the Pizza Party Lead's message box. -->
 
-Every card on this board is an agent. Pick the pizzas with Antigravity and adjust the toppings yourself. **Your Order** shows the choices you've saved.
-
 Note how **Add controls** confirms that both pizza types are in the order and tells you to ask the lead for reviews. A program checks the saved order and updates the card without a model call.
 
 When you're ready, tell the **Pizza Party Lead**: "Ask Claude Code and Codex to review the order." Once the review request is accepted, the order is frozen so both reviewers see the same choices. Pi then decides if there's enough for everyone.
 
 For help along the way, click **Offline** in the bottom-left corner of the **Steps** card, choose **Start agent**, and ask, "How do I request reviews?"
+
+### Talk to your data
+
+After Pi approves the order, **Restaurants** shows a table of sample options while its agent is offline. Ask the lead for the Restaurants handoff, then start the agent and paste it in. Ask, "Which restaurant is closest to our demo office?" The agent answers in a table using sample distances, without looking up your location.
 
 [More recipes for working with your agents](https://github.com/gitsense/workflows)
 
@@ -60,7 +65,7 @@ Once the app opens, [create a board and bring your agents in](#create-a-board-an
 
 [Build the CLI from source](https://github.com/gitsense/gsc-cli) · [Runtime details](#runtime-details) · [Current support](#current-support-and-boundaries)
 
-## Scale your attention
+## Work with your agents on a board
 
 A spinner can tell you who's busy. Tabs and side panels help you find a session. On a GitSense Chat board, you can see who needs an answer and review what the others finished without opening every terminal.
 
@@ -149,7 +154,7 @@ Read Codex's change on the board or click **Diff** to open the same comparison i
 
 ## No lock-in
 
-In [Scale your attention](#scale-your-attention), the agents work in their own terminals. Close GitSense Chat and keep working in those same sessions. Pi also saves its sessions locally, so you can resume a saved session from the terminal without opening Chat.
+The agents in the [board demos](#work-with-your-agents-on-a-board) work in their own terminals. Close GitSense Chat and keep working in those same sessions. Pi also saves its sessions locally, so you can resume a saved session from the terminal without opening Chat.
 
 When you do open Chat, you can search your saved Pi sessions, group the matches, or ask a lead to help you review them. Use **Inspect** to see files, tool calls, and errors. Use **Resume** to copy the command and pick up the conversation in your terminal.
 
