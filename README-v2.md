@@ -1,6 +1,6 @@
 <h1 align="center">GitSense Chat</h1>
 
-<p align="center">GitSense Chat is a local web app where you can follow your coding agents and decide how you work together. They stay in their own terminals, and you can do more with the same reply in your browser.</p>
+<p align="center">GitSense Chat is a local web app for following your coding agents. They stay in their terminals. In your browser, you can do more with the same replies and set up workflows that define who does what and who approves it.</p>
 
 <p align="center">
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
@@ -15,7 +15,7 @@
 
 <a href="assets/readme/hero-demo-final-app.png"><img src="assets/readme/hero-demo-final-app.png" alt="On the board, OpenCode is in Ready, Antigravity is in Working, and Pi is in Needs attention. In Done, Codex shows an importer diff and Claude Code shows a searchable table of order imports." width="100%"></a>
 
-<h3 align="center">Same agents. Better pizza party.</h3>
+## Same agents. Better pizza party?
 
 Pick the pizzas with Antigravity, ask Claude Code and Codex to review the order, then let Pi decide if there's enough for everyone.
 
