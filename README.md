@@ -13,7 +13,7 @@
 
 <a href="assets/readme/hero-demo-start-terminals.png"><img src="assets/readme/hero-demo-start-terminals.png" alt="Claude Code, Antigravity, Codex, Pi and OpenCode side by side in five terminal panes." width="100%"></a>
 
-<p align="center"><strong>Your agents stay in your terminal. GitSense Chat gives them more ways to help.</strong></p>
+<h3 align="center">Your agents stay in your terminal. GitSense Chat gives them more ways to help.</h3>
 
 <img src="assets/readme/hero-demo-down-arrow.png" alt="" width="100%">
 
