@@ -19,10 +19,16 @@
 
 ## GitSense Chat in 60 seconds
 
+Watch five coding agents, each in a different harness, join the same board.
+
 <table>
   <tr>
-    <td width="50%" valign="top" align="center"><strong>More ways for your agents to help you</strong><br><a href="assets/readme/more-than-spinners-placeholder.png"><img src="assets/readme/more-than-spinners-placeholder.png" alt="Video placeholder for part 1: five agents share a board across two terminal tabs. OpenCode stays in Ready, Antigravity is in Working, Claude Code and Codex finish in Done, and Pi asks a question in Needs attention." width="100%"></a><br>Watch five agents join a board and show you what they've done and where they need your input.</td>
-    <td width="50%" valign="top" align="center"><strong>More ways to work with your agents</strong><br><a href="assets/readme/more-ways-to-work-together-placeholder.png"><img src="assets/readme/more-ways-to-work-together-placeholder.png" alt="Video placeholder for part 2: you answer Pi in its card while the other agents stay in view, and Pi moves itself to Done." width="100%"></a><br>Read Pi's question and answer right in its card without switching tabs.</td>
+    <td width="40%" valign="middle"><strong>More ways for your agents to help you</strong><br>See what Claude Code and Codex finished and why Pi is waiting for you.</td>
+    <td width="60%"><a href="assets/readme/more-than-spinners-placeholder.png"><img src="assets/readme/more-than-spinners-placeholder.png" alt="Part 1 preview: OpenCode is in Ready, Antigravity is in Working, Pi is in Needs attention, and Claude Code and Codex are in Done." width="100%"></a></td>
+  </tr>
+  <tr>
+    <td width="40%" valign="middle"><strong>More ways to work with your agents</strong><br>Answer Pi right in its card without switching to the Customers tab.</td>
+    <td width="60%"><a href="assets/readme/more-ways-to-work-together-placeholder.png"><img src="assets/readme/more-ways-to-work-together-placeholder.png" alt="Part 2 preview: you answer Pi in its card, and Pi moves itself to Done." width="100%"></a></td>
   </tr>
 </table>
 
