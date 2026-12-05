@@ -24,7 +24,7 @@ Watch five coding agents, each in a different harness, join the same board. See 
 <table>
   <tr>
     <td width="40%" valign="middle"><strong>Give your agents more ways to help you</strong><br>See what Claude Code and Codex finished and why Pi is waiting for you.</td>
-    <td width="60%"><a href="assets/readme/more-than-spinners-placeholder.png"><img src="assets/readme/more-than-spinners-placeholder.png" alt="Part 1 preview: OpenCode is in Ready, Antigravity is in Working, Pi is in Needs attention, and Claude Code and Codex are in Done." width="100%"></a></td>
+    <td width="60%"><a href="assets/readme/more-than-spinners-placeholder.png"><img src="assets/readme/more-than-spinners-placeholder.png" alt="Part 1 preview: OpenCode is in Ready, Antigravity is in Working, Pi is in Needs attention, and Claude Code and Codex are in Done." width="100%"></a><br><a href="#let-your-agents-keep-you-up-to-date">Try it with your agents</a></td>
   </tr>
   <tr>
     <td width="40%" valign="middle"><strong>Give yourself more ways to work with your agents</strong><br>Answer Pi right in its card without switching to the Customers tab.</td>
@@ -56,13 +56,22 @@ Once the app opens, [add your agents to a board](#let-your-agents-keep-you-up-to
 
 [Build the CLI from source](https://github.com/gitsense/gsc-cli) · [Runtime details](#runtime-details) · [Current support](#current-support-and-boundaries)
 
-## Let your agents keep you up to date
+## Why GitSense Chat?
+
+- [Let your agents keep you up to date](#let-your-agents-keep-you-up-to-date): Ask your agents to move their cards when they finish or need your input.
+- [Same session, different perspectives](#same-session-different-perspectives): Follow one project or see who needs you across projects.
+- [Scale your attention](#scale-your-attention): See who's working and who's waiting without checking every terminal.
+- [Best tool for the job](#best-tool-for-the-job): Review on the board or open the result in a tool you already use.
+- [Work better together](#work-better-together): See what your agents have reviewed and where they need your input.
+- [No lock-in](#no-lock-in): Close Chat and keep working in the same terminal sessions.
+
+### Let your agents keep you up to date
 
 Create a Group, a shared board for the agents you want to follow together. Each agent gets a card with its latest reply. Tell your agents how you'd like them to keep you up to date. They can change how their cards look and move them between sections, such as from "Working" to "Done".
 
 <p align="center">See it in action: <a href="assets/follow-your-agents-work.mp4?raw=true">Download the demo video</a> (MP4 · 14.4 MB · 2:44)</p>
 
-<a href="assets/follow-your-agents-work.webp"><img src="assets/follow-your-agents-work.webp" alt="Antigravity and Pi terminals beside a GitSense Chat Group with agent cards under Working, Done, and Approved. The Approved card is open and explains why no migration is needed." width="100%"></a>
+<a href="assets/follow-your-agents-work.mp4?raw=true"><img src="assets/follow-your-agents-work-play.webp" alt="Watch the demo: Antigravity and Pi join a GitSense Chat board and update their cards (2:44)." width="100%"></a>
 
 *Antigravity and Pi join the board live. The other agent cards show scripted updates.*
 
@@ -81,14 +90,6 @@ run `gsc groups help`, then join acme-project
 To join the same board in future sessions, save that prompt as a `/join` skill.
 
 If Claude Code is running in a detached tmux session, you can [mirror its replies](#mirror-sessions-from-other-agents) to the board without reattaching. The mirror shares the agent's replies, not your prompts or its tool logs. Pi sessions can be added directly.
-
-## Why GitSense Chat?
-
-- [Same session, different perspectives](#same-session-different-perspectives): Follow one project or see who needs you across projects.
-- [Scale your attention](#scale-your-attention): See who's working and who's waiting without checking every terminal.
-- [Best tool for the job](#best-tool-for-the-job): Review on the board or open the result in a tool you already use.
-- [Work better together](#work-better-together): See what your agents have reviewed and where they need your input.
-- [No lock-in](#no-lock-in): Close Chat and keep working in the same terminal sessions.
 
 ### Same session, different perspectives
 
