@@ -23,7 +23,7 @@ Every card on this board is an agent. Pick the pizzas with Antigravity and adjus
 
 <!-- Capture before requesting reviews: show the two pizza types in Your Order, the limit notice on Add controls, and the unsent review request in the Pizza Party Lead's message box. -->
 
-Note how the **Add controls** agent's card explains why you can't add a third pizza type. A program checks the saved order and updates the card without waking the agent.
+Note how **Add controls** confirms that both pizza types are in the order and tells you to ask the lead for reviews. A program checks the saved order and updates the card without a model call.
 
 When you're ready, tell the **Pizza Party Lead**: "Ask Claude Code and Codex to review the order." Once the review request is accepted, the order is frozen so both reviewers see the same choices. Pi then decides if there's enough for everyone.
 
