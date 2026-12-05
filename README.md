@@ -1,7 +1,5 @@
 <h1 align="center">GitSense Chat</h1>
 
-<h3 align="center">Same agents. More possibilities.</h3>
-
 <p align="center">GitSense Chat is a local web app where you decide how your coding agents keep you up to date. They stay in their own terminals, and in your browser you can do more with the same reply.</p>
 
 <p align="center">
@@ -10,6 +8,8 @@
   <a href="#security">Security</a> &nbsp;·&nbsp;
   <a href="#current-support-and-boundaries">Current support</a>
 </p>
+
+<h3 align="center">Same agents. More possibilities.</h3>
 
 <a href="assets/readme/hero-demo-start-terminals.png"><img src="assets/readme/hero-demo-start-terminals.png" alt="Claude Code, Antigravity, Codex, Pi and OpenCode side by side in five terminal panes." width="100%"></a>
 
