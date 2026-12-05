@@ -17,9 +17,17 @@
 
 ## Same agents. Better pizza party?
 
-Pick the pizzas with Antigravity, ask Claude Code and Codex to review the order, then let Pi decide if there's enough for everyone.
+Every card on this board is an agent. Pick the pizzas with Antigravity and adjust the toppings yourself. **Your Order** shows the choices you've saved.
 
 *Pizza party preview and video to come.*
+
+<!-- Capture before requesting reviews: show the two pizza types in Your Order, the limit notice on Add controls, and the unsent review request in the Pizza Party Lead's message box. -->
+
+Note how the **Add controls** agent's card explains why you can't add a third pizza type. A program checks the saved order and updates the card without waking the agent.
+
+When you're ready, tell the **Pizza Party Lead**: "Ask Claude Code and Codex to review the order." Once the review request is accepted, the order is frozen so both reviewers see the same choices. Pi then decides if there's enough for everyone.
+
+For help along the way, click **Offline** in the bottom-left corner of the **Steps** card, choose **Start agent**, and ask, "How do I request reviews?"
 
 [More recipes for working with your agents](https://github.com/gitsense/workflows)
 
@@ -48,6 +56,12 @@ Once the app opens, [create a board and bring your agents in](#create-a-board-an
 ## Scale your attention
 
 A spinner can tell you who's busy. Tabs and side panels help you find a session. On a GitSense Chat board, you can see who needs an answer and review what the others finished without opening every terminal.
+
+- [Get your agents onto one board](#create-a-board-and-bring-your-agents-in)
+- [Catch up on one project or across projects](#catch-up-faster)
+- [Ask a lead to gather the team's replies](#give-yourself-a-lead)
+- [Recognize an agent as its card moves](#more-than-a-session-name)
+- [See who's waiting and what's ready to review](#follow-the-work-in-one-place)
 
 ### Create a board and bring your agents in
 
