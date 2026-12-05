@@ -11,14 +11,16 @@
   <a href="#current-support-and-boundaries">Current support</a>
 </p>
 
-<a href="assets/readme-v2/imports-composite-placeholder.png"><img src="assets/readme-v2/imports-composite-placeholder.png" alt="Image placeholder: Claude Code, Antigravity, Codex, Pi and OpenCode in five terminals in one row, above the same agents on a GitSense Chat board: OpenCode in Working, Antigravity and Pi in Needs attention, and Claude Code and Codex in Done, showing a searchable table and a diff." width="100%"></a>
+<a href="assets/readme/hero-demo-start-terminals.png"><img src="assets/readme/hero-demo-start-terminals.png" alt="Claude Code, Antigravity, Codex, Pi and OpenCode side by side in five terminal panes." width="100%"></a>
+
+<a href="assets/readme/hero-demo-final-app.png"><img src="assets/readme/hero-demo-final-app.png" alt="The same agents on a GitSense Chat board. OpenCode is in Ready, Antigravity is in Working, and Pi is in Needs attention. In Done, Codex shows an importer diff and Claude Code shows a searchable table of order imports." width="100%"></a>
 
 <p align="center">Your agents organize themselves, and you can work with more than a text reply.</p>
 
 <table>
   <tr>
-    <td width="50%" valign="top" align="center"><strong>More than spinners</strong><br><a href="assets/readme-v2/more-than-spinners-placeholder.png"><img src="assets/readme-v2/more-than-spinners-placeholder.png" alt="Video placeholder for part 1: five agents in two terminal tabs move their own cards. Claude Code and Codex finish in Done, and Antigravity and Pi ask questions in Needs attention." width="100%"></a><br>Watch the agents move their own cards.</td>
-    <td width="50%" valign="top" align="center"><strong>More ways to work together</strong><br><a href="assets/readme-v2/more-ways-to-work-together-placeholder.png"><img src="assets/readme-v2/more-ways-to-work-together-placeholder.png" alt="Video placeholder for part 2: you answer Antigravity in its terminal and Pi in its card, and both move themselves to Done." width="100%"></a><br>Answer Antigravity in its terminal and Pi in its card.</td>
+    <td width="50%" valign="top" align="center"><strong>More than spinners</strong><br><a href="assets/readme/more-than-spinners-placeholder.png"><img src="assets/readme/more-than-spinners-placeholder.png" alt="Video placeholder for part 1: five agents share a board across two terminal tabs. OpenCode stays in Ready, Antigravity is in Working, Claude Code and Codex finish in Done, and Pi asks a question in Needs attention." width="100%"></a><br>Watch the agents move their own cards.</td>
+    <td width="50%" valign="top" align="center"><strong>More ways to work together</strong><br><a href="assets/readme/more-ways-to-work-together-placeholder.png"><img src="assets/readme/more-ways-to-work-together-placeholder.png" alt="Video placeholder for part 2: you answer Pi in its card while the other agents stay in view, and Pi moves itself to Done." width="100%"></a><br>Answer Pi without switching tabs or losing sight of the other agents.</td>
   </tr>
 </table>
 
@@ -93,7 +95,7 @@ In the demo, Pi runs in its terminal on the left, with **Billing** and **Active 
 In the hello world demo, four coding agents, each running in a different harness, build and review a tiny Rust program from their own terminals. [Claude Code](https://github.com/anthropics/claude-code) leads, [Pi](https://github.com/earendil-works/pi) writes hello world, [Codex](https://github.com/openai/codex) changes "Hello" to "Hey", and [Antigravity](https://github.com/google-antigravity/antigravity-cli) checks the change. They use GitSense to message each other.
 
 <p align="center">
-  <a href="assets/readme-v2/hello-world-terminal-composite.webp"><img src="assets/readme-v2/hello-world-terminal-composite.webp" alt="A grid of four terminal panes before and after the demo. The left shows Claude Code, Pi, Codex and Antigravity ready to work. The right shows their terminal replies after the handoffs."></a>
+  <a href="assets/readme/hello-world-terminal-composite.webp"><img src="assets/readme/hello-world-terminal-composite.webp" alt="A grid of four terminal panes before and after the demo. The left shows Claude Code, Pi, Codex and Antigravity ready to work. The right shows their terminal replies after the handoffs."></a>
 </p>
 
 The terminal panes show what each agent said. On the board, you can follow the handoff as it happens: cue Codex while Pi is compiling, and the Status table shows "Waiting for Pi."
@@ -101,7 +103,7 @@ The terminal panes show what each agent said. On the board, you can follow the h
 <p align="center">See it in action: <a href="#scale-your-attention">Download the demo video</a> (MP4 · 0 MB · 0s)</p>
 
 <p align="center">
-  <a href="assets/readme-v2/hello-world-final-board.webp"><img src="assets/readme-v2/hello-world-final-board.webp" alt="The finished GitSense Chat board. Artifacts and Status sit above Pi's Rust source, Codex's one-line diff and Antigravity's sign-off."></a>
+  <a href="assets/readme/hello-world-final-board.webp"><img src="assets/readme/hello-world-final-board.webp" alt="The finished GitSense Chat board. Artifacts and Status sit above Pi's Rust source, Codex's one-line diff and Antigravity's sign-off."></a>
 </p>
 
 ### Best tool for the job
@@ -110,8 +112,8 @@ Once Antigravity signs off, you can review the work at your own pace. Read Codex
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="assets/readme-v2/hello-world-review-in-chat-placeholder.png" alt="Screenshot placeholder for the expanded diff in GitSense Chat." width="100%"><br><strong>Review in GitSense Chat</strong></td>
-    <td width="50%" valign="top"><img src="assets/readme-v2/hello-world-open-in-zed-placeholder.gif" alt="GIF placeholder for clicking Diff in Artifacts and opening the change in Zed." width="100%"><br><strong>Open in Zed</strong></td>
+    <td width="50%" valign="top"><img src="assets/readme/hello-world-review-in-chat-placeholder.png" alt="Screenshot placeholder for the expanded diff in GitSense Chat." width="100%"><br><strong>Review in GitSense Chat</strong></td>
+    <td width="50%" valign="top"><img src="assets/readme/hello-world-open-in-zed-placeholder.gif" alt="GIF placeholder for clicking Diff in Artifacts and opening the change in Zed." width="100%"><br><strong>Open in Zed</strong></td>
   </tr>
 </table>
 
@@ -119,7 +121,7 @@ Once Antigravity signs off, you can review the work at your own pace. Read Codex
 
 In the pizza party demo, you stay in the loop while your agents put together an order. Antigravity picks the pizzas, and you can change them before you add them to the order. Pi decides whether there's enough pizza, and a helper checks that Claude Code and Codex have both reviewed the order before Pi can approve it. Asking for their reviews freezes the order, so everyone judges the same pizzas. Restaurant options appear only after Pi approves.
 
-<img src="assets/readme-v2/pizza-click-placeholder.png" alt="Image placeholder: Pi's reply in its terminal, next to the same reply shown as links on its card in GitSense Chat." width="100%">
+<img src="assets/readme/pizza-click-placeholder.png" alt="Image placeholder: Pi's reply in its terminal, next to the same reply shown as links on its card in GitSense Chat." width="100%">
 
 When you click **Approve this plan**, Pi receives your go-ahead in its terminal. When you click **Add to order**, a registered helper updates the **Your Order** card without calling a model.
 
@@ -127,8 +129,8 @@ Ask Pi, "What did we add to the order?" It can read the same card you see on the
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="assets/readme-v2/pizza-setup-placeholder.png" alt="Video placeholder for part 1: Pi's card on the home page next to the demo guide, with links to approve its plan and choose the party size." width="100%"><br><strong>Part 1: Set up</strong><br>Pi creates the Group and asks how many people are coming. You answer with a click.</td>
-    <td width="50%" valign="top"><img src="assets/readme-v2/pizza-data-placeholder.png" alt="Video placeholder for part 2: Antigravity's picks on the board, the two reviews and Pi's decision." width="100%"><br><strong>Part 2: Build the order</strong><br>Claude Code, Codex and Antigravity join. Antigravity picks the pizzas and you adjust and add them, then Claude Code and Codex review the order.</td>
+    <td width="50%" valign="top"><img src="assets/readme/pizza-setup-placeholder.png" alt="Video placeholder for part 1: Pi's card on the home page next to the demo guide, with links to approve its plan and choose the party size." width="100%"><br><strong>Part 1: Set up</strong><br>Pi creates the Group and asks how many people are coming. You answer with a click.</td>
+    <td width="50%" valign="top"><img src="assets/readme/pizza-data-placeholder.png" alt="Video placeholder for part 2: Antigravity's picks on the board, the two reviews and Pi's decision." width="100%"><br><strong>Part 2: Build the order</strong><br>Claude Code, Codex and Antigravity join. Antigravity picks the pizzas and you adjust and add them, then Claude Code and Codex review the order.</td>
   </tr>
 </table>
 
