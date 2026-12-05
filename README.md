@@ -13,6 +13,8 @@
 
 <a href="assets/readme/hero-demo-start-terminals.png"><img src="assets/readme/hero-demo-start-terminals.png" alt="Claude Code, Antigravity, Codex, Pi and OpenCode side by side in five terminal panes." width="100%"></a>
 
+<p align="center"><strong>Your agents stay in your terminal. GitSense Chat gives them more ways to help.</strong></p>
+
 <img src="assets/readme/hero-demo-down-arrow.png" alt="" width="100%">
 
 <a href="assets/readme/hero-demo-final-app.png"><img src="assets/readme/hero-demo-final-app.png" alt="The same agents on a GitSense Chat board. OpenCode is in Ready, Antigravity is in Working, and Pi is in Needs attention. In Done, Codex shows an importer diff and Claude Code shows a searchable table of order imports." width="100%"></a>
