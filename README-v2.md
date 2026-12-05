@@ -17,11 +17,18 @@
 
 ## Same agents. Better pizza party?
 
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center"><img src="assets/readme/pizza-build-board-preview.png" alt="Part 1 video placeholder: set up the Pizza Party board and bring in your agents." width="100%"><br><strong>Part 1: Build the board</strong></td>
+    <td width="50%" valign="top" align="center"><img src="assets/readme/pizza-build-pizza-preview.png" alt="Part 2 video placeholder: choose pizzas with Antigravity and save them to the order." width="100%"><br><strong>Part 2: Build the pizza</strong></td>
+  </tr>
+</table>
+
+<img src="assets/readme/pizza-board-teaser-preview.png" alt="Screenshot placeholder: two saved pizza types, the Add controls notice, and a review request typed but not sent to the lead." width="100%">
+
+<!-- Capture before requesting reviews: show the two pizza types in Your Order, the notice on Add controls, and the unsent review request in the Pizza Party Lead's message box. -->
+
 Every card on this board is an agent. Pick the pizzas with Antigravity and adjust the toppings yourself. **Your Order** shows the choices you've saved.
-
-*Pizza party preview and video to come.*
-
-<!-- Capture before requesting reviews: show the two pizza types in Your Order, the limit notice on Add controls, and the unsent review request in the Pizza Party Lead's message box. -->
 
 Note how **Add controls** confirms that both pizza types are in the order and tells you to ask the lead for reviews. A program checks the saved order and updates the card without a model call.
 
