@@ -46,14 +46,23 @@ Yes, a pizza party. Every card on this board is an agent. **Your Order** shows w
 
 <!-- Capture before requesting reviews: show the two pizza types in Your Order, the notice on Add controls, and the unsent review request in the Pizza Party Lead's message box. -->
 
+Watch Pi set up the board, see the other agents join from their terminals, then build and review the pizza order together.
+
 <table>
   <tr>
-    <td width="40%" valign="top"><strong>Part 1: Build your board and team</strong><br>Ask Pi to set up the Pizza Party Group, then bring in Claude Code, Codex, and Antigravity from their terminals.</td>
-    <td width="60%" valign="top"><strong>Part 2: Build the pizza</strong><br>Pick the pizzas with Antigravity and adjust the toppings yourself. Then ask Pi to get both reviews and decide if there's enough pizza for everyone.</td>
+    <td width="33%" align="center"><strong>Part 1: Build the board</strong></td>
+    <td width="33%" align="center"><strong>Part 2: Build the team</strong></td>
+    <td width="33%" align="center"><strong>Part 3: Build the pizza</strong></td>
   </tr>
   <tr>
-    <td width="40%" valign="top"><img src="assets/readme/pizza-build-board-preview.png" alt="Part 1 video placeholder: Pi sets up the board and the other agents join." width="100%"></td>
-    <td width="60%" valign="top"><img src="assets/readme/pizza-build-pizza-preview.png" alt="Part 2 video placeholder: choose pizzas with Antigravity and get the saved order reviewed." width="100%"></td>
+    <td><img src="assets/readme/pizza-build-board-preview.png" alt="Part 1 video placeholder: Pi sets up the Pizza Party board." width="100%"></td>
+    <td><img src="assets/readme/pizza-build-team-preview.png" alt="Part 2 video placeholder: the other agents join and Pi briefs them." width="100%"></td>
+    <td><img src="assets/readme/pizza-build-pizza-preview.png" alt="Part 3 video placeholder: choose pizzas with Antigravity and get the saved order reviewed." width="100%"></td>
+  </tr>
+  <tr>
+    <td align="center">Download · MP4 · 0 MB · 0s</td>
+    <td align="center">Download · MP4 · 0 MB · 0s</td>
+    <td align="center">Download · MP4 · 0 MB · 0s</td>
   </tr>
 </table>
 
