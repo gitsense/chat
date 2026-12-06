@@ -3,8 +3,8 @@
 <p align="center">GitSense Chat is a local web app for following your coding agents. They stay in their terminals. In your browser, you can do more with the same replies and set up workflows that define who does what and who approves it.</p>
 
 <p align="center">
-  <a href="#plan-a-pizza-party">Plan a pizza party</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
+  <a href="#plan-a-pizza-party">Plan a pizza party</a> &nbsp;·&nbsp;
   <a href="#work-with-your-agents-on-a-board">Agent boards</a> &nbsp;·&nbsp;
   <a href="#no-lock-in">No lock-in</a> &nbsp;·&nbsp;
   <a href="#security">Security</a>
@@ -15,33 +15,6 @@
 <a href="assets/readme/hero-terminal-composite-full.webp"><img src="assets/readme/hero-terminal-composite.webp" alt="Five agents in the same terminal panes at two points in the demo: new sessions on the left and their updates after work starts on the right." width="100%"></a>
 
 <a href="assets/readme/hero-demo-final-app.png"><img src="assets/readme/hero-demo-final-app.png" alt="On the board, OpenCode is in Ready, Antigravity is in Working, and Pi is in Needs attention. In Done, Codex shows an importer diff and Claude Code shows a searchable table of order imports." width="100%"></a>
-
-## Plan a pizza party
-
-Ask Pi to set up the board, then bring in your team. Work with Antigravity to pick the pizzas and adjust the toppings yourself. Every card is an agent, including **Your Order**, which shows the choices you've saved.
-
-<table>
-  <tr>
-    <td width="50%" valign="top" align="center"><img src="assets/readme/pizza-build-board-preview.png" alt="Part 1 video placeholder: set up the Pizza Party board and bring in your agents." width="100%"><br><strong>Part 1: Build the board</strong></td>
-    <td width="50%" valign="top" align="center"><img src="assets/readme/pizza-build-pizza-preview.png" alt="Part 2 video placeholder: choose pizzas with Antigravity and save them to the order." width="100%"><br><strong>Part 2: Build the pizza</strong></td>
-  </tr>
-</table>
-
-<img src="assets/readme/pizza-board-teaser-preview.png" alt="Screenshot placeholder: two saved pizza types, the Add controls notice, and a review request typed but not sent to the lead." width="100%">
-
-<!-- Capture before requesting reviews: show the two pizza types in Your Order, the notice on Add controls, and the unsent review request in the Pizza Party Lead's message box. -->
-
-Note how **Add controls** confirms that both pizza types are in the order and tells you to ask the lead for reviews. A program checks the saved order and updates the card without a model call.
-
-When you're ready, tell the **Pizza Party Lead**: "Ask Claude Code and Codex to review the order." Once the review request is accepted, the order is frozen so both reviewers see the same choices. Pi then decides if there's enough for everyone.
-
-For help along the way, click **Offline** in the bottom-left corner of the **Steps** card, choose **Start agent**, and ask, "How do I request reviews?"
-
-### Talk to your data
-
-After Pi approves the order, **Restaurants** shows a table of sample options while its agent is offline. Ask the lead for the Restaurants handoff, then start the agent and paste it in. Ask, "Which restaurant is closest to our demo office?" The agent answers in a table using sample distances, without looking up your location.
-
-[More recipes for working with your agents](https://github.com/gitsense/workflows)
 
 ## Quick start
 
@@ -64,6 +37,27 @@ For a native install, you'll need Node.js, npm and Git. Run `gsc docs install` f
 Once the app opens, [create a board and bring your agents in](#create-a-board-and-bring-your-agents-in). If you already use Pi, you can also [browse your saved sessions](#no-lock-in).
 
 [Build the CLI from source](https://github.com/gitsense/gsc-cli) · [Runtime details](#runtime-details) · [Current support](#current-support-and-boundaries)
+
+## Plan a pizza party
+
+Yes, a pizza party. Every card on this board is an agent. **Your Order** shows what you've saved, and **Add controls** checks the order without a model call. After Pi approves the order, **Restaurants** shows a table of sample options you can sort and filter while its agent is offline. Start it, paste in the instructions from Pi, and ask, "Which five restaurants are closest to the office?" It answers in a table, too.
+
+<img src="assets/readme/pizza-board-teaser-preview.png" alt="Screenshot placeholder: two saved pizza types, the Add controls notice, and a review request typed but not sent to the lead." width="100%">
+
+<!-- Capture before requesting reviews: show the two pizza types in Your Order, the notice on Add controls, and the unsent review request in the Pizza Party Lead's message box. -->
+
+<table>
+  <tr>
+    <td width="40%" valign="top"><strong>Part 1: Build your board and team</strong><br>Ask Pi to set up the Pizza Party Group, then bring in Claude Code, Codex, and Antigravity from their terminals.</td>
+    <td width="60%" valign="top"><strong>Part 2: Build the pizza</strong><br>Pick the pizzas with Antigravity and adjust the toppings yourself. Then ask Pi to get both reviews and decide if there's enough pizza for everyone.</td>
+  </tr>
+  <tr>
+    <td width="40%" valign="top"><img src="assets/readme/pizza-build-board-preview.png" alt="Part 1 video placeholder: Pi sets up the board and the other agents join." width="100%"></td>
+    <td width="60%" valign="top"><img src="assets/readme/pizza-build-pizza-preview.png" alt="Part 2 video placeholder: choose pizzas with Antigravity and get the saved order reviewed." width="100%"></td>
+  </tr>
+</table>
+
+[More recipes for working with your agents](https://github.com/gitsense/workflows)
 
 ## Work with your agents on a board
 
