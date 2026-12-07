@@ -18,7 +18,7 @@
 
 ## Quick start
 
-**No model proxy or API gateway is required.**
+You don't need a model proxy, API gateway, or custom terminal wrapper. GitSense Chat reads session logs from supported agents, so you can keep using your existing terminal setup.
 
 To start GitSense Chat locally, paste this into your coding agent's terminal:
 
