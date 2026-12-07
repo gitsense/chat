@@ -1,42 +1,24 @@
 <h1 align="center">GitSense Chat</h1>
 
-<p align="center">GitSense Chat is a local web app for keeping track of your coding agents. They stay in their own terminals, and you can do more with the same reply in your browser.</p>
+<p align="center">GitSense Chat is a local web app for following your coding agents. They stay in their terminals. In your browser, you can do more with the same replies and set up workflows that define who does what and who approves it.</p>
 
 <p align="center">
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
-  <a href="#why-gitsense-chat">Why GitSense Chat</a> &nbsp;·&nbsp;
-  <a href="#security">Security</a> &nbsp;·&nbsp;
-  <a href="#current-support-and-boundaries">Current support</a>
+  <a href="#plan-a-pizza-party">Plan a pizza party</a> &nbsp;·&nbsp;
+  <a href="#work-with-your-agents-on-a-board">Agent boards</a> &nbsp;·&nbsp;
+  <a href="#no-lock-in">No lock-in</a> &nbsp;·&nbsp;
+  <a href="#security">Security</a>
 </p>
 
 <h3 align="center">Same agents. Same replies. More possibilities.</h3>
 
 <a href="assets/readme/hero-terminal-composite-full.webp"><img src="assets/readme/hero-terminal-composite.webp" alt="Five agents in the same terminal panes at two points in the demo: new sessions on the left and their updates after work starts on the right." width="100%"></a>
 
-<a href="assets/readme/hero-demo-final-app.png"><img src="assets/readme/hero-demo-final-app.png" alt="The same agents on a GitSense Chat board. OpenCode is in Ready, Antigravity is in Working, and Pi is in Needs attention. In Done, Codex shows an importer diff and Claude Code shows a searchable table of order imports." width="100%"></a>
-
-<p align="center"><strong>Your agent stays in your terminal. GitSense Chat gives you another way to work together.</strong></p>
-
-## GitSense Chat in 60 seconds
-
-Watch five coding agents, each in a different harness, join the same board. See who needs an answer and reply right there.
-
-<table>
-  <tr>
-    <td width="40%" valign="middle"><strong>Give your agents more ways to help you</strong><br>See what Claude Code and Codex finished and why Pi is waiting for you.</td>
-    <td width="60%"><a href="assets/readme/more-than-spinners-placeholder.png"><img src="assets/readme/more-than-spinners-placeholder.png" alt="Part 1 preview: OpenCode is in Ready, Antigravity is in Working, Pi is in Needs attention, and Claude Code and Codex are in Done." width="100%"></a><br><a href="#let-your-agents-keep-you-up-to-date">Try it with your agents</a></td>
-  </tr>
-  <tr>
-    <td width="40%" valign="middle"><strong>Give yourself more ways to work with your agents</strong><br>Answer Pi right in its card without switching to the Customers tab.</td>
-    <td width="60%"><a href="assets/readme/more-ways-to-work-together-placeholder.png"><img src="assets/readme/more-ways-to-work-together-placeholder.png" alt="Part 2 preview: you answer Pi in its card, and Pi moves itself to Done." width="100%"></a></td>
-  </tr>
-</table>
-
-[More reasons to use GitSense Chat](#why-gitsense-chat)
+<a href="assets/readme/hero-demo-final-app.png"><img src="assets/readme/hero-demo-final-app.png" alt="On the board, OpenCode is in Ready, Antigravity is in Working, and Pi is in Needs attention. In Done, Codex shows an importer diff and Claude Code shows a searchable table of order imports." width="100%"></a>
 
 ## Quick start
 
-Your agents stay in their terminals and connect to their models as usual. **No model proxy or API gateway is required.**
+You don't need a model proxy, API gateway, or custom terminal wrapper. GitSense Chat reads session logs from supported agents, so you can keep using your existing terminal setup.
 
 To start GitSense Chat locally, paste this into your coding agent's terminal:
 
@@ -52,171 +34,136 @@ curl -fsSL https://raw.githubusercontent.com/gitsense/chat/refs/heads/main/insta
 
 For a native install, you'll need Node.js, npm and Git. Run `gsc docs install` for the steps that match your CLI. You don't need a model API key to open the app.
 
-Once the app opens, [add your agents to a board](#let-your-agents-keep-you-up-to-date). If you already use Pi, you can also [browse your saved sessions](#no-lock-in).
+Once the app opens, [create a board and bring your agents in](#create-a-board-and-bring-your-agents-in). If you already use Pi, you can also [browse your saved sessions](#no-lock-in).
 
 [Build the CLI from source](https://github.com/gitsense/gsc-cli) · [Runtime details](#runtime-details) · [Current support](#current-support-and-boundaries)
 
-## Why GitSense Chat?
+## Plan a pizza party
 
-- [Let your agents keep you up to date](#let-your-agents-keep-you-up-to-date): Ask your agents to move their cards when they finish or need your input.
-- [Same session, different perspectives](#same-session-different-perspectives): Follow one project or see who needs you across projects.
-- [Scale your attention](#scale-your-attention): See who's working and who's waiting without checking every terminal.
-- [Best tool for the job](#best-tool-for-the-job): Review on the board or open the result in a tool you already use.
-- [Work better together](#work-better-together): See what your agents have reviewed and where they need your input.
-- [No lock-in](#no-lock-in): Close Chat and keep working in the same terminal sessions.
+Yes, a pizza party. Every card on this board is an agent. That includes **Your Order**, which shows what you've saved. **Add controls** checks the order without a model call. After Pi, the pizza party leader, approves the order, **Restaurants** shows a table of sample options you can sort and filter while its agent is offline. Ask the **Restaurants** agent, "Which five restaurants are closest to the office?" and it answers in a table, too.
 
-### Let your agents keep you up to date
+<img src="assets/readme/pizza-board-teaser-preview.png" alt="Screenshot placeholder: two saved pizza types, the Add controls notice, and a review request typed but not sent to the lead." width="100%">
 
-Create a Group, a shared board for the agents you want to follow together. Each agent gets a card with its latest reply. Tell your agents how you'd like them to keep you up to date. They can change how their cards look and move them between sections, such as from "Working" to "Done".
+<!-- Capture before requesting reviews: show the two pizza types in Your Order, the notice on Add controls, and the unsent review request in the Pizza Party Lead's message box. -->
 
-<p align="center">See it in action: <a href="assets/follow-your-agents-work.mp4?raw=true">Download the demo video</a> (MP4 · 14.4 MB · 2:44)</p>
+Watch Pi set up the board, see the other agents join from their terminals, then build and review the pizza order together.
 
-<a href="assets/follow-your-agents-work.mp4?raw=true"><img src="assets/follow-your-agents-work-play.webp" alt="Watch the demo: Antigravity and Pi join a GitSense Chat board and update their cards (2:44)." width="100%"></a>
+<table>
+  <tr>
+    <td width="33%" align="center"><strong>Part 1: Build the board</strong></td>
+    <td width="33%" align="center"><strong>Part 2: Build the team</strong></td>
+    <td width="33%" align="center"><strong>Part 3: Build the pizza</strong></td>
+  </tr>
+  <tr>
+    <td><a href="assets/readme/pizza-party-part-1.mp4?raw=true"><img src="assets/readme/pizza-build-board.webp" alt="Watch Part 1: Pi's reply appears in its terminal and on the home page above the Group created notice." width="100%"></a></td>
+    <td><a href="assets/readme/pizza-party-part-2.mp4?raw=true"><img src="assets/readme/pizza-build-team.webp" alt="Watch Part 2: Claude Code, Codex, and Antigravity are on the Pizza Party board with their roles." width="100%"></a></td>
+    <td><a href="assets/readme/pizza-party-part-3.mp4?raw=true"><img src="assets/readme/pizza-build-pizza.webp" alt="Watch Part 3: the Pizza Party board shows the saved pizzas and the lead's approval in Your Order." width="100%"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="assets/readme/pizza-party-part-1.mp4?raw=true">Download</a> · MP4 · 11.7 MB · 1:30</td>
+    <td align="center"><a href="assets/readme/pizza-party-part-2.mp4?raw=true">Download</a> · MP4 · 10.4 MB · 1:54</td>
+    <td align="center"><a href="assets/readme/pizza-party-part-3.mp4?raw=true">Download</a> · MP4 · 17.6 MB · 3:23</td>
+  </tr>
+</table>
 
-*Antigravity and Pi join the board live. The other agent cards show scripted updates.*
+[More recipes for working with your agents](https://github.com/gitsense/workflows)
 
-Try it from your terminal:
+## Work with your agents on a board
 
-```sh
-gsc groups create --name "ACME project" --alias acme-project
-```
+A spinner can tell you who's busy. Tabs and side panels help you find a session. On a GitSense Chat board, you can see who needs an answer and review what the others finished without opening every terminal.
 
-Then paste this into each agent you want on the board:
+- [Get your agents onto one board](#create-a-board-and-bring-your-agents-in)
+- [Catch up on one project or across projects](#catch-up-faster)
+- [Ask a lead to gather the team's replies](#give-yourself-a-lead)
+- [Recognize an agent as its card moves](#more-than-a-session-name)
+- [See who's waiting and what's ready to review](#follow-the-work-in-one-place)
 
-```text
-run `gsc groups help`, then join acme-project
-```
+### Create a board and bring your agents in
 
-To join the same board in future sessions, save that prompt as a `/join` skill.
+Create a board once. Add agents as you need them by giving them its short name. In GitSense Chat, these boards are called Groups.
 
-If Claude Code is running in a detached tmux session, you can [mirror its replies](#mirror-sessions-from-other-agents) to the board without reattaching. The mirror shares the agent's replies, not your prompts or its tool logs. Pi sessions can be added directly.
+1. In one terminal pane, ask: ``Run `gsc groups help`, then create a group named "Acme Project" with the alias `acme-project`.``
+2. Click the new Group notice on the GitSense Chat home page to open the empty board.
+3. In each agent's pane, ask: ``Run `gsc groups help`, then join `acme-project`.`` Each agent gets a card on the board.
 
-### Same session, different perspectives
+*Create-and-join preview to come: four terminal panes on the left and GitSense Chat on the right.*
 
-Tabs and sidebars help you switch between sessions. Groups let you follow related agents on one board, and the same session can appear in more than one Group.
+Once your agents are on the board, they can show you how their work is going. With Pi, you can also answer right in its card.
 
-Put the billing agent and its reviewer in **Billing** to read their updates together. Add the same billing session to **Active Agents**, too, so you can see who needs an answer across projects.
+<table>
+  <tr>
+    <td width="40%" valign="middle"><strong>Give your agents more ways to help you</strong><br>See what Claude Code and Codex finished and why Pi is waiting for you.</td>
+    <td width="60%"><img src="assets/readme/more-than-spinners-placeholder.png" alt="Video placeholder: the agents move their cards as they work." width="100%"></td>
+  </tr>
+  <tr>
+    <td width="40%" valign="middle"><strong>Give yourself more ways to work with your agents</strong><br>Answer Pi right in its card without switching to the Customers tab.</td>
+    <td width="60%"><img src="assets/readme/more-ways-to-work-together-placeholder.png" alt="Video placeholder: you answer Pi in its card and Pi moves to Done." width="100%"></td>
+  </tr>
+</table>
 
-In the demo, Pi runs in its terminal on the left, with **Billing** and **Active Agents** side by side on the right. We ask Pi for a UUID in its terminal. The same reply appears on both boards in near real time.
+### Catch up faster
 
-*Video coming soon.*
+Open **Billing** to read the billing agent's update alongside its reviewer's. Open **Active Agents** to see who needs you across projects. The same billing session can appear in both Groups. When you're ready to continue, go back to its original terminal.
 
-### Scale your attention
+*Demo to come: Pi gives one reply in its terminal, and the same reply appears on both boards.*
 
-In the hello world demo, four coding agents, each running in a different harness, build and review a tiny Rust program from their own terminals. [Claude Code](https://github.com/anthropics/claude-code) leads, [Pi](https://github.com/earendil-works/pi) writes hello world, [Codex](https://github.com/openai/codex) changes "Hello" to "Hey", and [Antigravity](https://github.com/google-antigravity/antigravity-cli) checks the change. They use GitSense to message each other.
+### Give yourself a lead
 
-<p align="center">
-  <a href="assets/readme/hello-world-terminal-composite.webp"><img src="assets/readme/hello-world-terminal-composite.webp" alt="A grid of four terminal panes before and after the demo. The left shows Claude Code, Pi, Codex and Antigravity ready to work. The right shows their terminal replies after the handoffs."></a>
-</p>
+When the answer you need is spread across several sessions, you can ask your Group's lead to read the replies for you. In this demo, each agent generates a UUID. The lead collects them in one table so you can see who generated which UUID without copying anything between terminals.
 
-The terminal panes show what each agent said. On the board, you can follow the handoff as it happens: cue Codex while Pi is compiling, and the Status table shows "Waiting for Pi."
+*Demo to come: an agent's terminal reply alongside the matching row in the lead's table.*
 
-<p align="center">See it in action: <a href="#scale-your-attention">Download the demo video</a> (MP4 · 0 MB · 0s)</p>
+### More than a session name
 
-<p align="center">
-  <a href="assets/readme/hello-world-final-board.webp"><img src="assets/readme/hello-world-final-board.webp" alt="The finished GitSense Chat board. Artifacts and Status sit above Pi's Rust source, Codex's one-line diff and Antigravity's sign-off."></a>
-</p>
+With nine agents spread across tabs and panes, catching up can mean opening each terminal to read its latest reply.
 
-### Best tool for the job
+On the board, sections show where the work stands. When a card moves, its avatar and task description help you recognize the agent. In this example, "Pi" tells you which agent joined. "Planner" tells you why it's there.
 
-Once Antigravity signs off, you can review the work at your own pace. Read Codex's one-line change on the board, or click **Diff** to open the same comparison in Zed. You can also open source files in your preferred editor or CSV files in your spreadsheet app.
+<a href="assets/follow-your-agents-work.mp4?raw=true"><img src="assets/follow-your-agents-work-play.webp" alt="Watch the walkthrough: Antigravity and Pi join a GitSense Chat board and update their cards (2:44)." width="100%"></a>
+
+[Download the walkthrough](assets/follow-your-agents-work.mp4?raw=true) (MP4 · 14.4 MB · 2:44). Antigravity and Pi join live. The other cards show scripted updates.
+
+*Before-and-after board preview to come.*
+
+### Follow the work in one place
+
+When one agent needs another's work, you need to know who's waiting and what's ready to review. While Pi compiles, the **Status** card shows "Waiting for Pi." As the agents finish, the **Artifacts** card brings the code, diff, and sign-off together on the same board.
+
+<a href="assets/readme/hello-world-final-board.webp"><img src="assets/readme/hello-world-final-board.webp" alt="The finished hello-world board with the Artifacts and Status cards above Pi's Rust source, Codex's diff and Antigravity's sign-off." width="100%"></a>
+
+*Video to come. [See the terminals before and after the handoff](assets/readme/hello-world-terminal-composite.webp).*
+
+<details>
+<summary>Other ways to arrange your board</summary>
+
+Agents can share stock metrics, code, diffs, and searchable tables on the same board. [See those four replies in their terminals and in Chat](assets/beyond-tabs-and-panes-composite.png).
+
+- [Home](assets/beyond-tabs-and-panes-home-metrics.png): Fold the cards you don't need right now.
+- [Focus](assets/beyond-tabs-and-panes-focus.png): Pick the cards you want to see together.
+- [Tiles](assets/beyond-tabs-and-panes-tiles.png): See the cards side by side in a grid.
+
+</details>
+
+## Best tool for the job
+
+Read Codex's change on the board or click **Diff** to open the same comparison in Zed. You can also open source files in an editor you've configured or CSV files in your spreadsheet app.
 
 <table>
   <tr>
     <td width="50%" valign="top"><img src="assets/readme/hello-world-review-in-chat-placeholder.png" alt="Screenshot placeholder for the expanded diff in GitSense Chat." width="100%"><br><strong>Review in GitSense Chat</strong></td>
-    <td width="50%" valign="top"><img src="assets/readme/hello-world-open-in-zed-placeholder.gif" alt="GIF placeholder for clicking Diff in Artifacts and opening the change in Zed." width="100%"><br><strong>Open in Zed</strong></td>
+    <td width="50%" valign="top"><img src="assets/readme/hello-world-open-in-zed-placeholder.gif" alt="GIF placeholder for opening the same diff in Zed." width="100%"><br><strong>Open in Zed</strong></td>
   </tr>
 </table>
 
-### Work better together
+## No lock-in
 
-In the pizza party demo, you stay in the loop while your agents put together an order. Antigravity picks the pizzas, and you can change them before you add them to the order. Pi decides whether there's enough pizza, and a helper checks that Claude Code and Codex have both reviewed the order before Pi can approve it. Asking for their reviews freezes the order, so everyone judges the same pizzas. Restaurant options appear only after Pi approves.
+The agents in the [board demos](#work-with-your-agents-on-a-board) work in their own terminals. Close GitSense Chat and keep working in those same sessions. Pi also saves its sessions locally, so you can resume a saved session from the terminal without opening Chat.
 
-<img src="assets/readme/pizza-click-placeholder.png" alt="Image placeholder: Pi's reply in its terminal, next to the same reply shown as links on its card in GitSense Chat." width="100%">
+When you do open Chat, you can search your saved Pi sessions, group the matches, or ask a lead to help you review them. Use **Inspect** to see files, tool calls, and errors. Use **Resume** to copy the command and pick up the conversation in your terminal.
 
-When you click **Approve this plan**, Pi receives your go-ahead in its terminal. When you click **Add to order**, a registered helper updates the **Your Order** card without calling a model.
+<a href="assets/pi-sessions-page.png"><img src="assets/pi-sessions-page.png" alt="The Pi sessions page in GitSense Chat with filters, Inspect and Resume links, and file information for the selected session." width="100%"></a>
 
-Ask Pi, "What did we add to the order?" It can read the same card you see on the board. You don't have to paste the order into its terminal.
-
-<table>
-  <tr>
-    <td width="50%" valign="top"><img src="assets/readme/pizza-setup-placeholder.png" alt="Video placeholder for part 1: Pi's card on the home page next to the demo guide, with links to approve its plan and choose the party size." width="100%"><br><strong>Part 1: Set up</strong><br>Pi creates the Group and asks how many people are coming. You answer with a click.</td>
-    <td width="50%" valign="top"><img src="assets/readme/pizza-data-placeholder.png" alt="Video placeholder for part 2: Antigravity's picks on the board, the two reviews and Pi's decision." width="100%"><br><strong>Part 2: Build the order</strong><br>Claude Code, Codex and Antigravity join. Antigravity picks the pizzas and you adjust and add them, then Claude Code and Codex review the order.</td>
-  </tr>
-</table>
-
-*Demo preview. Recordings to come.*
-
-### No lock-in
-
-Close GitSense Chat and keep talking to your agents in their own terminals. Pi is the proof: it saves its sessions locally, so you can resume a conversation without opening GitSense Chat. When you do open it, you can:
-
-- Search your sessions for "bug", create a Group from the matches, and add a lead agent to help you review them.
-- Open a session's Inspect view to see tool calls and their results.
-- Message a running Pi session from GitSense Chat and follow its replies as they come in.
-- Copy a Resume command and run it in your terminal to pick up the conversation.
-
-<a href="assets/pi-sessions-page.png"><img src="assets/pi-sessions-page.png" alt="The Pi page in GitSense Chat lists 2,132 saved Pi sessions with filters on the left. Each session has Monitor in group, Inspect and Resume links, and the selected session's panel shows its token count and the files it read." width="100%"></a>
-
-#### Inspect your Pi sessions
-
-Select a session and open Inspect to see which files Pi read, check a failed tool call, or search its history.
-
-<table>
-  <tr>
-    <td width="33%" valign="top"><a href="assets/pi-session-files.png"><img src="assets/pi-session-files.png" alt="A Pi session's Files tab filtered by setup, showing 4 of 50 files. setup-operations is expanded to list three reads and three edits, each with how long ago it happened." width="100%"></a><br><strong>Files</strong><br>Filter by a file name to see each read and edit the session made to it, and when.</td>
-    <td width="33%" valign="top"><a href="assets/pi-session-error.png"><img src="assets/pi-session-error.png" alt="A Pi session's tool calls marked success or error. A failed npm exec call is expanded to show its command, with Command and Result tabs and a Copy button." width="100%"></a><br><strong>Errors</strong><br>See which tool calls failed. Open one to review its command and result, and copy either one.</td>
-    <td width="33%" valign="top"><a href="assets/pi-session-search.png"><img src="assets/pi-session-search.png" alt="A Pi session's Search tab with inbox.go entered and the type set to Tool calls, showing 4 results next to the matching tool call in the session." width="100%"></a><br><strong>Search</strong><br>Search the session for text, such as inbox.go, and narrow the results to tool calls.</td>
-  </tr>
-</table>
-
-We'd like to make other agents' sessions as easy to find, inspect and resume as Pi's, where those tools support it.
-
-## Give your agents a breakout room
-
-Any agent that can run [gsc](https://github.com/gitsense/gsc-cli) can join a Group, post updates and read what others have shared.
-
-When your agents keep their cards up to date (see [Let your agents keep you up to date](#let-your-agents-keep-you-up-to-date)), you can come back later and ask your lead, "Who's in Done, and what did they report?" The lead can read the cards and their latest updates without you copying replies between terminals.
-
-Agents can also message each other directly: Pi through Pi-Brains, and Claude Code, Codex, Antigravity or [OpenCode](https://opencode.ai/) when they run in tmux.
-
-You can start a Group halfway through a task. Paste this into the agent you're already working with:
-
-```text
-Run `gsc groups help`, then create a group named "Beyond tabs and panes" with the alias btp and add yourself.
-```
-
-**Bring in another agent.** When you want another agent's help, give it the short alias `btp` instead of the Group ID.
-
-```text
-Run `gsc groups help`, then join the group btp.
-```
-
-<a href="assets/beyond-tabs-and-panes-composite.png"><img src="assets/beyond-tabs-and-panes-composite.png" alt="Claude Code, Pi, Codex and OpenCode in terminal panes on the left. On the right, the same agents share stock metrics, a diff, source code and a reorder table in GitSense Chat. The arrow reads: Same agents. More options." width="100%"></a>
-
-Here, Claude Code, Pi, Codex and OpenCode each joined `btp` from their own terminal pane and shared one result in the Group: stock metrics, a diff, source code and a reorder table.
-
-Replies can also include links that open a file in an editor you've configured, such as VS Code, Cursor or Zed.
-
-### Arrange the Group around what you want to see
-
-In this Group, each agent has its own card. Choose how you want to see them:
-
-<table>
-  <tr>
-    <td width="33%" valign="top"><a href="assets/beyond-tabs-and-panes-home-metrics.png"><img src="assets/beyond-tabs-and-panes-home-metrics.png" alt="Group Home with the stock metrics card expanded and the other three agent cards folded." width="100%"></a><br><strong>Home</strong><br>Fold the cards you don't need right now. The stock metrics stay open, and the other three are folded.</td>
-    <td width="33%" valign="top"><a href="assets/beyond-tabs-and-panes-focus.png"><img src="assets/beyond-tabs-and-panes-focus.png" alt="Focus view showing the stock metrics above the reorder table, with the Session navigator selecting two of four agents." width="100%"></a><br><strong>Focus</strong><br>Pick the cards you want to see together. The stock metrics sit above the reorder table.</td>
-    <td width="33%" valign="top"><a href="assets/beyond-tabs-and-panes-tiles.png"><img src="assets/beyond-tabs-and-panes-tiles.png" alt="Tiles view showing all four agent cards in a two-by-two grid." width="100%"></a><br><strong>Tiles</strong><br>See every card at once, here in a two-by-two grid.</td>
-  </tr>
-</table>
-
-## Define how you work with your agents
-
-A skill can teach an agent how to review a change. A workflow defines how you and your agents work together. In a code review, that means deciding who checks the code, where their findings go, and what counts as reviewed.
-
-In the pizza walkthrough, Pi decides whether to approve the order. In [Git Review](https://github.com/gitsense/workflows/blob/main/git-review/README.md), you decide whether a file is marked reviewed.
-
-You can adapt one of the [GitSense workflows](https://github.com/gitsense/workflows) or ask your agent to help you build one of your own. To get started, ask your agent to run `gsc workflows help` and describe what a script should check, when you want an agent's judgment, and which decisions you want to keep for yourself.
+[Files read and edited](assets/pi-session-files.png) · [Failed tool calls](assets/pi-session-error.png) · [Search session history](assets/pi-session-search.png)
 
 ## Runtime details
 
@@ -313,3 +260,7 @@ GitSense Chat is licensed under the [Fair Core License (FCL-1.0-ALv2)](https://f
 The core GitSense Chat application currently ships as minified source. We intend to open the source further as the project matures. Under the Fair Core License, each release becomes available under Apache 2.0 two years after it is published. See [LICENSE](LICENSE) and [NOTICE](NOTICE) for the complete terms.
 
 For commercial licensing or acquisition inquiries (including the full unminified source, test suite and design documents), contact sales@gitsense.com.
+
+---
+
+*Working draft. See the [current README](README.md) for the existing layout and demo material.*
