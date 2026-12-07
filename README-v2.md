@@ -56,12 +56,12 @@ Watch Pi set up the board, see the other agents join from their terminals, then 
   </tr>
   <tr>
     <td><a href="assets/readme/pizza-party-part-1.mp4?raw=true"><img src="assets/readme/pizza-build-board.webp" alt="Watch Part 1: Pi's reply appears in its terminal and on the home page above the Group created notice." width="100%"></a></td>
-    <td><img src="assets/readme/pizza-build-team-preview.png" alt="Part 2 video placeholder: the other agents join and Pi briefs them." width="100%"></td>
+    <td><a href="assets/readme/pizza-party-part-2.mp4?raw=true"><img src="assets/readme/pizza-build-team.webp" alt="Watch Part 2: Claude Code, Codex, and Antigravity are on the Pizza Party board with their roles." width="100%"></a></td>
     <td><img src="assets/readme/pizza-build-pizza-preview.png" alt="Part 3 video placeholder: choose pizzas with Antigravity and get the saved order reviewed." width="100%"></td>
   </tr>
   <tr>
     <td align="center"><a href="assets/readme/pizza-party-part-1.mp4?raw=true">Download</a> · MP4 · 11.7 MB · 1:30</td>
-    <td align="center">Download · MP4 · 0 MB · 0s</td>
+    <td align="center"><a href="assets/readme/pizza-party-part-2.mp4?raw=true">Download</a> · MP4 · 10.4 MB · 1:54</td>
     <td align="center">Download · MP4 · 0 MB · 0s</td>
   </tr>
 </table>
