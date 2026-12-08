@@ -96,15 +96,22 @@ Yes, a pizza party. How do you collaborate without relying on an agent to rememb
 
 ## Give each agent its own CSV file
 
-**How many chat tickets came in from September through November?** The estimate agent needs one number. The support agent knows the sheet and the history behind it, so it can answer without putting 7,103 rows into the estimate agent's conversation.
+**Twelve spreadsheets, twelve agents. Which one do you ask?** One agent per spreadsheet sounds like a nightmare, and without a way to manage them, it is. Twelve panes or terminal tabs get hard to follow, even after you rename them.
 
-One agent per spreadsheet sounds like a nightmare, and without a way to manage them, it is. Twelve panes or terminal tabs get hard to follow, even after you rename them. In GitSense Chat, every sheet stays listed by name and section. Pick the few you need, read their tables without waking an agent, and ask the owner when you need an answer. Not sure who to ask? Ask your lead. It builds a map of what each agent knows.
+In GitSense Chat, every agent stays on the board by name and section, and each card shows its latest answer: a short summary of what it knows, or its full table. Fold the ones you don't need, focus on the few you do, and ask the owner when you need an answer. Not sure who to ask? Ask your lead. It reads every agent's summary and builds a map of who knows what.
 
-*Demo to come: four sheets picked from twelve, then one line back from a 7,103-row sheet.*
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="assets/readme/csv-agents-part-1-placeholder.png"><img src="assets/readme/csv-agents-part-1-placeholder.png" alt="Placeholder: the pricing.csv and support-volume.csv agents in two terminal panes, and the same summaries on their cards." width="100%"></a><br><strong>Same agents, same summaries</strong></td>
+    <td width="50%" valign="top"><a href="assets/readme/csv-agents-part-2-placeholder.png"><img src="assets/readme/csv-agents-part-2-placeholder.png" alt="Placeholder: each terminal pane shows one embed line, and each card shows the table, including support-volume.csv's 7,103 rows." width="100%"></a><br><strong>One line in the terminal, the full table on the card</strong></td>
+  </tr>
+</table>
 
-*Demo to come: the lead's knowledge map, then "Can we afford Fernhollow Enterprise?" answered by asking only `pricing.csv` and `budget.csv`.*
+<a href="assets/readme/csv-agents-tiles-play-placeholder.png"><img src="assets/readme/csv-agents-tiles-play-placeholder.png" alt="Placeholder: Tiles view with the four sheets the lead picked, with a play button." width="100%"></a>
 
-The point is focused expertise. Each agent knows its domain well, and the others ask instead of loading its data. For a five-row file, just read it. Asking pays off when the data is large or the answer needs its owner's judgment.
+*Video to come: twelve agents post their summaries, the lead builds a knowledge map, every card turns into its table, and we focus on the four sheets the lead picks.*
+
+The point is focused expertise. The support agent knows its 7,103-row sheet and the history behind it, so when another agent needs one number, it asks instead of loading the rows. For a five-row file, just read it. Asking pays off when the data is large or the answer needs its owner's judgment.
 
 ## No lock-in
 
