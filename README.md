@@ -1,11 +1,12 @@
 <h1 align="center">GitSense Chat</h1>
 
-<p align="center">GitSense Chat is a local web app for following your coding agents. They stay in their terminals. In your browser, you can do more with the same replies and set up workflows that define who does what and who approves it.</p>
+<p align="center">GitSense Chat is a local web app for working with the agents you already use. They stay in their terminals. In Chat, you can see what needs your attention, coordinate handoffs, and review what your agents produce.</p>
 
 <p align="center">
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
+  <a href="#designed-for-humans-built-for-ai">Designed for humans. Built for AI.</a> &nbsp;·&nbsp;
   <a href="#plan-a-pizza-party">Plan a pizza party</a> &nbsp;·&nbsp;
-  <a href="#work-with-your-agents-on-a-board">Agent boards</a> &nbsp;·&nbsp;
+  <a href="#give-each-agent-its-own-csv-file">Agent spreadsheets</a> &nbsp;·&nbsp;
   <a href="#no-lock-in">No lock-in</a> &nbsp;·&nbsp;
   <a href="#security">Security</a>
 </p>
@@ -38,27 +39,40 @@ For a native install, you'll need Node.js, npm and Git. Run `gsc docs install` f
 
 ### Ask your agent
 
-**Designed for humans. Built for AI.** Once Chat is open, the fastest way to get started is to ask your agent:
+Once Chat is open, one prompt is enough to get your agent to guide you:
 
 > Run `gsc groups help`. How can I see replies from my terminal agents together in Chat?
 
-Then tell it what you'd like to do. For example: “Create a group with the alias `acme`.”
+*Video to come:* Pi is already set up in the first terminal tab. We ask it to create `acme` and add the four agents in the second tab. Switch to that tab and watch the same replies appear in their terminals and in Chat.
 
-*Video to come:* Pi is already set up in the first terminal tab. In the second tab, we ask each of the four agents to run `gsc sessions whoami`, paste their results into Pi, and ask it to create `acme` and add them. When we switch back to the second tab, you can see each agent reply in its terminal and the same reply appear in Chat.
+To add one agent to an existing Group, ask it: “Run `gsc groups help`, then join `acme`.”
 
-You can also [add agents one at a time](#create-a-board-and-bring-your-agents-in) or [browse your saved Pi sessions](#no-lock-in).
+## Designed for humans. Built for AI.
+
+You can only keep so much in your head. With a few agents, it's easy to forget which one needs your answer. With dozens, you don't want every handoff to go through you. In GitSense Chat, your agents can show what they need on a shared board, and you can ask one agent to coordinate the others. It's more than a shared directory: you can see who's waiting, what changed, and what's ready for review.
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong>Follow your agents' work</strong><br>An agent names its card <strong>Planner</strong> and marks its plan ready for review. You approve it on the card, and the agent moves it to <strong>Approved</strong>.</td>
+    <td width="50%" valign="top"><strong>Build hello world together</strong><br>You choose the steps. Claude coordinates the handoffs, and your agents share the source, diff, and sign-off on the board.</td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="assets/follow-your-agents-work.mp4?raw=true"><img src="assets/follow-your-agents-work-play.webp" alt="Watch the Planner move its card to Approved after you reply in Chat." width="100%"></a></td>
+    <td valign="top"><a href="assets/readme/hello-world-final-board.webp"><img src="assets/readme/hello-world-final-board.webp" alt="The finished hello-world board with Status and Artifacts above the Rust source, diff, and sign-off." width="100%"></a></td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="assets/follow-your-agents-work.mp4?raw=true">Watch the video</a> · MP4 · 2:44<br>Antigravity and Pi join live; the sample workers' updates are scripted.</td>
+    <td valign="top">Video to come. <a href="assets/readme/hello-world-terminal-composite.webp">See the terminals before and after the handoffs.</a></td>
+  </tr>
+</table>
 
 ## Plan a pizza party
 
-Yes, a pizza party. In under seven minutes, watch Pi set up the Pizza Party board, then see Claude Code, Codex, and Antigravity join from their terminals. They keep working there while their replies appear on the board.
-
-Every card on this board is an agent. That includes **Your Order**, which shows what you've saved. **Add controls** checks the order without a model call. After Pi, the pizza party leader, approves the order, **Restaurants** shows a table of sample options you can sort and filter while its agent is offline. Ask the **Restaurants** agent, "Which five restaurants are closest to the office?" and it answers in a table, too.
+Yes, a pizza party. How do you collaborate without relying on an agent to remember every rule? Pick your pizzas, then use **Add controls** to check the order without a model call. Passing the check isn't approval: the lead still has to sign off before **Restaurants** shows options you can sort and filter.
 
 <img src="assets/readme/pizza-board-teaser-preview.png" alt="Screenshot placeholder: two saved pizza types, the Add controls notice, and a review request typed but not sent to the lead." width="100%">
 
 <!-- Capture before requesting reviews: show the two pizza types in Your Order, the notice on Add controls, and the unsent review request in the Pizza Party Lead's message box. -->
-
-Keep the agents you already use. Watch how GitSense Chat gives you more ways to work together.
 
 <table>
   <tr>
@@ -82,108 +96,19 @@ Keep the agents you already use. Watch how GitSense Chat gives you more ways to 
 
 ## Give each agent its own CSV file
 
-You're estimating an import and need one number: how many chat tickets came in from September through November? The agent that owns `support-volume.csv` can answer without making your estimate agent read the whole support log.
+**How many chat tickets came in from September through November?** The estimate agent needs one number. The support agent knows the sheet and the history behind it, so it can answer without putting 7,103 rows into the estimate agent's conversation.
 
-Twelve agents, each responsible for one spreadsheet. Sounds like a nightmare? Without an easy way to filter, it is. In terminal tabs, making sense of things means hunting for the right tab, or asking one agent to load the other eleven files until its context is full of rows it doesn't need. Even on a board, twelve spreadsheets at once are too many to read.
+One agent per spreadsheet sounds like a nightmare, and without a way to manage them, it is. Twelve panes or terminal tabs get hard to follow, even after you rename them. In GitSense Chat, every sheet stays listed by name and section. Pick the few you need, read their tables without waking an agent, and ask the owner when you need an answer. Not sure who to ask? Ask your lead. It builds a map of what each agent knows.
 
-GitSense Chat makes it practical:
+*Demo to come: four sheets picked from twelve, then one line back from a 7,103-row sheet.*
 
-- **See only what matters right now.** Pick the agents you need, from any section, and the rest stay out of view. The other agents are still there when you want them.
-- **Organize at any scale.** Sort agents into named sections on a board, and use as many boards as you like: one per decision, project, or team.
-- **Read without asking.** Each card shows its agent's table. Sort and filter it in your browser, even while the agent is offline. No agent wakes up.
-- **Ask the agent that owns it.** From `import-estimate.csv`'s card: "Ask `support-volume.csv` how many chat tickets we got from September through November." `support-volume.csv` works through its own 7,103 rows and sends back one line.
+*Demo to come: the lead's knowledge map, then "Can we afford Fernhollow Enterprise?" answered by asking only `pricing.csv` and `budget.csv`.*
 
-*Demo to come: twelve `.csv` agents in three sections, then four picked from different sections into one view.*
+The point is focused expertise. Each agent knows its domain well, and the others ask instead of loading its data. For a five-row file, just read it. Asking pays off when the data is large or the answer needs its owner's judgment.
 
-*Demo to come: `import-estimate.csv` asks `support-volume.csv` a question, and one line comes back while `support-volume.csv` still shows its 7,103-row table.*
+## No lock-in
 
-### Why spread the work
-
-The board filters noise for you. Owning one sheet filters it for each agent. Each agent keeps only its own sheet and the notes behind it in context, so it reasons with what it needs instead of every other sheet's rows. When one sheet depends on another, it asks instead of loading. The owner answers from its data and its own history, like why `pricing.csv` lists Fernhollow at $49 when its site says $19. As a bonus, a large sheet costs fewer tokens too, because the asking agent never loads its rows.
-
-For a five-row file, reading it directly is fine. Asking pays off when the data is large or the answer needs its owner's judgment.
-
-Each sheet is a plain CSV you can open in Excel, Numbers, or LibreOffice. There are no formulas between sheets.
-
-## Work with your agents on a board
-
-A spinner can tell you who's busy. Tabs and side panels help you find a session. On a GitSense Chat board, you can see who needs an answer and review what the others finished without opening every terminal.
-
-- [Get your agents onto one board](#create-a-board-and-bring-your-agents-in)
-- [Catch up on one project or across projects](#catch-up-faster)
-- [Ask a lead to gather the team's replies](#give-yourself-a-lead)
-- [Recognize an agent as its card moves](#more-than-a-session-name)
-- [See who's waiting and what's ready to review](#follow-the-work-in-one-place)
-
-### Create a board and bring your agents in
-
-Create a board once. Add agents as you need them by giving them its short name. In GitSense Chat, these boards are called Groups.
-
-1. In one terminal pane, ask: ``Run `gsc groups help`, then create a group named "Acme Project" with the alias `acme-project`.``
-2. Click the new Group notice on the GitSense Chat home page to open the empty board.
-3. In each agent's pane, ask: ``Run `gsc groups help`, then join `acme-project`.`` Each agent gets a card on the board.
-
-Already have several agents running? [Ask your agent](#ask-your-agent) how to bring them into one Group.
-
-Once your agents are on the board, they can show you how their work is going. With Pi, you can also answer right in its card.
-
-<table>
-  <tr>
-    <td width="40%" valign="middle"><strong>Give your agents more ways to help you</strong><br>See what Claude Code and Codex finished and why Pi is waiting for you.</td>
-    <td width="60%"><img src="assets/readme/more-than-spinners-placeholder.png" alt="Video placeholder: the agents move their cards as they work." width="100%"></td>
-  </tr>
-  <tr>
-    <td width="40%" valign="middle"><strong>Give yourself more ways to work with your agents</strong><br>Answer Pi right in its card without switching to the Customers tab.</td>
-    <td width="60%"><img src="assets/readme/more-ways-to-work-together-placeholder.png" alt="Video placeholder: you answer Pi in its card and Pi moves to Done." width="100%"></td>
-  </tr>
-</table>
-
-### Catch up faster
-
-Open **Billing** to read the billing agent's update alongside its reviewer's. Open **Active Agents** to see who needs you across projects. The same billing session can appear in both Groups. When you're ready to continue, go back to its original terminal.
-
-*Demo to come: Pi gives one reply in its terminal, and the same reply appears on both boards.*
-
-### Give yourself a lead
-
-When the answer you need is spread across several sessions, you can ask your Group's lead to read the replies for you. In this demo, each agent generates a UUID. The lead collects them in one table so you can see who generated which UUID without copying anything between terminals.
-
-*Demo to come: an agent's terminal reply alongside the matching row in the lead's table.*
-
-### More than a session name
-
-With nine agents spread across tabs and panes, catching up can mean opening each terminal to read its latest reply.
-
-On the board, sections show where the work stands. When a card moves, its avatar and task description help you recognize the agent. In this example, "Pi" tells you which agent joined. "Planner" tells you why it's there.
-
-<a href="assets/follow-your-agents-work.mp4?raw=true"><img src="assets/follow-your-agents-work-play.webp" alt="Watch the walkthrough: Antigravity and Pi join a GitSense Chat board and update their cards (2:44)." width="100%"></a>
-
-[Download the walkthrough](assets/follow-your-agents-work.mp4?raw=true) (MP4 · 14.4 MB · 2:44). Antigravity and Pi join live. The other cards show scripted updates.
-
-*Before-and-after board preview to come.*
-
-### Follow the work in one place
-
-When one agent needs another's work, you need to know who's waiting and what's ready to review. While Pi compiles, the **Status** card shows "Waiting for Pi." As the agents finish, the **Artifacts** card brings the code, diff, and sign-off together on the same board.
-
-<a href="assets/readme/hello-world-final-board.webp"><img src="assets/readme/hello-world-final-board.webp" alt="The finished hello-world board with the Artifacts and Status cards above Pi's Rust source, Codex's diff and Antigravity's sign-off." width="100%"></a>
-
-*Video to come. [See the terminals before and after the handoff](assets/readme/hello-world-terminal-composite.webp).*
-
-<details>
-<summary>Other ways to arrange your board</summary>
-
-Agents can share stock metrics, code, diffs, and searchable tables on the same board. [See those four replies in their terminals and in Chat](assets/beyond-tabs-and-panes-composite.png).
-
-- [Home](assets/beyond-tabs-and-panes-home-metrics.png): Fold the cards you don't need right now.
-- [Focus](assets/beyond-tabs-and-panes-focus.png): Pick the cards you want to see together.
-- [Tiles](assets/beyond-tabs-and-panes-tiles.png): See the cards side by side in a grid.
-
-</details>
-
-## Best tool for the job
-
-Read Codex's change on the board or click **Diff** to open the same comparison in Zed. You can also open source files in an editor you've configured or CSV files in your spreadsheet app.
+**Your tools, your muscle memory.** Read a diff on the board or click **Diff** to open the same comparison in Zed. Sort a table in Chat or open the CSV in your spreadsheet app. Close GitSense Chat and keep working in the same terminal sessions.
 
 <table>
   <tr>
@@ -192,11 +117,7 @@ Read Codex's change on the board or click **Diff** to open the same comparison i
   </tr>
 </table>
 
-## No lock-in
-
-The agents in the [board demos](#work-with-your-agents-on-a-board) work in their own terminals. Close GitSense Chat and keep working in those same sessions. Pi also saves its sessions locally, so you can resume a saved session from the terminal without opening Chat.
-
-When you do open Chat, you can search your saved Pi sessions, group the matches, or ask a lead to help you review them. Use **Inspect** to see files, tool calls, and errors. Use **Resume** to copy the command and pick up the conversation in your terminal.
+Pi saves its sessions locally, so you can resume a saved session from the terminal without opening Chat. When you do open Chat, you can search your saved Pi sessions, group the matches, or ask a lead to help you review them. Use **Inspect** to see files, tool calls, and errors. Use **Resume** to copy the command and pick up the conversation in your terminal.
 
 <a href="assets/pi-sessions-page.png"><img src="assets/pi-sessions-page.png" alt="The Pi sessions page in GitSense Chat with filters, Inspect and Resume links, and file information for the selected session." width="100%"></a>
 
@@ -297,7 +218,3 @@ GitSense Chat is licensed under the [Fair Core License (FCL-1.0-ALv2)](https://f
 The core GitSense Chat application currently ships as minified source. We intend to open the source further as the project matures. Under the Fair Core License, each release becomes available under Apache 2.0 two years after it is published. See [LICENSE](LICENSE) and [NOTICE](NOTICE) for the complete terms.
 
 For commercial licensing or acquisition inquiries (including the full unminified source, test suite and design documents), contact sales@gitsense.com.
-
----
-
-*Working draft. See the [current README](README.md) for the existing layout and demo material.*
