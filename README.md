@@ -34,9 +34,19 @@ curl -fsSL https://raw.githubusercontent.com/gitsense/chat/refs/heads/main/insta
 
 For a native install, you'll need Node.js, npm and Git. Run `gsc docs install` for the steps that match your CLI. You don't need a model API key to open the app.
 
-Once the app opens, [create a board and bring your agents in](#create-a-board-and-bring-your-agents-in). If you already use Pi, you can also [browse your saved sessions](#no-lock-in).
-
 [Build the CLI from source](https://github.com/gitsense/gsc-cli) · [Runtime details](#runtime-details) · [Current support](#current-support-and-boundaries)
+
+### Ask your agent
+
+**Designed for humans. Built for AI.** Once Chat is open, the fastest way to get started is to ask your agent:
+
+> Run `gsc groups help`. How can I see replies from my terminal agents together in Chat?
+
+Then tell it what you'd like to do. For example: “Create a group with the alias `acme`.”
+
+*Video to come:* Pi is already set up in the first terminal tab. In the second tab, we ask each of the four agents to run `gsc sessions whoami`, paste their results into Pi, and ask it to create `acme` and add them. When we switch back to the second tab, you can see each agent reply in its terminal and the same reply appear in Chat.
+
+You can also [add agents one at a time](#create-a-board-and-bring-your-agents-in) or [browse your saved Pi sessions](#no-lock-in).
 
 ## Plan a pizza party
 
@@ -70,6 +80,31 @@ Keep the agents you already use. Watch how GitSense Chat gives you more ways to 
 
 [More recipes for working with your agents](https://github.com/gitsense/workflows)
 
+## Give each agent its own CSV file
+
+You're estimating an import and need one number: how many chat tickets came in from September through November? The agent that owns `support-volume.csv` can answer without making your estimate agent read the whole support log.
+
+Twelve agents, each responsible for one spreadsheet. Sounds like a nightmare? Without an easy way to filter, it is. In terminal tabs, making sense of things means hunting for the right tab, or asking one agent to load the other eleven files until its context is full of rows it doesn't need. Even on a board, twelve spreadsheets at once are too many to read.
+
+GitSense Chat makes it practical:
+
+- **See only what matters right now.** Pick the agents you need, from any section, and the rest stay out of view. The other agents are still there when you want them.
+- **Organize at any scale.** Sort agents into named sections on a board, and use as many boards as you like: one per decision, project, or team.
+- **Read without asking.** Each card shows its agent's table. Sort and filter it in your browser, even while the agent is offline. No agent wakes up.
+- **Ask the agent that owns it.** From `import-estimate.csv`'s card: "Ask `support-volume.csv` how many chat tickets we got from September through November." `support-volume.csv` works through its own 7,103 rows and sends back one line.
+
+*Demo to come: twelve `.csv` agents in three sections, then four picked from different sections into one view.*
+
+*Demo to come: `import-estimate.csv` asks `support-volume.csv` a question, and one line comes back while `support-volume.csv` still shows its 7,103-row table.*
+
+### Why spread the work
+
+The board filters noise for you. Owning one sheet filters it for each agent. Each agent keeps only its own sheet and the notes behind it in context, so it reasons with what it needs instead of every other sheet's rows. When one sheet depends on another, it asks instead of loading. The owner answers from its data and its own history, like why `pricing.csv` lists Fernhollow at $49 when its site says $19. As a bonus, a large sheet costs fewer tokens too, because the asking agent never loads its rows.
+
+For a five-row file, reading it directly is fine. Asking pays off when the data is large or the answer needs its owner's judgment.
+
+Each sheet is a plain CSV you can open in Excel, Numbers, or LibreOffice. There are no formulas between sheets.
+
 ## Work with your agents on a board
 
 A spinner can tell you who's busy. Tabs and side panels help you find a session. On a GitSense Chat board, you can see who needs an answer and review what the others finished without opening every terminal.
@@ -88,7 +123,7 @@ Create a board once. Add agents as you need them by giving them its short name. 
 2. Click the new Group notice on the GitSense Chat home page to open the empty board.
 3. In each agent's pane, ask: ``Run `gsc groups help`, then join `acme-project`.`` Each agent gets a card on the board.
 
-*Create-and-join preview to come: four terminal panes on the left and GitSense Chat on the right.*
+Already have several agents running? [Ask your agent](#ask-your-agent) how to bring them into one Group.
 
 Once your agents are on the board, they can show you how their work is going. With Pi, you can also answer right in its card.
 
