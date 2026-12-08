@@ -107,7 +107,7 @@ In GitSense Chat, every agent stays on the board by name and section, and each c
   </tr>
 </table>
 
-<a href="assets/readme/csv-agents-tiles-play-placeholder.png"><img src="assets/readme/csv-agents-tiles-play-placeholder.png" alt="Placeholder: Tiles view with the four sheets the lead picked, with a play button." width="100%"></a>
+<a href="assets/readme/csv-agents-tiles-play.webp"><img src="assets/readme/csv-agents-tiles-play.webp" alt="Video preview: Tiles view showing the four sheets the lead picked." width="100%"></a>
 
 *Video to come: twelve agents post their summaries, the lead builds a knowledge map, every card turns into its table, and we focus on the four sheets the lead picks.*
 
