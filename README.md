@@ -43,10 +43,6 @@ Once Chat is open, one prompt is enough to get your agent to guide you:
 
 > Run `gsc groups help`. How can I see replies from my terminal agents together in Chat?
 
-*Video to come:* Pi is already set up in the first terminal tab. We ask it to create `acme` and add the four agents in the second tab. Switch to that tab and watch the same replies appear in their terminals and in Chat.
-
-To add one agent to an existing Group, ask it: “Run `gsc groups help`, then join `acme`.”
-
 ## Designed for humans. Built for AI.
 
 You can only keep so much in your head. With a few agents, it's easy to forget which one needs your answer. With dozens, you don't want every handoff to go through you. In GitSense Chat, your agents can show what they need on a shared board, and you can ask one agent to coordinate the others. It's more than a shared directory: you can see who's waiting, what changed, and what's ready for review.
