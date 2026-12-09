@@ -102,8 +102,8 @@ In GitSense Chat, every agent stays on the board by name and section, and each c
 
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="assets/readme/csv-agents-part-1.webp"><img src="assets/readme/csv-agents-part-1.webp" alt="The pricing.csv and support-volume.csv agents in two terminal panes, with the same summaries on their Chat cards." width="100%"></a><br><strong>Same agents. Same summaries.</strong></td>
-    <td width="50%" valign="top"><a href="assets/readme/csv-agents-part-2.webp"><img src="assets/readme/csv-agents-part-2.webp" alt="Each terminal pane shows one embed directive, and each Chat card displays its table, including support-volume.csv's 7,103 rows." width="100%"></a><br><strong>Same agents. Fewer tokens.</strong></td>
+    <td width="50%" valign="top" align="center"><a href="assets/readme/csv-agents-part-1.webp"><img src="assets/readme/csv-agents-part-1.webp" alt="The pricing.csv and support-volume.csv agents in two terminal panes, with the same summaries on their Chat cards." width="100%"></a><br><strong>Same agents. Same summaries.</strong></td>
+    <td width="50%" valign="top" align="center"><a href="assets/readme/csv-agents-part-2.webp"><img src="assets/readme/csv-agents-part-2.webp" alt="Each terminal pane shows one embed directive, and each Chat card displays its table, including support-volume.csv's 7,103 rows." width="100%"></a><br><strong>Same agents. Fewer tokens.</strong></td>
   </tr>
 </table>
 
