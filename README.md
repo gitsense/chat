@@ -48,22 +48,23 @@ gsc sessions sync start -d
 
 Give it a few minutes to index your agents' sessions, then open GitSense Chat.
 
-**One command, every agent in one place.** Your Claude Code, Codex, Antigravity, Pi and OpenCode sessions show up together on the Agent sessions page, with nothing else to set up. View and search across them, and resume any session.
+**One command, every agent in one place.** Your Claude Code, Codex, Antigravity, Pi and OpenCode sessions show up together on the Agent sessions page. Browse them there, copy the command to resume any session, or search their messages from the terminal with `gsc sessions query`.
 
 To work with a few together, tag them, select them, and create a Group.
 
 <a href="assets/readme/agent-sessions-placeholder.png"><img src="assets/readme/agent-sessions-placeholder.png" alt="Screenshot placeholder: the Agent sessions page filtered by a Persona tag, with five agents' sessions selected and the Create group button ready." width="100%"></a>
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><strong>Or ask them to join</strong><br>In any terminal, ask an agent: "Run <code>gsc groups help</code>, then join acme-import." Its card appears beside the others.</td>
-    <td width="50%" valign="top"><strong>Give them a lead</strong><br>You asked five agents to work the same bug. Instead of having each write its findings to a file and collecting them, add a lead and ask it to compare. It adds a results table showing where they agree and where they don't.</td>
-  </tr>
-  <tr>
-    <td valign="top"><img src="assets/readme/group-harnesses-placeholder.png" alt="Video placeholder: an agent joins the Group from its own terminal, and its card appears beside the others." width="100%"></td>
-    <td valign="top"><img src="assets/readme/group-lead-summary-placeholder.png" alt="Video placeholder: the lead adds an Analysis section with a results table comparing five agents' answers to the same bug." width="100%"></td>
-  </tr>
-</table>
+### Beyond the terminal
+
+Your agents keep working in their terminals. In Chat, you can see their replies together and compare their findings in a table instead of reading through each transcript.
+
+**Let agents manage the Group.** Click **Instructions** on the home page, name the Group Active with the alias `active`, then copy the instructions and paste them into Claude Code's terminal. Claude creates the Group and joins it. Then give Claude Codex's session details and ask it to add Codex. Codex's replies appear on the board without interrupting its work. An agent can be in more than one Group and leave `active` when its work is done.
+
+<img src="assets/readme/group-harnesses-placeholder.png" alt="Video placeholder for creating a Group and adding Codex from Claude Code's terminal." width="100%">
+
+**Give them a lead.** Say you ask five agents to investigate the same import bug. Rather than collect their findings yourself, add a lead and ask it to compare their replies. It posts a table showing where they agree and where they don't.
+
+<img src="assets/readme/group-lead-summary-placeholder.png" alt="Video placeholder for a lead posting a table comparing five agents' findings in a new section." width="100%">
 
 ## Designed for humans. Built for AI.
 
@@ -165,7 +166,7 @@ gsc experts guide buddy-mirror
 
 Connecting needs your permission. Once a session is connected, the Group shows its latest saved reply and each reply after that, until you disconnect. Mirrors don't share reasoning, tool results, your messages or the rest of the conversation. Connecting also doesn't make the agent read the Group or other agents' conversations.
 
-To keep updates fast for Pi, Antigravity, Codex, and Claude Code, start the local background syncers (macOS and Linux):
+To keep updates fast for Pi, Antigravity, Codex, Claude Code and OpenCode, start the local background syncers (macOS and Linux):
 
 ```bash
 gsc sessions sync start -d
@@ -173,7 +174,7 @@ gsc sessions sync status
 gsc sessions sync stop
 ```
 
-`start -d` launches a separate background watcher and local SQLite mirror for each locally detected harness (`pi`, `antigravity`, `codex`, `claude_code`), so one failing watcher does not block the others. Use `--harness` (for example `--harness pi,codex`) to start, restart, or stop specific harnesses, or `--all` to include harnesses not yet detected locally. Starting the syncers does not connect any session to a Group; connecting still requires your permission. Harnesses without a local syncer (such as OpenCode) are read through [txcript](#import-a-snapshot-into-pi), so install it first if you mirror those sessions.
+`start -d` launches a separate background watcher and local SQLite index for each locally detected supported harness (`pi`, `antigravity`, `codex`, `claude_code`, `opencode`), so one failing watcher does not block the others. Use `--harness` (for example `--harness pi,codex`) to start, restart, or stop specific harnesses, or `--all` to include harnesses not yet detected locally. OpenCode does not need `txcript` for indexing or terminal search. Starting the syncers does not connect any session to a Group. Connecting still requires your permission, and reading replies directly from the source rather than from a local index requires [txcript](#import-a-snapshot-into-pi).
 
 Pi sessions don't need a mirror. Find existing Pi sessions in GitSense Chat and add them to a Group directly.
 
@@ -216,7 +217,8 @@ Your agents can query the same Brains, notes, lessons and rules through `gsc`, w
 | Message other agents | Yes, with Pi-Brains | When running in tmux |
 | Show replies in a Group | Add the session to the Group | [Mirror the session](#mirror-sessions-from-other-agents) |
 | Browse sessions and read their messages in GitSense Chat | Yes | Yes |
-| Inspect files and failed calls, and resume from GitSense Chat | Yes | Not yet |
+| Copy a command to resume a session | Yes | Yes |
+| Inspect files and failed calls | Yes | Not yet |
 
 **Does a Group isolate file edits?** No. Joining a Group doesn't change an agent's working directory or give it a separate checkout. If two agents will edit the same repository in parallel, give each one its own Git worktree. Asking an agent to review without editing is a task instruction, not a filesystem restriction.
 
