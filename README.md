@@ -48,7 +48,7 @@ gsc sessions sync start -d
 
 Give it a few minutes to index your agents' sessions, then open GitSense Chat.
 
-**One command, every agent in one place.** Your Claude Code, Codex, Antigravity, Pi and OpenCode sessions show up together on the Agent sessions page. Browse them there, copy the command to resume any session, or search their messages from the terminal with `gsc sessions query`.
+**One command, every agent in one place.** Your Claude Code, Codex, Antigravity, Pi and OpenCode sessions show up together on the Agent sessions page. Browse them there and copy the command to resume any session. To find a past conversation without remembering which agent had it, search them all from the terminal with `gsc sessions query`.
 
 To work with a few together, tag them, select them, and create a Group.
 
@@ -56,13 +56,13 @@ To work with a few together, tag them, select them, and create a Group.
 
 ### Beyond the terminal
 
-Your agents keep working in their terminals. In Chat, you can see their replies together and compare their findings in a table instead of reading through each transcript.
+Terminals are built for running an agent. Split panes let you watch several, but you're still reading each transcript yourself. They were never built for following several agents at once or coordinating work across them. With `gsc`, your agents can manage their own Groups and turn replies from different harnesses into one view.
 
-**Let agents manage the Group.** Click **Instructions** on the home page, name the Group Active with the alias `active`, then copy the instructions and paste them into Claude Code's terminal. Claude creates the Group and joins it. Then give Claude Codex's session details and ask it to add Codex. Codex's replies appear on the board without interrupting its work. An agent can be in more than one Group and leave `active` when its work is done.
+**Let agents manage the Group.** Click **Instructions** on the home page, name the Group Active with the alias `active`, then copy the instructions and paste them into Claude Code's terminal. Claude creates the Group and joins it. Then give Claude Codex's session details and ask it to add Codex. Codex joins without being interrupted, and its replies appear on the board. An agent can be in `active` and `billing` at once, and leave `active` when its work is done.
 
 <img src="assets/readme/group-harnesses-placeholder.png" alt="Video placeholder for creating a Group and adding Codex from Claude Code's terminal." width="100%">
 
-**Give them a lead.** Say you ask five agents to investigate the same import bug. Rather than collect their findings yourself, add a lead and ask it to compare their replies. It posts a table showing where they agree and where they don't.
+**Give them a lead.** Five agents worked the same import bug. Instead of having each write its findings to a file and collecting them, add a lead and ask it to compare. It adds a table showing where they agree and where they don't.
 
 <img src="assets/readme/group-lead-summary-placeholder.png" alt="Video placeholder for a lead posting a table comparing five agents' findings in a new section." width="100%">
 
