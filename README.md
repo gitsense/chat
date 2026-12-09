@@ -48,14 +48,16 @@ gsc sessions sync start -d
 
 Give it a few minutes to index your agents' sessions, then open GitSense Chat.
 
-**Every agent in one place.** Find your agents on the Agent sessions page, whichever harness they run in. Filter by a Persona tag, select the ones you want, and create a Group.
+**One command, every agent in one place.** Your Claude Code, Codex, Antigravity, Pi and OpenCode sessions show up together on the Agent sessions page, with nothing else to set up. View and search across them, and resume any session.
+
+To work with a few together, tag them, select them, and create a Group.
 
 <a href="assets/readme/agent-sessions-placeholder.png"><img src="assets/readme/agent-sessions-placeholder.png" alt="Screenshot placeholder: the Agent sessions page filtered by a Persona tag, with five agents' sessions selected and the Create group button ready." width="100%"></a>
 
 <table>
   <tr>
-    <td width="50%" valign="top"><strong>Or ask them to join</strong><br>In any terminal, ask an agent: "Run <code>gsc groups help</code>, then join acme." Its card appears beside the others.</td>
-    <td width="50%" valign="top"><strong>Give them a lead</strong><br>Five agents worked the same bug. Ask the lead to compare their answers, and it adds a results table showing where they agree and where they don't.</td>
+    <td width="50%" valign="top"><strong>Or ask them to join</strong><br>In any terminal, ask an agent: "Run <code>gsc groups help</code>, then join acme-import." Its card appears beside the others.</td>
+    <td width="50%" valign="top"><strong>Give them a lead</strong><br>You asked five agents to work the same bug. Instead of having each write its findings to a file and collecting them, add a lead and ask it to compare. It adds a results table showing where they agree and where they don't.</td>
   </tr>
   <tr>
     <td valign="top"><img src="assets/readme/group-harnesses-placeholder.png" alt="Video placeholder: an agent joins the Group from its own terminal, and its card appears beside the others." width="100%"></td>
