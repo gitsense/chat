@@ -3,11 +3,11 @@
 <p align="center">GitSense Chat is a local web app for working with the agents you already use. They stay in their terminals. In GitSense Chat, you can see what needs your attention, coordinate handoffs, and review what your agents produce.</p>
 
 <p align="center">
+  <a href="#no-lock-in">No lock-in</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
   <a href="#designed-for-humans-built-for-ai">Designed for humans. Built for AI.</a> &nbsp;·&nbsp;
   <a href="#plan-a-pizza-party">Plan a pizza party</a> &nbsp;·&nbsp;
   <a href="#give-each-agent-its-own-csv-file">Agent spreadsheets</a> &nbsp;·&nbsp;
-  <a href="#no-lock-in">No lock-in</a> &nbsp;·&nbsp;
   <a href="#security">Security</a>
 </p>
 
@@ -17,9 +17,21 @@
 
 <a href="assets/readme/hero-demo-final-app.png"><img src="assets/readme/hero-demo-final-app.png" alt="On the board, OpenCode is in Ready, Antigravity is in Working, and Pi is in Needs attention. In Done, Codex shows an importer diff and Claude Code shows a searchable table of order imports." width="100%"></a>
 
+## No lock-in
+
+**Close GitSense Chat and your agents keep working.** Your terminals and your tools don't change. What you'd give up is a single place to work with your agents together:
+
+- [See which agent needs your answer, not just which one is busy](#designed-for-humans-built-for-ai). Answer it on its card, or let one agent coordinate the others.
+- [Review the work without managing every handoff](#build-hello-world-together). Your agents share the source, diff and sign-off on the board. Open the diff in Zed or the CSV in Numbers when you want a closer look.
+- [Agree on who does what](#plan-a-pizza-party). A skill teaches one agent a task. A workflow sets who chooses, who checks and who approves.
+- [Find the agent that knows the answer](#give-each-agent-its-own-csv-file). Give each agent its own CSV file and ask your lead to bring the right ones into view.
+- [Search saved Pi sessions](#inspect-and-resume-pi-sessions). See which files an agent read or edited, and which calls failed.
+
+**[Get started by asking your agent.](#quick-start)**
+
 ## Quick start
 
-You don't need a model proxy, API gateway, or custom terminal wrapper. GitSense Chat reads session logs from supported agents, so you can keep using your existing terminal setup.
+You don't need a model proxy, API gateway, or custom terminal wrapper, so you can keep using your existing terminal setup.
 
 To start GitSense Chat locally, paste this into your coding agent's terminal:
 
@@ -54,7 +66,7 @@ You can only keep so much in your head. With a few agents, it's easy to forget w
 <table>
   <tr>
     <td width="50%" valign="top"><strong>Follow your agents' work</strong><br>An agent names its card <strong>Planner</strong> and marks its plan ready for review. You approve it on the card, and the agent moves it to <strong>Approved</strong>.</td>
-    <td width="50%" valign="top"><strong>Build hello world together</strong><br>You choose the steps. Claude coordinates the handoffs, and your agents share the source, diff, and sign-off on the board.</td>
+    <td width="50%" valign="top"><a id="build-hello-world-together"></a><strong>Build hello world together</strong><br>You choose the steps. Claude coordinates the handoffs, and your agents share the source, diff, and sign-off on the board.</td>
   </tr>
   <tr>
     <td valign="top"><a href="assets/follow-your-agents-work.mp4?raw=true"><img src="assets/follow-your-agents-work-play.webp" alt="Watch the Planner move its card to Approved after you reply in Chat." width="100%"></a></td>
@@ -111,23 +123,6 @@ In GitSense Chat, every agent stays on the board by name and section, and each c
 
 <a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/csv-agents-focus-play.webp" alt="Watch the CSV agents demo: Focus view shows four selected tables in their original sections." width="100%"></a>
 
-## No lock-in
-
-**Your tools, your muscle memory.** Read a diff on the board or click **Diff** to open the same comparison in Zed. Sort a table in Chat or open the CSV in your spreadsheet app. Close GitSense Chat and keep working in the same terminal sessions.
-
-<table>
-  <tr>
-    <td width="50%" valign="top"><img src="assets/readme/hello-world-review-in-chat-placeholder.png" alt="Screenshot placeholder for the expanded diff in GitSense Chat." width="100%"><br><strong>Review in GitSense Chat</strong></td>
-    <td width="50%" valign="top"><img src="assets/readme/hello-world-open-in-zed-placeholder.gif" alt="GIF placeholder for opening the same diff in Zed." width="100%"><br><strong>Open in Zed</strong></td>
-  </tr>
-</table>
-
-Pi saves its sessions locally, so you can resume a saved session from the terminal without opening Chat. When you do open Chat, you can search your saved Pi sessions, group the matches, or ask a lead to help you review them. Use **Inspect** to see files, tool calls, and errors. Use **Resume** to copy the command and pick up the conversation in your terminal.
-
-<a href="assets/pi-sessions-page.png"><img src="assets/pi-sessions-page.png" alt="The Pi sessions page in GitSense Chat with filters, Inspect and Resume links, and file information for the selected session." width="100%"></a>
-
-[Files read and edited](assets/pi-session-files.png) · [Failed tool calls](assets/pi-session-error.png) · [Search session history](assets/pi-session-search.png)
-
 ## Runtime details
 
 ### Use Pi with Pi-Brains
@@ -139,6 +134,14 @@ pi install npm:@gitsense/pi-brains
 ```
 
 Start Pi in a workspace and run `/brains`. Pi-Brains adds messaging, checkpoints and live session status.
+
+### Inspect and resume Pi sessions
+
+Pi saves its sessions locally, so you can resume one from the terminal without opening GitSense Chat. Or search for it on the Pi sessions page and use **Inspect** to see which files the agent read or edited and which calls failed. **Resume** gives you the command to pick up where you left off in your terminal.
+
+<a href="assets/pi-sessions-page.png"><img src="assets/pi-sessions-page.png" alt="Saved Pi sessions in GitSense Chat, with filters and links to inspect or resume a session." width="100%"></a>
+
+[Files read and edited](assets/pi-session-files.png) · [Failed tool calls](assets/pi-session-error.png) · [Search session history](assets/pi-session-search.png)
 
 ### Mirror sessions from other agents
 
@@ -181,6 +184,12 @@ txcript continue <session-id> \
 ```
 
 The session appears in GitSense Chat after Pi session sync indexes it. If you want later messages too, run the conversion again.
+
+### Use your own tools
+
+Register your editor, diff viewer and spreadsheet app once, and GitSense Chat can open files, diffs and tables in them. Ask your agent:
+
+> Run `gsc experts guide editors`, then help me set up my editor, diff viewer and spreadsheet app.
 
 ## Security
 
