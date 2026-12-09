@@ -107,11 +107,9 @@ In GitSense Chat, every agent stays on the board by name and section, and each c
   </tr>
 </table>
 
-<a href="assets/readme/csv-agents-focus-play.webp"><img src="assets/readme/csv-agents-focus-play.webp" alt="Video preview: Focus view showing the four selected CSV agents and their tables in their original sections." width="100%"></a>
+<a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/csv-agents-focus-play.webp" alt="Watch the CSV agents demo: Focus view shows four selected tables in their original sections." width="100%"></a>
 
-*Video to come: twelve agents post their summaries, the lead builds a knowledge map, and every card turns into its table. Then the lead picks the four sheets to review, says what to look at in each, and we open them in Tiles.*
-
-The point is focused expertise. The support agent knows its 7,103-row sheet and the history behind it, so when another agent needs one number, it asks instead of loading the rows. For a five-row file, just read it. Asking pays off when the data is large or the answer needs its owner's judgment.
+<p align="center"><a href="assets/readme/csv-agents-demo.mp4?raw=true">Download</a> · MP4 · 15.2 MB · 4:32</p>
 
 ## No lock-in
 
