@@ -4,10 +4,11 @@
 
 <p align="center">
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
+  <a href="#why-gitsense-chat">Why GitSense Chat</a> &nbsp;·&nbsp;
   <a href="#designed-for-humans-built-for-ai">Designed for humans. Built for AI.</a> &nbsp;·&nbsp;
   <a href="#plan-a-pizza-party">Plan a pizza party</a> &nbsp;·&nbsp;
   <a href="#give-each-agent-its-own-csv-file">Agent spreadsheets</a> &nbsp;·&nbsp;
-  <a href="#no-lock-in">No lock-in</a> &nbsp;·&nbsp;
+  <a href="#your-tools-your-muscle-memory">Your tools</a> &nbsp;·&nbsp;
   <a href="#security">Security</a>
 </p>
 
@@ -37,11 +38,28 @@ For a native install, you'll need Node.js, npm and Git. Run `gsc docs install` f
 
 [Build the CLI from source](https://github.com/gitsense/gsc-cli) · [Runtime details](#runtime-details) · [Current support](#current-support-and-boundaries)
 
-### Ask your agent
+## Why GitSense Chat
 
-Once Chat is open, one prompt is enough to get your agent to guide you:
+**Stop using GitSense Chat and your agents keep working. Use it, and they get more ways to help you.** After you install it, run:
 
-> Run `gsc groups help`. How can I see replies from my terminal agents together in Chat?
+```bash
+gsc sessions sync start -d
+```
+
+Give it a few minutes to index your agents' sessions. Then keep working the way you always have, or open GitSense Chat to see them together.
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><strong>Every agent in one place</strong><br>Claude Code, Codex, Pi and the rest, together on the Agent sessions page. Nothing changes in their terminals.</td>
+    <td width="33%" valign="top"><strong>Add them, or ask them to join</strong><br>Pick sessions and click <strong>New Group</strong>, or ask an agent: "Run <code>gsc groups help</code>, then join acme."</td>
+    <td width="33%" valign="top"><strong>Give them a lead</strong><br>Ask the lead to summarize each agent's last message, across harnesses.</td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="assets/readme/agent-sessions-placeholder.png" alt="Screenshot placeholder: the Agent sessions page with Claude Code, Codex, Pi and OpenCode sessions together." width="100%"></td>
+    <td valign="top"><img src="assets/readme/group-harnesses-placeholder.png" alt="Screenshot placeholder: a Group with Claude Code, Codex, Pi and OpenCode cards." width="100%"></td>
+    <td valign="top"><img src="assets/readme/group-lead-summary-placeholder.png" alt="Screenshot placeholder: the lead's card summarizing each agent's last message." width="100%"></td>
+  </tr>
+</table>
 
 ## Designed for humans. Built for AI.
 
@@ -107,16 +125,11 @@ In GitSense Chat, every agent stays on the board by name and section, and each c
 
 <a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/csv-agents-focus-play.webp" alt="Watch the CSV agents demo: Focus view shows four selected tables in their original sections." width="100%"></a>
 
-## No lock-in
+## Your tools, your muscle memory
 
-**Close GitSense Chat and your agents keep working.** Your terminals and your tools don't change. You'd just be back to keeping up with your agents yourself, without what you've seen above:
+Read a diff on the board or open it in Zed. Sort a table in GitSense Chat or open the CSV in Numbers. Register your editor, diff viewer and spreadsheet app once, and GitSense Chat can open files, diffs and tables in them. Ask your agent:
 
-- [Cards that show who's waiting on you](#designed-for-humans-built-for-ai), so you don't have to check every tab.
-- [Handoffs your agents manage](#build-hello-world-together), with the results on the board and ready to open in Zed or Numbers.
-- [Workflows that check the rules](#plan-a-pizza-party), so the order doesn't depend on an agent remembering them.
-- [A lead that knows which agent to ask](#give-each-agent-its-own-csv-file), and brings the right tables into view.
-
-**[Get started by asking your agent.](#quick-start)**
+> Run `gsc experts guide editors`, then help me set up my editor, diff viewer and spreadsheet app.
 
 ## Runtime details
 
@@ -180,12 +193,6 @@ txcript continue <session-id> \
 
 The session appears in GitSense Chat after Pi session sync indexes it. If you want later messages too, run the conversion again.
 
-### Use your own tools
-
-Register your editor, diff viewer and spreadsheet app once, and GitSense Chat can open files, diffs and tables in them. Ask your agent:
-
-> Run `gsc experts guide editors`, then help me set up my editor, diff viewer and spreadsheet app.
-
 ## Security
 
 GitSense Chat is built for one person running their own agents on their own machine. It has no authentication and no multi-user access controls.
@@ -204,7 +211,8 @@ Your agents can query the same Brains, notes, lessons and rules through `gsc`, w
 | Join a Group and post to it | Yes | Yes |
 | Message other agents | Yes, with Pi-Brains | When running in tmux |
 | Show replies in a Group | Add the session to the Group | [Mirror the session](#mirror-sessions-from-other-agents) |
-| Find, inspect and resume sessions in GitSense Chat | Yes | Not yet |
+| Browse sessions and read their messages in GitSense Chat | Yes | Yes |
+| Inspect files and failed calls, and resume from GitSense Chat | Yes | Not yet |
 
 **Does a Group isolate file edits?** No. Joining a Group doesn't change an agent's working directory or give it a separate checkout. If two agents will edit the same repository in parallel, give each one its own Git worktree. Asking an agent to review without editing is a task instruction, not a filesystem restriction.
 
