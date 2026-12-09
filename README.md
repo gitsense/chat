@@ -107,14 +107,7 @@ In GitSense Chat, every agent stays on the board by name and section, and each c
   </tr>
 </table>
 
-**Twelve tables are still too many. Let the lead pick what you see.** Turn on remote updates and ask. The lead brings the right tables into view and says what to look at in each one. Focus keeps each table in its section, so you know where it came from. When you need the data, open the same tables in Tiles and jump between them like files in a tree.
-
-<table>
-  <tr>
-    <td width="50%" valign="top"><a href="assets/readme/csv-agents-focus-play-placeholder.png"><img src="assets/readme/csv-agents-focus-play-placeholder.png" alt="Video preview placeholder: Focus view with the four sheets the lead picked, each under its section, next to the lead's reply saying what to look at in each." width="100%"></a><br><strong>Same picks. More context.</strong></td>
-    <td width="50%" valign="top"><a href="assets/readme/csv-agents-tiles-placeholder.png"><img src="assets/readme/csv-agents-tiles-placeholder.png" alt="Screenshot placeholder: Tiles view with the same four sheets as tables that fill the screen, and the Sessions panel listing them by section." width="100%"></a><br><strong>Same picks. More room.</strong></td>
-  </tr>
-</table>
+<a href="assets/readme/csv-agents-focus-play.webp"><img src="assets/readme/csv-agents-focus-play.webp" alt="Video preview: Focus view showing the four selected CSV agents and their tables in their original sections." width="100%"></a>
 
 *Video to come: twelve agents post their summaries, the lead builds a knowledge map, and every card turns into its table. Then the lead picks the four sheets to review, says what to look at in each, and we open them in Tiles.*
 
