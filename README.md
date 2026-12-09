@@ -3,11 +3,11 @@
 <p align="center">GitSense Chat is a local web app for working with the agents you already use. They stay in their terminals. In GitSense Chat, you can see what needs your attention, coordinate handoffs, and review what your agents produce.</p>
 
 <p align="center">
-  <a href="#no-lock-in">No lock-in</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
   <a href="#designed-for-humans-built-for-ai">Designed for humans. Built for AI.</a> &nbsp;·&nbsp;
   <a href="#plan-a-pizza-party">Plan a pizza party</a> &nbsp;·&nbsp;
   <a href="#give-each-agent-its-own-csv-file">Agent spreadsheets</a> &nbsp;·&nbsp;
+  <a href="#no-lock-in">No lock-in</a> &nbsp;·&nbsp;
   <a href="#security">Security</a>
 </p>
 
@@ -16,18 +16,6 @@
 <a href="assets/readme/hero-terminal-composite-full.webp"><img src="assets/readme/hero-terminal-composite.webp" alt="Five agents in the same terminal panes at two points in the demo: new sessions on the left and their updates after work starts on the right." width="100%"></a>
 
 <a href="assets/readme/hero-demo-final-app.png"><img src="assets/readme/hero-demo-final-app.png" alt="On the board, OpenCode is in Ready, Antigravity is in Working, and Pi is in Needs attention. In Done, Codex shows an importer diff and Claude Code shows a searchable table of order imports." width="100%"></a>
-
-## No lock-in
-
-**Close GitSense Chat and your agents keep working.** Your terminals and your tools don't change. What you'd give up is a single place to work with your agents together:
-
-- [See which agent needs your answer, not just which one is busy](#designed-for-humans-built-for-ai). Answer it on its card, or let one agent coordinate the others.
-- [Review the work without managing every handoff](#build-hello-world-together). Your agents share the source, diff and sign-off on the board. Open the diff in Zed or the CSV in Numbers when you want a closer look.
-- [Agree on who does what](#plan-a-pizza-party). A skill teaches one agent a task. A workflow sets who chooses, who checks and who approves.
-- [Find the agent that knows the answer](#give-each-agent-its-own-csv-file). Give each agent its own CSV file and ask your lead to bring the right ones into view.
-- [Search saved Pi sessions](#inspect-and-resume-pi-sessions). See which files an agent read or edited, and which calls failed.
-
-**[Get started by asking your agent.](#quick-start)**
 
 ## Quick start
 
@@ -122,6 +110,17 @@ In GitSense Chat, every agent stays on the board by name and section, and each c
 <p align="center"><a href="assets/readme/csv-agents-demo.mp4?raw=true">Download</a> · MP4 · 15.2 MB · 4:32</p>
 
 <a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/csv-agents-focus-play.webp" alt="Watch the CSV agents demo: Focus view shows four selected tables in their original sections." width="100%"></a>
+
+## No lock-in
+
+**Close GitSense Chat and your agents keep working.** Your terminals and your tools don't change. You'd just be back to keeping up with your agents yourself, without what you've seen above:
+
+- [Cards that show who's waiting on you](#designed-for-humans-built-for-ai), so you don't have to check every tab.
+- [Handoffs your agents manage](#build-hello-world-together), with the results on the board and ready to open in Zed or Numbers.
+- [Workflows that check the rules](#plan-a-pizza-party), so the order doesn't depend on an agent remembering them.
+- [A lead that knows which agent to ask](#give-each-agent-its-own-csv-file), and brings the right tables into view.
+
+**[Get started by asking your agent.](#quick-start)**
 
 ## Runtime details
 
