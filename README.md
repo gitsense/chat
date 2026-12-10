@@ -54,11 +54,11 @@ To work with a few together, tag them, select them, and create a Group.
 
 <a href="assets/readme/agent-sessions-placeholder.png"><img src="assets/readme/agent-sessions-placeholder.png" alt="Screenshot placeholder: the Agent sessions page filtered by a Persona tag, with five agents' sessions selected and the Create group button ready." width="100%"></a>
 
-### Beyond the terminal
+### Beyond tabs and panes
 
-Terminals are built for running an agent. Split panes let you watch several, but you're still reading each transcript yourself. They were never built for following several agents at once or coordinating work across them. With `gsc`, your agents can manage their own Groups and turn replies from different harnesses into one view.
+Terminals are built for running an agent. Split panes let you watch several, but you're still reading each transcript yourself. Tools that help you manage several agents often require you to start your sessions in their app. GitSense Chat works with the sessions you already have, in the terminals you already use.
 
-**Let agents manage the Group.** Click **Instructions** on the home page, name the Group Active with the alias `active`, then copy the instructions and paste them into Claude Code's terminal. Claude creates the Group and joins it. Then give Claude Codex's session details and ask it to add Codex. Codex joins without being interrupted, and its replies appear on the board. An agent can be in `active` and `billing` at once, and leave `active` when its work is done.
+**A Group is how you go beyond tabs and panes.** Tabs and panes give each agent its own space. A Group puts their replies side by side, from any harness. Your agents can set one up: paste the instructions from the home page into Claude Code, and it creates an `active` Group and joins it. Ask it to add Codex, and Codex's replies show up too, without interrupting its work. Reuse `active` anytime.
 
 <img src="assets/readme/group-harnesses-placeholder.png" alt="Video placeholder for creating a Group and adding Codex from Claude Code's terminal." width="100%">
 
