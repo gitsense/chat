@@ -46,19 +46,17 @@ For a native install, you'll need Node.js, npm and Git. Run `gsc docs install` f
 gsc sessions sync start -d
 ```
 
-Give it a few minutes to index your agents' sessions, then open GitSense Chat.
+**One command, every agent in one place.** Give the first sync a few minutes, then open **Agent sessions**. You'll see your Claude Code, Codex, Antigravity, Pi and OpenCode sessions on one page. Read their messages or copy the command to resume a session in your terminal. If you can't remember which agent you asked, search across them with `gsc sessions query`.
 
-**One command, every agent in one place.** Your Claude Code, Codex, Antigravity, Pi and OpenCode sessions show up together on the Agent sessions page. Browse them there and copy the command to resume any session. To find a past conversation without remembering which agent had it, search them all from the terminal with `gsc sessions query`.
+<a href="assets/readme/agent-sessions-bug-full.webp"><img src="assets/readme/agent-sessions-bug.webp" alt="All sessions on the left shows several agents investigating the same import bug. Pi sessions on the right shows the two files Pi read." width="100%"></a>
 
-To work with a few together, tag them, select them, and create a Group.
-
-<a href="assets/readme/agent-sessions-placeholder.png"><img src="assets/readme/agent-sessions-placeholder.png" alt="Screenshot placeholder: the Agent sessions page filtered by a Persona tag, with five agents' sessions selected and the Create group button ready." width="100%"></a>
+On the left, several agents investigate the same import bug. On the right, the **Pi sessions** view shows which files Pi read.
 
 ### Beyond tabs and panes
 
 Terminals are built for running an agent. Split panes let you watch several, but you're still reading each transcript yourself. Tools that help you manage several agents often require you to start your sessions in their app. GitSense Chat works with the sessions you already have, in the terminals you already use.
 
-**A Group is how you go beyond tabs and panes.** Tabs and panes give each agent its own space. A Group puts their replies side by side, from any harness. Your agents can set one up: paste the instructions from the home page into Claude Code, and it creates an `active` Group and joins it. Ask it to add Codex, and Codex's replies show up too, without interrupting its work. Reuse `active` anytime.
+**A Group is how you go beyond tabs and panes.** Tabs and panes give each agent its own space. A Group puts their replies side by side, from any harness. To create one yourself, tag and select sessions on the **Agent sessions** page. Your agents can set one up, too: paste the instructions from the home page into Claude Code, and it creates an `active` Group and joins it. Ask it to add Codex, and Codex's replies show up too, without interrupting its work. Reuse `active` anytime.
 
 <p align="center"><a href="assets/readme/home-page-create-group.mp4?raw=true">Download</a> · MP4 · 11.2 MB · 3:04 · <a href="assets/readme/home-page-create-group-full.webp">Full-size screenshot</a></p>
 
@@ -67,6 +65,20 @@ Terminals are built for running an agent. Split panes let you watch several, but
 **Give them a lead.** Five agents worked the same import bug. Instead of having each write its findings to a file and collecting them, add a lead and ask it to compare. It adds a table showing where they agree and where they don't.
 
 <img src="assets/readme/group-lead-summary-placeholder.png" alt="Video placeholder for a lead posting a table comparing five agents' findings in a new section." width="100%">
+
+### Do more with Pi
+
+**Check the work behind the reply.** GitSense Chat reads Pi's session log so you can see which files it touched, inspect failed tool calls, and find where it used a file. When you return to a session, you can pick up where you left off without asking Pi to retrace its steps.
+
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center"><a href="assets/pi-session-files.png"><img src="assets/readme/pi-session-files-thumb.webp" alt="Pi's file tree shows read and edit activity." width="100%"></a><br><strong>See which files Pi read or edited</strong></td>
+    <td width="33%" valign="top" align="center"><a href="assets/pi-session-error.png"><img src="assets/readme/pi-session-error-thumb.webp" alt="A failed tool call expanded to show the command Pi ran." width="100%"></a><br><strong>Inspect a failed command</strong></td>
+    <td width="33%" valign="top" align="center"><a href="assets/pi-session-search.png"><img src="assets/readme/pi-session-search-thumb.webp" alt="A search for inbox.go shows matching tool calls in a Pi session." width="100%"></a><br><strong>Find a past tool call</strong></td>
+  </tr>
+</table>
+
+**Pi shows what's possible for other agents.** The examples above come from the session log. Because Pi is open source, we can go further with [Pi-Brains](#use-pi-with-pi-brains). Pi sends a heartbeat so GitSense Chat can show whether the session is still running, and you can send Pi a message while it works. We plan to bring deeper support to other agents where their session formats or source code make it possible.
 
 ## Designed for humans. Built for AI.
 
@@ -156,7 +168,7 @@ Pi saves its sessions locally, so you can resume one from the terminal without o
 
 <a href="assets/pi-sessions-page.png"><img src="assets/pi-sessions-page.png" alt="Saved Pi sessions in GitSense Chat, with filters and links to inspect or resume a session." width="100%"></a>
 
-[Files read and edited](assets/pi-session-files.png) · [Failed tool calls](assets/pi-session-error.png) · [Search session history](assets/pi-session-search.png)
+[See examples of what you can inspect](#do-more-with-pi).
 
 ### Mirror sessions from other agents
 
