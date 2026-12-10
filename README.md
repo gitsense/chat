@@ -54,9 +54,9 @@ On the left, several agents investigate the same import bug. On the right, the *
 
 **Find and bring together past and active sessions, from the web or your terminal.**
 
-<a href="assets/readme/agent-sessions-tui-preview-full.webp"><img src="assets/readme/agent-sessions-tui-preview.webp" alt="Screenshot placeholder: the terminal session finder on the left and its Create Group modal on the right." width="100%"></a>
+<a href="assets/readme/agent-sessions-tui-full.webp"><img src="assets/readme/agent-sessions-tui.webp" alt="On the left, the terminal session finder filters by the acme-import tag and shows four selected sessions. On the right, the confirmation dialog offers to open those four sessions as a Group in GitSense Chat." width="100%"></a>
 
-<!-- TODO: After the TUI flow is verified, replace this placeholder with a 5912 × 2212 composite and a 2956 × 1106 README export. Capture the session finder with selected sessions on the left, then the Create Group modal with those same sessions on the right. Show that the Group opens in Chat so you can review the latest saved replies without starting or resuming an agent. -->
+Filter by tag in the terminal, then open the selected sessions as a Group in GitSense Chat. Review their latest saved replies without starting or resuming an agent.
 
 ### Beyond tabs and panes
 
