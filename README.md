@@ -46,17 +46,17 @@ For a native install, you'll need Node.js, npm and Git. Run `gsc docs install` f
 gsc sessions sync start -d
 ```
 
-**One command, every agent in one place.** Give the first sync a few minutes, then open **Agent sessions**. You'll see your Claude Code, Codex, Antigravity, Pi and OpenCode sessions on one page. Read their messages or copy the command to resume a session in your terminal. If you can't remember which agent you asked, search across them with `gsc sessions query`.
+**One command, every agent in one place.** Give the first sync a few minutes, then open **Agent sessions**. Browse past and active sessions from Claude Code, Codex, Antigravity, Pi and OpenCode on one page. Read their messages or copy the command to resume a session in your terminal.
 
 <a href="assets/readme/agent-sessions-bug-full.webp"><img src="assets/readme/agent-sessions-bug.webp" alt="All sessions on the left shows several agents investigating the same import bug. Pi sessions on the right shows the two files Pi read." width="100%"></a>
 
 On the left, several agents investigate the same import bug. On the right, the **Pi sessions** view shows which files Pi read.
 
-**Find and bring together past and active sessions, from the web or your terminal.**
+**Find and bring together past and active sessions, from the web or your terminal.** Run `gsc sessions tui` to search session messages or filter by tag.
 
 <a href="assets/readme/agent-sessions-tui-full.webp"><img src="assets/readme/agent-sessions-tui.webp" alt="On the left, the terminal session finder filters by the acme-import tag and shows four selected sessions. On the right, the confirmation dialog offers to open those four sessions as a Group in GitSense Chat." width="100%"></a>
 
-Filter by tag in the terminal, then open the selected sessions as a Group in GitSense Chat. Review their latest saved replies without starting or resuming an agent.
+Filter by `#acme-import` to find sessions that worked on the same bug. Preview Claude Code's latest messages right in the terminal without starting or resuming the session. To review several sessions side by side, select them and open them together in GitSense Chat.
 
 ### Beyond tabs and panes
 
