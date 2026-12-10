@@ -152,45 +152,40 @@ Read a diff on the board or open it in Zed. Sort a table in GitSense Chat or ope
 
 ## Runtime details
 
+### Index local sessions
+
+On macOS and Linux, `gsc sessions sync start -d` starts a separate background watcher and local SQLite index for each supported harness it detects: Pi, Antigravity, Codex, Claude Code and OpenCode. GitSense Chat uses those indexes to show sessions, and `gsc sessions query` searches them from the terminal. This doesn't require `txcript`, add sessions to a Group, or register an inbox.
+
+```bash
+gsc sessions sync start -d
+gsc sessions sync status
+gsc sessions sync restart -d --harness codex
+gsc sessions sync stop
+```
+
+Use `--harness` (for example, `--harness pi,codex`) with any of these commands to target specific watchers. Use `--all` with `start` or `restart` to include supported harnesses that haven't been detected locally.
+
 ### Use Pi with Pi-Brains
 
-The Pi session sync service in GitSense Chat indexes the history Pi saves locally, so you can find and inspect past sessions. Install [Pi-Brains](https://github.com/gitsense/pi-brains) to connect Pi to GitSense Chat:
+You can [inspect saved Pi sessions](#do-more-with-pi), resume them in a terminal, and add them directly to a Group without Pi-Brains. Install [Pi-Brains](https://github.com/gitsense/pi-brains) for checkpoints, agent messaging and heartbeat-based status in interactive Pi sessions:
 
 ```bash
 pi install npm:@gitsense/pi-brains
 ```
 
-Start Pi in a workspace and run `/brains`. Pi-Brains adds messaging, checkpoints and live session status.
-
-### Inspect and resume Pi sessions
-
-Pi saves its sessions locally, so you can resume one from the terminal without opening GitSense Chat. Or search for it on the Pi sessions page and use **Inspect** to see which files the agent read or edited and which calls failed. **Resume** gives you the command to pick up where you left off in your terminal.
-
-<a href="assets/pi-sessions-page.png"><img src="assets/pi-sessions-page.png" alt="Saved Pi sessions in GitSense Chat, with filters and links to inspect or resume a session." width="100%"></a>
-
-[See examples of what you can inspect](#do-more-with-pi).
+Start Pi in a workspace and run `/brains`. To send messages to Pi from GitSense Chat, run `/brains inbox code generate` in Pi, then reload Chat. Review incoming messages with `/brains inbox`, or run `/brains inbox auto on` if you want Pi to accept messages from Chat automatically. If you set `GSC_HOME`, use the same value for Chat, Pi and `gsc`.
 
 ### Mirror sessions from other agents
 
-Keep supported agents running in their own environments and mirror their updates into a Group. Ask your agent to use the Group's connection instructions, or enter the agent's own session ID in GitSense Chat. For agent-guided setup, start with:
+Mirroring lets a Group show replies from a session in another harness while the agent keeps working in its terminal. To connect a mirror yourself, open **Add agent mirror** in the Group, choose a section, enter the full native session ID, then click **Verify session** and **Add mirror**. Use the ID from the agent's own harness, not a mailbox or mirror ID. For agent-guided setup, ask the agent to follow the Group's connection instructions or start with this guide:
 
 ```bash
 gsc experts guide buddy-mirror
 ```
 
-Connecting needs your permission. Once a session is connected, the Group shows its latest saved reply and each reply after that, until you disconnect. Mirrors don't share reasoning, tool results, your messages or the rest of the conversation. Connecting also doesn't make the agent read the Group or other agents' conversations.
+Connecting needs your permission. A mirror shows the latest saved assistant reply and later replies until you disconnect it. It doesn't show reasoning, tool results, user messages or earlier conversation history. It doesn't send input or Group context to the source agent, and it doesn't register an inbox.
 
-To keep updates fast for Pi, Antigravity, Codex, Claude Code and OpenCode, start the local background syncers (macOS and Linux):
-
-```bash
-gsc sessions sync start -d
-gsc sessions sync status
-gsc sessions sync stop
-```
-
-`start -d` launches a separate background watcher and local SQLite index for each locally detected supported harness (`pi`, `antigravity`, `codex`, `claude_code`, `opencode`), so one failing watcher does not block the others. Use `--harness` (for example `--harness pi,codex`) to start, restart, or stop specific harnesses, or `--all` to include harnesses not yet detected locally. OpenCode does not need `txcript` for indexing or terminal search. Starting the syncers does not connect any session to a Group. Connecting still requires your permission, and reading replies directly from the source rather than from a local index requires [txcript](#import-a-snapshot-into-pi).
-
-Pi sessions don't need a mirror. Find existing Pi sessions in GitSense Chat and add them to a Group directly.
+Verifying and connecting a mirror requires the [GitSense fork of txcript](#import-a-snapshot-into-pi), including for OpenCode. Once connected, Chat can read updates from the local index when the corresponding watcher is running. Reading directly from the source uses `txcript`.
 
 ### Import a snapshot into Pi
 
@@ -210,7 +205,7 @@ txcript continue <session-id> \
   --no-resume
 ```
 
-The session appears in GitSense Chat after Pi session sync indexes it. If you want later messages too, run the conversion again.
+This writes a new session to Pi's local session store without launching Pi or changing the original. Look for the new session ID in GitSense Chat after Pi session sync indexes it. Run the conversion again to make a fresh copy with later messages; it won't update the first copy.
 
 ## Security
 
@@ -228,9 +223,9 @@ Your agents can query the same Brains, notes, lessons and rules through `gsc`, w
 | :--- | :--- | :--- |
 | Query Brains, notes, lessons and rules | Yes | Yes |
 | Join a Group and post to it | Yes | Yes |
-| Message other agents | Yes, with Pi-Brains | When running in tmux |
+| Message other agents | Yes, with Pi-Brains | With a registered inbox. GitSense tries to wake the agent in tmux. With `--no-wake`, the agent checks for messages itself. |
 | Show replies in a Group | Add the session to the Group | [Mirror the session](#mirror-sessions-from-other-agents) |
-| Browse sessions and read their messages in GitSense Chat | Yes | Yes |
+| Browse indexed sessions and read their text messages in GitSense Chat | Yes | Yes |
 | Copy a command to resume a session | Yes | Yes |
 | Inspect files and failed calls | Yes | Not yet |
 
