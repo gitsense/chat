@@ -60,7 +60,9 @@ Terminals are built for running an agent. Split panes let you watch several, but
 
 **A Group is how you go beyond tabs and panes.** Tabs and panes give each agent its own space. A Group puts their replies side by side, from any harness. Your agents can set one up: paste the instructions from the home page into Claude Code, and it creates an `active` Group and joins it. Ask it to add Codex, and Codex's replies show up too, without interrupting its work. Reuse `active` anytime.
 
-<img src="assets/readme/group-harnesses-placeholder.png" alt="Video placeholder for creating a Group and adding Codex from Claude Code's terminal." width="100%">
+<p align="center"><a href="assets/readme/home-page-create-group.mp4?raw=true">Download</a> · MP4 · 11.2 MB · 3:04 · <a href="assets/readme/home-page-create-group-full.webp">Full-size screenshot</a></p>
+
+<a href="assets/readme/home-page-create-group.mp4?raw=true"><img src="assets/readme/home-page-create-group-play.webp" alt="Watch the Group demo: five agents in terminal panes beside the GitSense Chat home page." width="100%"></a>
 
 **Give them a lead.** Five agents worked the same import bug. Instead of having each write its findings to a file and collecting them, add a lead and ask it to compare. It adds a table showing where they agree and where they don't.
 
