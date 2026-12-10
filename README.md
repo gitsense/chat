@@ -59,7 +59,7 @@ On the left, several agents investigate the same import bug. On the right, the *
 <table>
   <tr>
     <td width="50%" valign="top" align="center"><a href="assets/readme/agent-sessions-tui-resume-full.webp"><img src="assets/readme/agent-sessions-tui-resume.webp" alt="The finder offers to copy or print the resume command for an Antigravity session." width="100%"></a><br><strong>Resume one session</strong><br>Copy or print the command to run in your terminal.</td>
-    <td width="50%" valign="top" align="center"><a href="assets/readme/agent-sessions-tui-build-group-full.webp"><img src="assets/readme/agent-sessions-tui-build-group.webp" alt="The confirmation dialog lists the selected sessions before opening them as a Group in GitSense Chat." width="100%"></a><br><strong>Review sessions together</strong><br>Select sessions and open them as a Group in GitSense Chat.</td>
+    <td width="50%" valign="top" align="center"><a href="assets/readme/agent-sessions-tui-build-group-full.webp"><img src="assets/readme/agent-sessions-tui-build-group.webp" alt="The confirmation dialog lists the selected sessions before opening them as a Group in GitSense Chat." width="100%"></a><br><strong>Review sessions together</strong><br>Open a Group in your browser.</td>
   </tr>
 </table>
 
