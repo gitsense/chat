@@ -52,7 +52,7 @@ gsc sessions sync start -d
 
 On the left, several agents investigate the same import bug. On the right, the **Pi sessions** view shows which files Pi read.
 
-**Find and bring together past and active sessions, from the web or your terminal.** Once your sessions are indexed, run `gsc sessions tui` to search their messages or filter by tag. The `#acme-import` tag finds sessions that worked on the same bug. Preview Claude Code's latest messages without starting or resuming the session.
+**Find and bring together past and active sessions from your browser or terminal.** Once your sessions are indexed, run `gsc sessions tui` to search their messages or filter by tag. The `#acme-import` tag finds sessions that worked on the same bug. Preview Claude Code's latest messages without starting or resuming the session.
 
 <a href="assets/readme/agent-sessions-tui-full.webp"><img src="assets/readme/agent-sessions-tui.webp" alt="The terminal session finder filters by the acme-import tag and shows Claude Code's latest messages beside the session list." width="100%"></a>
 
