@@ -52,7 +52,7 @@ gsc sessions sync start -d
 
 On the left, several agents investigate the same import bug. On the right, the **Pi sessions** view shows which files Pi read.
 
-**Find past and active sessions from the web or your terminal.**
+**Find and bring together past and active sessions, from the web or your terminal.**
 
 <a href="assets/readme/agent-sessions-tui-preview-full.webp"><img src="assets/readme/agent-sessions-tui-preview.webp" alt="Screenshot placeholder: the terminal session finder on the left and its Create Group modal on the right." width="100%"></a>
 
