@@ -52,11 +52,16 @@ gsc sessions sync start -d
 
 On the left, several agents investigate the same import bug. On the right, the **Pi sessions** view shows which files Pi read.
 
-**Find and bring together past and active sessions, from the web or your terminal.** Run `gsc sessions tui` to search session messages or filter by tag.
+**Find and bring together past and active sessions, from the web or your terminal.** Once your sessions are indexed, run `gsc sessions tui` to search their messages or filter by tag. The `#acme-import` tag finds sessions that worked on the same bug. Preview Claude Code's latest messages without starting or resuming the session.
 
-<a href="assets/readme/agent-sessions-tui-full.webp"><img src="assets/readme/agent-sessions-tui.webp" alt="On the left, the terminal session finder filters by the acme-import tag and shows four selected sessions. On the right, the confirmation dialog offers to open those four sessions as a Group in GitSense Chat." width="100%"></a>
+<a href="assets/readme/agent-sessions-tui-full.webp"><img src="assets/readme/agent-sessions-tui.webp" alt="The terminal session finder filters by the acme-import tag and shows Claude Code's latest messages beside the session list." width="100%"></a>
 
-Filter by `#acme-import` to find sessions that worked on the same bug. Preview Claude Code's latest messages right in the terminal without starting or resuming the session. To review several sessions side by side, select them and open them together in GitSense Chat.
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center"><a href="assets/readme/agent-sessions-tui-resume-full.webp"><img src="assets/readme/agent-sessions-tui-resume.webp" alt="The finder offers to copy or print the resume command for an Antigravity session." width="100%"></a><br><strong>Resume one session</strong><br>Copy or print the command to run in your terminal.</td>
+    <td width="50%" valign="top" align="center"><a href="assets/readme/agent-sessions-tui-build-group-full.webp"><img src="assets/readme/agent-sessions-tui-build-group.webp" alt="The confirmation dialog lists the selected sessions before opening them as a Group in GitSense Chat." width="100%"></a><br><strong>Review sessions together</strong><br>Select sessions and open them as a Group in GitSense Chat.</td>
+  </tr>
+</table>
 
 ### Beyond tabs and panes
 
