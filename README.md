@@ -55,17 +55,6 @@ gsc sessions sync start -d
 
 On the left, several agents investigate the same import bug. On the right, the **Pi sessions** view shows which files Pi read.
 
-**Find and bring together past and active sessions from your browser or terminal.** Once your sessions are indexed, run `gsc sessions tui` to search their messages or filter by tag. The `#acme-import` tag finds sessions that worked on the same bug. Preview Claude Code's latest messages without starting or resuming the session.
-
-<a href="assets/readme/agent-sessions-tui-full.webp"><img src="assets/readme/agent-sessions-tui.webp" alt="The terminal session finder filters by the acme-import tag and shows Claude Code's latest messages beside the session list." width="100%"></a>
-
-<table>
-  <tr>
-    <td width="50%" valign="top" align="center"><a href="assets/readme/agent-sessions-tui-resume-full.webp"><img src="assets/readme/agent-sessions-tui-resume.webp" alt="The finder offers to copy or print the resume command for an Antigravity session." width="100%"></a><br><strong>Resume one session</strong><br>Copy or print the resume command.</td>
-    <td width="50%" valign="top" align="center"><a href="assets/readme/agent-sessions-tui-build-group-full.webp"><img src="assets/readme/agent-sessions-tui-build-group.webp" alt="The confirmation dialog lists the selected sessions before creating a Group in GitSense Chat." width="100%"></a><br><strong>Review sessions together</strong><br>Create a Group from the selected sessions.</td>
-  </tr>
-</table>
-
 ### #need-attention
 
 Ask your agents to say what they need in their reply and tag their session with `gsc sessions tags add --self need-attention`. When you're ready to review their requests, run:
