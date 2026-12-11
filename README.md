@@ -53,7 +53,7 @@ gsc sessions sync start -d
 
 <a href="assets/readme/agent-sessions-bug-full.webp"><img src="assets/readme/agent-sessions-bug.webp" alt="All sessions on the left shows several agents investigating the same import bug. Pi sessions on the right shows the two files Pi read." width="100%"></a>
 
-On the left, several agents investigate the same import bug. On the right, the **Pi sessions** view shows which files Pi read.
+On the left, several agents investigate the same import bug. On the right, GitSense Chat's [native Pi support](#do-more-with-pi) shows the two files Pi read. You can also see which files Pi edited and inspect failed tool calls.
 
 ### #need-attention
 
