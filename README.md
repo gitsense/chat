@@ -58,13 +58,17 @@ On the left, several agents investigate the same import bug. On the right, GitSe
 
 ### #need-attention
 
-Ask your agents to say what they need in their reply and tag their session with `gsc sessions tags add --self need-attention`. When you're ready to review their requests, run:
+A spinner can tell you an agent is busy. It can't tell you which agent is waiting for your answer. Ask your agents to say what they need in their reply, tag their session with `gsc sessions tags add --self need-attention`, and remove the tag once they have an answer.
+
+Give yourself a shortcut. Add this shell alias to your `~/.zshrc` or `~/.bashrc`:
 
 ```bash
-gsc sessions tui --tag need-attention --select-all --group-alias need-attention
+alias needs-me='gsc sessions tui --tag need-attention --select-all --group-alias need-attention'
 ```
 
-Move through the list to read each agent's latest reply. Press Enter to create a Group (for example, **Needs attention**), copy the highlighted session's resume command, or edit tags. The next time you run it, `--group-alias need-attention` adds new tagged sessions straight to that same Group.
+In a new terminal, type `needs-me` to read the tagged agents' latest replies without hunting through tabs or resuming a session.
+
+**Answer one or review them together.** Press Enter to copy the highlighted session's resume command, or create a Group named **Needs attention**. Open it from the GitSense Chat home page to see the same requests side by side. Next time, the Group alias lets you add the selected sessions to that same Group.
 
 ### Beyond tabs and panes
 
