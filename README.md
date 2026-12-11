@@ -60,10 +60,10 @@ On the left, several agents investigate the same import bug. On the right, the *
 Ask your agents to say what they need in their reply and tag their session with `gsc sessions tags add --self need-attention`. When you're ready to review their requests, run:
 
 ```bash
-gsc sessions tui --tag need-attention --select-all
+gsc sessions tui --tag need-attention --select-all --group-alias need-attention
 ```
 
-Move through the list to read each agent's latest reply. Press Enter to resume the highlighted session in your terminal or create a Group from the selected sessions. Name the Group **Needs attention**, then open it from the GitSense Chat home page.
+Move through the list to read each agent's latest reply. Press Enter to create a Group (for example, **Needs attention**), copy the highlighted session's resume command, or edit tags. The next time you run it, `--group-alias need-attention` adds new tagged sessions straight to that same Group.
 
 ### Beyond tabs and panes
 
@@ -118,7 +118,7 @@ An agent can name its card, update its status, and move the card to another sect
 
 Skills teach an agent how to do a task. Workflows shape how people and agents work through it together.
 
-A workflow is a folder of plain-text instructions and optional small programs. It can set up the board, give agents steps that need their judgment, and run programs for steps like checking an order. The workflow can also specify whose approval a step needs.
+A workflow is a folder of plain-text instructions and optional small programs. It can set up the board, give agents steps that need their judgment, and run programs for steps like adding items or updating the board. The workflow can also specify whose approval a step needs.
 
 ## Plan a pizza party
 
