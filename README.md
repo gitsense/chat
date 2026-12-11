@@ -6,6 +6,7 @@
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
   <a href="#why-gitsense-chat">Why GitSense Chat</a> &nbsp;·&nbsp;
   <a href="#designed-for-humans-built-for-ai">Designed for humans. Built for AI.</a> &nbsp;·&nbsp;
+  <a href="#workflows">Workflows</a> &nbsp;·&nbsp;
   <a href="#plan-a-pizza-party">Plan a pizza party</a> &nbsp;·&nbsp;
   <a href="#give-each-agent-its-own-csv-file">Agent spreadsheets</a> &nbsp;·&nbsp;
   <a href="#your-tools-your-muscle-memory">Your tools</a> &nbsp;·&nbsp;
@@ -17,6 +18,8 @@
 <a href="assets/readme/hero-terminal-composite-full.webp"><img src="assets/readme/hero-terminal-composite.webp" alt="Five agents in the same terminal panes at two points in the demo: new sessions on the left and their updates after work starts on the right." width="100%"></a>
 
 <a href="assets/readme/hero-demo-final-app.png"><img src="assets/readme/hero-demo-final-app.png" alt="On the board, OpenCode is in Ready, Antigravity is in Working, and Pi is in Needs attention. In Done, Codex shows an importer diff and Claude Code shows a searchable table of order imports." width="100%"></a>
+
+Pi asks about the old CSV headers in its terminal. The same question appears under **Needs attention** on the board. Claude Code's terminal shows one embed line. Its card in **Done** shows `order-imports.csv` as a searchable table.
 
 ## Quick start
 
@@ -46,7 +49,7 @@ For a native install, you'll need Node.js, npm and Git. Run `gsc docs install` f
 gsc sessions sync start -d
 ```
 
-**One command, every agent in one place.** Give the first sync a few minutes, then open **Agent sessions**. Browse past and active sessions from Claude Code, Codex, Antigravity, Pi and OpenCode on one page. Read their messages or copy the command to resume a session in your terminal.
+**One command, every agent in one place.** Give the first sync a few minutes, then open **Agent sessions**. Browse past and active sessions from Claude Code, Codex, Antigravity, Pi and OpenCode on one page, including sessions from before you installed GitSense Chat. Read their messages or copy the command to resume a session in your terminal.
 
 <a href="assets/readme/agent-sessions-bug-full.webp"><img src="assets/readme/agent-sessions-bug.webp" alt="All sessions on the left shows several agents investigating the same import bug. Pi sessions on the right shows the two files Pi read." width="100%"></a>
 
@@ -59,15 +62,25 @@ On the left, several agents investigate the same import bug. On the right, the *
 <table>
   <tr>
     <td width="50%" valign="top" align="center"><a href="assets/readme/agent-sessions-tui-resume-full.webp"><img src="assets/readme/agent-sessions-tui-resume.webp" alt="The finder offers to copy or print the resume command for an Antigravity session." width="100%"></a><br><strong>Resume one session</strong><br>Copy or print the resume command.</td>
-    <td width="50%" valign="top" align="center"><a href="assets/readme/agent-sessions-tui-build-group-full.webp"><img src="assets/readme/agent-sessions-tui-build-group.webp" alt="The confirmation dialog lists the selected sessions before opening them as a Group in GitSense Chat." width="100%"></a><br><strong>Review sessions together</strong><br>Open a Group in your browser.</td>
+    <td width="50%" valign="top" align="center"><a href="assets/readme/agent-sessions-tui-build-group-full.webp"><img src="assets/readme/agent-sessions-tui-build-group.webp" alt="The confirmation dialog lists the selected sessions before creating a Group in GitSense Chat." width="100%"></a><br><strong>Review sessions together</strong><br>Create a Group from the selected sessions.</td>
   </tr>
 </table>
+
+### #need-attention
+
+Ask your agents to say what they need in their reply and tag their session with `gsc sessions tags add --self need-attention`. When you're ready to review their requests, run:
+
+```bash
+gsc sessions tui --tag need-attention --select-all
+```
+
+Move through the list to read each agent's latest reply. Press Enter to resume the highlighted session in your terminal or create a Group from the selected sessions. Name the Group **Needs attention**, then open it from the GitSense Chat home page.
 
 ### Beyond tabs and panes
 
 Terminals are built for running an agent. Split panes let you watch several, but you're still reading each transcript yourself. Tools that help you manage several agents often require you to start your sessions in their app. GitSense Chat works with the sessions you already have, in the terminals you already use.
 
-**A Group is how you go beyond tabs and panes.** Tabs and panes give each agent its own space. A Group puts their replies side by side, from any harness. To create one yourself, tag and select sessions on the **Agent sessions** page. Your agents can set one up, too: paste the instructions from the home page into Claude Code, and it creates an `active` Group and joins it. Ask it to add Codex, and Codex's replies show up too, without interrupting its work. Reuse `active` anytime.
+**A Group is how you go beyond tabs and panes.** Tabs and panes give each agent its own space. A Group puts their replies side by side, from any harness. To create one yourself, tag and select sessions on the **Agent sessions** page. Your agents can set one up, too. In the demo, you paste the home page instructions into Claude Code to create a Group named `active`. Copy the join instructions once and paste them into your other agents' terminals. Each agent adds itself, and its replies show up in the Group as it keeps working. You can even add the demo guide itself to the Group. Reuse `active` anytime.
 
 <p align="center"><a href="assets/readme/home-page-create-group.mp4?raw=true">Download</a> · MP4 · 11.2 MB · 3:04 · <a href="assets/readme/home-page-create-group-full.webp">Full-size screenshot</a></p>
 
@@ -75,25 +88,11 @@ Terminals are built for running an agent. Split panes let you watch several, but
 
 **Give them a lead.** Five agents worked the same import bug. Instead of having each write its findings to a file and collecting them, add a lead and ask it to compare. It adds a table showing where they agree and where they don't.
 
-<img src="assets/readme/group-lead-summary-placeholder.png" alt="Video placeholder for a lead posting a table comparing five agents' findings in a new section." width="100%">
-
-### Do more with Pi
-
-**Check the work behind the reply.** GitSense Chat reads Pi's session log so you can see which files it touched, inspect failed tool calls, and find where it used a file. When you return to a session, you can pick up where you left off without asking Pi to retrace its steps.
-
-<table>
-  <tr>
-    <td width="33%" valign="top" align="center"><a href="assets/pi-session-files.png"><img src="assets/readme/pi-session-files-thumb.webp" alt="Pi's file tree shows read and edit activity." width="100%"></a><br><strong>See which files Pi read or edited</strong></td>
-    <td width="33%" valign="top" align="center"><a href="assets/pi-session-error.png"><img src="assets/readme/pi-session-error-thumb.webp" alt="A failed tool call expanded to show the command Pi ran." width="100%"></a><br><strong>Inspect a failed command</strong></td>
-    <td width="33%" valign="top" align="center"><a href="assets/pi-session-search.png"><img src="assets/readme/pi-session-search-thumb.webp" alt="A search for inbox.go shows matching tool calls in a Pi session." width="100%"></a><br><strong>Find a past tool call</strong></td>
-  </tr>
-</table>
-
-**Pi shows what's possible for other agents.** The examples above come from the session log. Because Pi is open source, we can go further with [Pi-Brains](#use-pi-with-pi-brains). Pi sends a heartbeat so GitSense Chat can show whether the session is still running, and you can send Pi a message while it works. We plan to bring deeper support to other agents where their session formats or source code make it possible.
-
 ## Designed for humans. Built for AI.
 
-You can only keep so much in your head. With a few agents, it's easy to forget which one needs your answer. With dozens, you don't want every handoff to go through you. In GitSense Chat, your agents can show what they need on a shared board, and you can ask one agent to coordinate the others. It's more than a shared directory: you can see who's waiting, what changed, and what's ready for review.
+You can only keep so much in your head. With a few agents, it's easy to forget which one needs your answer. With dozens, you don't want every handoff to go through you. In GitSense Chat, your agents can show what they need on a shared board, and you can ask one agent to coordinate the others.
+
+An agent can name its card, update its status, and move the card to another section as its work changes. It can show you a plan, table or diff on the card.
 
 <table>
   <tr>
@@ -110,13 +109,31 @@ You can only keep so much in your head. With a few agents, it's easy to forget w
   </tr>
 </table>
 
+## Do more with Pi
+
+**Check the work behind the reply.** GitSense Chat reads Pi's session log so you can see which files it touched, inspect failed tool calls, and find where it used a file. When you return to a session, you can pick up where you left off without asking Pi to retrace its steps.
+
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center"><a href="assets/pi-session-files.png"><img src="assets/readme/pi-session-files-thumb.webp" alt="Pi's file tree shows read and edit activity." width="100%"></a><br><strong>See which files Pi read or edited</strong></td>
+    <td width="33%" valign="top" align="center"><a href="assets/pi-session-error.png"><img src="assets/readme/pi-session-error-thumb.webp" alt="A failed tool call expanded to show the command Pi ran." width="100%"></a><br><strong>Inspect a failed command</strong></td>
+    <td width="33%" valign="top" align="center"><a href="assets/pi-session-search.png"><img src="assets/readme/pi-session-search-thumb.webp" alt="A search for inbox.go shows matching tool calls in a Pi session." width="100%"></a><br><strong>Find a past tool call</strong></td>
+  </tr>
+</table>
+
+**Ask focused questions about a session.** On a Pi session's Overview, choose a saved analyzer such as Change Review, Risk and Impact, or Tests and Validation. Session Insights uses the session log to help you investigate failed commands, recovery attempts and verification after edits.
+
+**Pi shows what's possible for other agents.** The examples above come from the session log. Because Pi is open source, we can go further with [Pi-Brains](#use-pi-with-pi-brains). Pi sends a heartbeat so GitSense Chat can show whether the session is still running, and you can send Pi a message while it works. We plan to bring deeper support to other agents where their session formats or source code make it possible.
+
+## Workflows
+
+Skills teach an agent how to do a task. Workflows shape how people and agents work through it together.
+
+A workflow is a folder of plain-text instructions and optional small programs. It can set up the board, give agents steps that need their judgment, and run programs for steps like checking an order. The workflow can also specify whose approval a step needs.
+
 ## Plan a pizza party
 
-Yes, a pizza party. How do you collaborate without relying on an agent to remember every rule? Pick your pizzas, then use **Add controls** to check the order without a model call. Passing the check isn't approval: the lead still has to sign off before **Restaurants** shows options you can sort and filter.
-
-<img src="assets/readme/pizza-board-teaser-preview.png" alt="Screenshot placeholder: two saved pizza types, the Add controls notice, and a review request typed but not sent to the lead." width="100%">
-
-<!-- Capture before requesting reviews: show the two pizza types in Your Order, the notice on Add controls, and the unsent review request in the Pizza Party Lead's message box. -->
+Yes, a pizza party. Pick your toppings and save your pizzas to **Your Order**. **Add** and **Reset** run local programs without waking a model. Once the lead approves the order, **Restaurants** shows options you can sort and filter.
 
 <table>
   <tr>
@@ -144,6 +161,8 @@ Yes, a pizza party. How do you collaborate without relying on an agent to rememb
 
 In GitSense Chat, every agent stays on the board by name and section, and each card shows its latest answer: a short summary of what it knows, or its full table. Fold the ones you don't need, focus on the few you do, and ask the owner when you need an answer. Not sure who to ask? Ask your lead. It reads every agent's summary and builds a map of who knows what.
 
+In the demo, you turn on remote updates and ask the lead, "We're choosing between Fernhollow and Plinthdesk. Add the four sheets I should review." It adds four sheets to Focus view and tells you what to look at in each one.
+
 <table>
   <tr>
     <td width="50%" valign="top" align="center"><a href="assets/readme/csv-agents-part-1.webp"><img src="assets/readme/csv-agents-part-1.webp" alt="The pricing.csv and support-volume.csv agents in two terminal panes, with the same summaries on their Chat cards." width="100%"></a><br><strong>Same agents. Same summaries.</strong></td>
@@ -154,6 +173,16 @@ In GitSense Chat, every agent stays on the board by name and section, and each c
 <p align="center"><a href="assets/readme/csv-agents-demo.mp4?raw=true">Download</a> · MP4 · 15.2 MB · 4:32</p>
 
 <a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/csv-agents-focus-play.webp" alt="Watch the CSV agents demo: Focus view shows four selected tables in their original sections." width="100%"></a>
+
+## Same search, more context
+
+A Brain is a database `gsc` can search. Here, the `code-intent` Brain holds a description of each file's purpose. `gsc rg` shows that description above the matching lines.
+
+```bash
+gsc rg -g '**/src/**/*.rs' --db code-intent --fields purpose matcher
+```
+
+<a href="assets/same-search-more-to-go-on.png"><img src="assets/same-search-more-to-go-on.png" alt="Plain rg results on the left. On the right, gsc rg shows each matching file's purpose above its matches." width="100%"></a>
 
 ## Your tools, your muscle memory
 
@@ -226,7 +255,13 @@ Only make GitSense Chat available through the local loopback interface, such as 
 
 If you access GitSense Chat through a tunnel, restrict access to yourself and make sure the tunnel provides its own authentication. Treat anyone with access as having terminal-level access to your agent environment: they may be able to send messages to your agents, inspect session activity, and trigger actions allowed by your existing permissions.
 
+An action button or form in an agent's reply doesn't grant any permission on its own. GitSense Chat checks whether the action is allowed and validates the command before it runs.
+
+You choose whether programs can run from the board, and for how long. In the pizza party, you enable Add and Reset for a window you approve, such as 60 minutes. Action links in a Group need a separate approval.
+
 ## Current support and boundaries
+
+Claude Code, Codex, Antigravity, Pi and OpenCode can each join a Group and post updates to it.
 
 Your agents can query the same Brains, notes, lessons and rules through `gsc`, with no wrapper or proxy. A Brain is a database `gsc` can search. Some Brains describe your code, such as each file's purpose. Others hold the rules, notes and lessons you save.
 
@@ -241,8 +276,6 @@ Your agents can query the same Brains, notes, lessons and rules through `gsc`, w
 | Inspect files and failed calls | Yes | Not yet |
 
 **Does a Group isolate file edits?** No. Joining a Group doesn't change an agent's working directory or give it a separate checkout. If two agents will edit the same repository in parallel, give each one its own Git worktree. Asking an agent to review without editing is a task instruction, not a filesystem restriction.
-
-An action button or form in an agent's reply doesn't grant any permission on its own. GitSense Chat checks whether the action is allowed and validates the command before it runs.
 
 GitSense Chat doesn't decide whether an agent's work is correct, and agent findings don't become trusted knowledge automatically. You decide what evidence to trust and what happens next.
 
