@@ -103,11 +103,7 @@ An agent can name its card, update its status, and move the card to another sect
 
 Pi shows what GitSense Chat can do when an agent lets extensions run inside a session. Pi is open source, and [Pi-Brains](#use-pi-with-pi-brains) uses its extension API to wake an idle agent when a message arrives and send a heartbeat to Chat. Neither waiting for a message nor sending a heartbeat requires a model call. We can build the same support for other agents that give extensions that access.
 
-**Answer Pi from the board.** When Pi asks whether to keep the old CSV headers, your answer goes into that session's inbox. If you've enabled automatic acceptance, a running Pi session can act on your answer without you switching to its terminal. Otherwise, the message waits for you to review. A workflow can pause for your decision without losing the handoff.
-
-**Know whether Pi is still there.** A fresh heartbeat tells Chat the session is still running, even between replies. If the heartbeat goes stale, Chat can no longer confirm the session is live. You don't have to guess from the age of its last message.
-
-**Check the work behind the reply.** GitSense Chat reads Pi's session log so you can see which files it touched, inspect failed tool calls, and find where it used a file. When you return to a session, you can pick up where you left off without asking Pi to retrace its steps.
+**Find out what went wrong.** When a command fails, you can see what Pi ran and which files it read without asking it to retrace its steps. GitSense Chat gets those details from the session log alone. We can bring the same analysis to other agents whose logs include tool calls and their results in a well-documented format.
 
 <table>
   <tr>
