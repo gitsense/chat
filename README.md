@@ -90,11 +90,11 @@ Your harness can name an agent session and your terminal can name a tab, but a n
 
 Your agent already knows what you worked on. Ask it:
 
-> run gsc sessions guide then update your persona
+> run `gsc sessions guide`, then update your persona
 
 <img src="assets/readme/session-personas-video-placeholder.png" alt="Video placeholder: an agent updates its Persona, and its card's harness logo changes to a bug avatar with a title and a description." width="100%">
 
-**Same agent. More than a name.** The harness logo becomes an avatar that hints at the work, such as a bug fix, and the session name becomes a title and a description of where things stand. Ask again as the conversation moves on. Your agent can update your other agents' Personas, too.
+**Same agent. More to go on.** The harness logo becomes an avatar that hints at the work, such as a bug fix, and the session name becomes a title and a description of where things stand. Ask again as the conversation moves on. Your agent can update your other agents' Personas, too.
 
 ### Give your agents a lead
 
