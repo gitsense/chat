@@ -86,7 +86,7 @@ Clearing a session's attention tag removes it from the live dashboard but leaves
 
 ### Session personas without the gimmick
 
-A tab name and a session title can only tell you so much. Even with four panes in one tab, you still need to remember what each conversation was about and where you left off. If you can't, you end up scrolling back through a wall of text.
+A tab name and a session title can only tell you so much. Even with only four panes in one tab, you still need to remember what each conversation was about and where you left off. If you can't, you end up scrolling back through a wall of text.
 
 Your agent already knows what you worked on. Ask it:
 
