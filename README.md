@@ -60,7 +60,7 @@ On the left, several agents investigate the same import bug. On the right, GitSe
 
 A spinner can tell you an agent is busy. It can't tell you which agent is waiting for your answer. When an agent needs a decision, ask it:
 
-> Run `gsc sessions guide` and flag this for my attention.
+> run gsc sessions guide and flag this for my attention
 
 Your agent puts the request on the first line of its reply and tags the session `needs-attention`. One command gives you a live dashboard of those requests, even when your agents are scattered across dozens of terminal tabs.
 
@@ -75,7 +75,7 @@ gsc sessions tui --tag needs-attention --view panes
   </tr>
 </table>
 
-**Same agents. Same terminal.** On the left, you switch between tabs to see what each agent needs. On the right, you can read their requests together.
+**Same agents. Same terminal.** On the left, you switch between tabs to see what each agent needs. On the right, you can read their requests together. GitSense Chat lets you keep working the way you do today and gives your agents more ways to help.
 
 Give yourself a shortcut. Add this shell alias to your `~/.zshrc` or `~/.bashrc`:
 
@@ -87,17 +87,15 @@ In a new terminal, type `needs-me`. Sessions appear and disappear from the dashb
 
 ### Session personas without the gimmick
 
-"Should I commit these changes?"
-
-That's an easy question to answer if you remember which changes the agent is talking about. A session name and an agent logo can only tell you so much.
+A tab name and a session title can only tell you so much. Even with four panes in one tab, you still have to switch gears each time you look from one conversation to the next. If you can't quite remember where you left off, you end up scrolling back through a wall of text.
 
 Your agent already knows what you worked on. Ask it:
 
-> Run `gsc sessions guide` then update your Persona.
+> run gsc sessions guide then update your persona
 
 <img src="assets/readme/session-personas-video-placeholder.png" alt="Video placeholder: from the attention dashboard to the agent's terminal and back, with the same question under a new Persona title." width="100%">
 
-Your agent can give the session a meaningful title, describe where the work stands, choose an avatar that reflects the work and reuse tags from your other sessions.
+In **Agent sessions**, the avatar gives you a quick clue about the work: a bug fix, documentation or a new feature. The title tells you what the conversation was about. The description tells you where you left off. Your agent can also reuse tags from your other sessions so you can find related work later.
 
 **Prefer to stay in your terminal?** The same Persona title and description appear in your terminal dashboard. Press `/` to filter the sessions on the dashboard, `x` to focus the selected agent's terminal pane or `t` to switch back to the original session titles.
 
