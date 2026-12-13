@@ -107,17 +107,19 @@ You can go the whole day without opening GitSense Chat and still ask your agents
 
 Clearing a session's attention tag removes it from the live dashboard but leaves it in the Group.
 
-### Beyond tabs and panes
+### Give your agents a lead
 
-Terminals are built for running an agent. Split panes let you watch several, but you're still reading each transcript yourself. Tools that help you manage several agents often require you to start your sessions in their app. GitSense Chat works with the sessions you already have, in the terminals you already use.
+The **Needs attention** Group brings together agents waiting for your answer. You can also group agents working on the same problem and give them a lead.
 
-**A Group is how you go beyond tabs and panes.** Tabs and panes give each agent its own space. A Group puts their replies side by side, from any harness. To create one yourself, tag and select sessions on the **Agent sessions** page. Your agents can set one up, too. In the demo, you paste the home page instructions into Claude Code to create a Group named `active`. Copy the join instructions once and paste them into your other agents' terminals. Each agent adds itself, and its replies show up in the Group as it keeps working. You can even add the demo guide itself to the Group. Reuse `active` anytime.
+Five agents investigated the same import bug. Instead of reading five transcripts and comparing their findings yourself, you can ask a lead to put the results in a table showing where the agents agree and where they don't.
+
+To create a Group yourself, tag and select sessions on the **Agent sessions** page. Your agents can set one up, too.
+
+In the demo, you paste the home page instructions into Claude Code to create a Group named `active`. Copy the join instructions once and paste them into your other agents' terminals. Each agent adds itself, and its replies show up in the Group as it keeps working. You can even add the demo guide itself to the Group. Reuse `active` anytime.
 
 <p align="center"><a href="assets/readme/home-page-create-group.mp4?raw=true">Download</a> · MP4 · 11.2 MB · 3:04 · <a href="assets/readme/home-page-create-group-full.webp">Full-size screenshot</a></p>
 
 <a href="assets/readme/home-page-create-group.mp4?raw=true"><img src="assets/readme/home-page-create-group-play.webp" alt="Watch the Group demo: five agents in terminal panes beside the GitSense Chat home page." width="100%"></a>
-
-**Give them a lead.** Five agents worked the same import bug. Instead of having each write its findings to a file and collecting them, add a lead and ask it to compare. It adds a table showing where they agree and where they don't.
 
 ## Designed for humans. Built for AI.
 
