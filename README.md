@@ -72,16 +72,17 @@ gsc sessions tui --tag needs-attention --view panes --grid 3x3
 
 <table>
   <tr>
-    <td width="50%" valign="top" align="center"><a href="assets/readme/attention-terminal-tabs.webp"><img src="assets/readme/attention-terminal-tabs.webp" alt="A terminal tab with Claude Code, OpenCode, Antigravity and Codex in a 2×2 grid. Pi also needs an answer, but it's in another tab." width="100%"></a><br><strong>What you see today</strong></td>
-    <td width="50%" valign="top" align="center"><a href="assets/readme/attention-tui-panes.webp"><img src="assets/readme/attention-tui-panes.webp" alt="gsc sessions tui shows all five sessions tagged needs-attention, including Pi, with each agent's question." width="100%"></a><br><strong>Every agent that needs you</strong></td>
+    <td width="33%" valign="top" align="center"><a href="assets/readme/attention-terminal-tabs.webp"><img src="assets/readme/attention-terminal-tabs.webp" alt="A terminal tab with Claude Code, OpenCode, Antigravity and Codex in a 2×2 grid. Pi also needs an answer, but it's in another tab." width="100%"></a><br><strong>What you see today</strong></td>
+    <td width="33%" valign="top" align="center"><a href="assets/readme/attention-tui-panes.webp"><img src="assets/readme/attention-tui-panes.webp" alt="gsc sessions tui shows all five sessions tagged needs-attention, including Pi, with each agent's question." width="100%"></a><br><strong>Every agent that needs you</strong></td>
+    <td width="33%" valign="top" align="center"><a href="assets/readme/attention-tui-group.webp"><img src="assets/readme/attention-tui-group.webp" alt="After pressing g, the dashboard offers to create the #needs-attention Group in GitSense Chat from all five sessions." width="100%"></a><br><strong>Press <code>g</code> to group them</strong></td>
   </tr>
 </table>
 
-**Same agents. Same terminal.** On the left is what you see today. Four agents in a 2×2 grid is comfortable, but Pi needs your answer too, and it's in another tab. On the right, `gsc sessions tui` is built for watching rather than chatting, so it can show every agent that needs you in one view. Press `x` to jump to Pi's pane.
+**Same agents. Same terminal.** On the left is what you see today. Four agents in a 2×2 grid is comfortable, but Pi needs your answer too, and it's in another tab. In the middle, `gsc sessions tui` is built for watching rather than chatting, so it can show every agent that needs you in one view. Press `x` to jump to Pi's pane, or press `g` to add the sessions to a Group in GitSense Chat.
 
 <a href="assets/readme/attention-chat-group.webp"><img src="assets/readme/attention-chat-group.webp" alt="The same five sessions in the #needs-attention Group in GitSense Chat, each with its own avatar, title and description." width="100%"></a>
 
-**Same agents. More information.** The dashboard solves the scattered-tabs problem, but it's still a wall of text. Press `g` to add the sessions to a Group in GitSense Chat. Each one has its own avatar, title and description, so you can find the conversation you need before you read a word. [Session personas](#session-personas-without-the-gimmick) show how. Click **Add a lead** to have an agent summarize the requests and help you decide what to handle first.
+**Same agents. More information.** The terminal dashboard solves the scattered-tabs problem, but it's still a wall of text. In GitSense Chat, each session has its own avatar, title and description, so you can find the conversation you need before you read a word. [Session personas](#session-personas-without-the-gimmick) show how. Click **Add a lead** to have an agent summarize the requests and help you decide what to handle first.
 
 Clearing a session's attention tag removes it from the live dashboard but leaves it in the Group.
 
