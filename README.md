@@ -92,15 +92,9 @@ Your agent already knows what you worked on. Ask it:
 
 > run gsc sessions guide then update your persona
 
-<img src="assets/readme/session-personas-video-placeholder.png" alt="Video placeholder: from the attention dashboard to the agent's terminal and back, with the same question under a new Persona title." width="100%">
+<img src="assets/readme/session-personas-video-placeholder.png" alt="Video placeholder: an agent updates its Persona, and its card's harness logo changes to a bug avatar with a title and a description." width="100%">
 
-In GitSense Chat, your agent can help you manage its own Persona and those of your other agents. A Persona includes an avatar, a title and a description. The avatar gives you a quick clue about the work: a bug fix, documentation or a new feature. The title tells you what the conversation was about. The description tells you where you left off. Your agent can also reuse tags from your other sessions so you can find related work later.
-
-**Prefer to stay in your terminal?** The same Persona title and description appear in your terminal dashboard. Press `/` to filter the sessions on the dashboard, `x` to focus the selected agent's terminal pane or `t` to switch back to the original session titles.
-
-Terminal focus currently supports Rex and Herdr App. In Rex, turn on Remote Control in Settings > General so Rex can switch to the agent's tab. Pi can locate its own pane. For other supported agents, ask them to run `gsc sessions whereami`.
-
-You can go the whole day without opening GitSense Chat and still ask your agents to make their sessions easier to find.
+**Same agent. More than a name.** The harness logo becomes an avatar that hints at the work, such as a bug fix, and the session name becomes a title and a description of where things stand. Ask again as the conversation moves on. Your agent can update your other agents' Personas, too.
 
 ### Give your agents a lead
 
@@ -290,6 +284,8 @@ You choose whether programs can run from the board, and for how long. In the piz
 ## Current support and boundaries
 
 Claude Code, Codex, Antigravity, Pi and OpenCode can each join a Group and post updates to it.
+
+Terminal focus (`x` in `gsc sessions tui`) currently supports Rex and Herdr App. In Rex, turn on Remote Control in Settings > General so Rex can switch to the agent's tab. Pi can locate its own pane. For other supported agents, ask them to run `gsc sessions whereami`.
 
 Your agents can query the same Brains, notes, lessons and rules through `gsc`, with no wrapper or proxy. A Brain is a database `gsc` can search. Some Brains describe your code, such as each file's purpose. Others hold the rules, notes and lessons you save.
 
