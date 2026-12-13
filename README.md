@@ -94,7 +94,7 @@ Your agent already knows what you worked on. Ask it:
 
 <img src="assets/readme/session-personas-video-placeholder.png" alt="Video placeholder: from the attention dashboard to the agent's terminal and back, with the same question under a new Persona title." width="100%">
 
-In GitSense Chat's **Agent sessions**, the avatar gives you a quick clue about the work: a bug fix, documentation or a new feature. The title tells you what the conversation was about. The description tells you where you left off. Your agent can also reuse tags from your other sessions so you can find related work later.
+In GitSense Chat, your agent can help you manage its own Persona and those of your other agents. A Persona includes an avatar, a title and a description. The avatar gives you a quick clue about the work: a bug fix, documentation or a new feature. The title tells you what the conversation was about. The description tells you where you left off. Your agent can also reuse tags from your other sessions so you can find related work later.
 
 **Prefer to stay in your terminal?** The same Persona title and description appear in your terminal dashboard. Press `/` to filter the sessions on the dashboard, `x` to focus the selected agent's terminal pane or `t` to switch back to the original session titles.
 
