@@ -56,19 +56,19 @@ gsc sessions sync start -d
 
 On the left, several agents investigate the same import bug. On the right, GitSense Chat's [native Pi support](#do-more-with-pi) shows the two files Pi read. You can also see which files Pi edited and inspect failed tool calls.
 
-### #need-attention
+### #needs-attention
 
-A spinner can tell you an agent is busy. It can't tell you which agent is waiting for your answer. Ask your agents to say what they need in their reply, tag their session with `gsc sessions tags add --self need-attention`, and remove the tag once they have an answer.
+A spinner can tell you an agent is busy. It can't tell you which agent is waiting for your answer. Ask your agents to say what they need in their reply and tag their session with `gsc sessions tags add --self needs-attention`. Once they have an answer, ask them to clear the tag with `gsc sessions tags remove --self needs-attention`.
 
 Give yourself a shortcut. Add this shell alias to your `~/.zshrc` or `~/.bashrc`:
 
 ```bash
-alias needs-me='gsc sessions tui --tag need-attention --select-all --group-alias need-attention'
+alias needs-me='gsc sessions tui --tag needs-attention --select-all --group-alias needs-attention --group-name "Needs attention"'
 ```
 
 In a new terminal, type `needs-me` to read the tagged agents' latest replies without hunting through tabs or resuming a session.
 
-**Answer one or review them together.** Press Enter to copy the highlighted session's resume command, or create a Group named **Needs attention**. Open it from the GitSense Chat home page to see the same requests side by side. Next time, the Group alias lets you add the selected sessions to that same Group.
+**Answer one or review them together.** Press Enter to open the menu. Choose to copy the highlighted session's resume command or add the selected sessions to the **Needs attention** Group. The first time, this creates the Group. Open it from the GitSense Chat home page to see the requests side by side. Clearing a tag removes the session from future `needs-me` results, but not from the Group.
 
 ### Beyond tabs and panes
 
