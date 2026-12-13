@@ -58,32 +58,39 @@ On the left, several agents investigate the same import bug. On the right, GitSe
 
 ### Scale your attention with #needs-attention
 
-A spinner can tell you an agent is busy. It can't tell you which agent is waiting for your answer. When an agent needs a decision, ask it:
+A spinner can tell you an agent is busy. It can't tell you which agent is waiting for your answer.
+
+Tag sessions with `needs-attention`, or any tag that fits your work. Tags are what make this possible: one command gives you a live dashboard of every session with a tag, even when your agents are scattered across dozens of terminal tabs. When an agent needs a decision, ask it:
 
 > run gsc sessions guide and flag this for my attention
 
-Your agent puts the request on the first line of its reply and tags the session `needs-attention`. One command gives you a live dashboard of those requests, even when your agents are scattered across dozens of terminal tabs.
+Your agent puts the request on the first line of its reply and tags its session `needs-attention`. Then open the dashboard:
 
 ```bash
-gsc sessions tui --tag needs-attention --view panes
+gsc sessions tui --tag needs-attention --view panes --grid 3x3
 ```
 
 <table>
   <tr>
-    <td width="50%" align="center"><strong>Your terminal tabs</strong><br><img src="assets/readme/attention-tabs-placeholder.png" alt="Screenshot placeholder: several terminal tabs with one conversation visible." width="100%"></td>
-    <td width="50%" align="center"><strong>Your attention dashboard</strong><br><img src="assets/readme/attention-panes-placeholder.png" alt="Screenshot placeholder: pending requests from the same sessions in one terminal dashboard." width="100%"></td>
+    <td width="33%" valign="top" align="center"><a href="assets/readme/attention-tabs-placeholder.png"><img src="assets/readme/attention-tabs-placeholder.png" alt="One terminal tab with Codex, Claude Code, OpenCode and Antigravity in a 2×2 grid. Pi runs in another tab." width="100%"></a><br><strong>One tab, four agents</strong></td>
+    <td width="33%" valign="top" align="center"><a href="assets/readme/attention-panes-placeholder.png"><img src="assets/readme/attention-panes-placeholder.png" alt="The needs-me dashboard shows all five requests, including Pi's from the other tab." width="100%"></a><br><strong>Every request, one dashboard</strong></td>
+    <td width="33%" valign="top" align="center"><a href="assets/readme/group-lead-summary-placeholder.png"><img src="assets/readme/group-lead-summary-placeholder.png" alt="The Needs attention Group in GitSense Chat, with a lead summarizing the five requests." width="100%"></a><br><strong>Review them together</strong></td>
   </tr>
 </table>
 
-**Same agents. Same terminal.** On the left, you switch between tabs to see what each agent needs. On the right, you can read their requests together. GitSense Chat lets you keep working the way you do today and gives your agents more ways to help.
+**Same agents. Same terminal.** This tab fits four agents. Pi is waiting in another tab, and nothing here tells you. The dashboard shows all five requests: press `x` to jump to Pi's pane, or `g` to add the sessions to a **Needs attention** Group in GitSense Chat, where a lead can summarize what each agent needs. These sessions are staged for the demo, but your own agents are probably spread across tabs too.
 
 Give yourself a shortcut. Add this shell alias to your `~/.zshrc` or `~/.bashrc`:
 
 ```bash
-alias needs-me='gsc sessions tui --tag needs-attention --view panes --group-alias needs-attention --group-name "Needs attention"'
+alias needs-me='gsc sessions tui --tag needs-attention --view panes --grid 3x3 --group-alias needs-attention --group-name "Needs attention"'
 ```
 
-In a new terminal, type `needs-me`. Sessions appear and disappear from the dashboard as agents add and remove the tag.
+In a new terminal, type `needs-me`. Sessions appear and disappear from the dashboard as the tag is added and removed. To watch a different tag, change `--tag`.
+
+**Want to review them together in GitSense Chat?** From the `needs-me` dashboard, press `g`. The Group name and alias are already filled in. The first time you confirm, GitSense Chat creates the **Needs attention** Group. Later uses add sessions to the same Group. To include only certain sessions, mark them with `s` before pressing `g`.
+
+Clearing a session's attention tag removes it from the live dashboard but leaves it in the Group.
 
 ### Session personas without the gimmick
 
@@ -99,13 +106,9 @@ In **Agent sessions**, the avatar gives you a quick clue about the work: a bug f
 
 **Prefer to stay in your terminal?** The same Persona title and description appear in your terminal dashboard. Press `/` to filter the sessions on the dashboard, `x` to focus the selected agent's terminal pane or `t` to switch back to the original session titles.
 
-Terminal focus currently supports Rex and Herdr App. Pi can locate its own pane. For other supported agents, ask them to run `gsc sessions whereami`.
+Terminal focus currently supports Rex and Herdr App. In Rex, turn on Remote Control in Settings > General so Rex can switch to the agent's tab. Pi can locate its own pane. For other supported agents, ask them to run `gsc sessions whereami`.
 
 You can go the whole day without opening GitSense Chat and still ask your agents to make their sessions easier to find.
-
-**Want to review them together in GitSense Chat?** From the `needs-me` dashboard, press `g`. The Group name and alias are already filled in. The first time you confirm, GitSense Chat creates the **Needs attention** Group. Later uses add sessions to the same Group. To include only certain sessions, mark them with `s` before pressing `g`.
-
-Clearing a session's attention tag removes it from the live dashboard but leaves it in the Group.
 
 ### Give your agents a lead
 
