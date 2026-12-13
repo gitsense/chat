@@ -60,15 +60,13 @@ On the left, several agents investigate the same import bug. On the right, GitSe
 
 A spinner can tell you an agent is busy. It can't tell you which agent is waiting for your answer.
 
-Tag sessions with `needs-attention`, or any tag that fits your work. Tags are what make this possible: one command gives you a live dashboard of every session with a tag, even when your agents are scattered across dozens of terminal tabs. When an agent needs a decision, ask it:
-
-> run gsc sessions guide and flag this for my attention
-
-Your agent puts the request on the first line of its reply and tags its session `needs-attention`. Then open the dashboard:
+**Tags can.** Ask your agent to run `gsc sessions guide`, then tag its own session, or another agent's, with `needs-attention` or any tag you like. One command shows every session with that tag in a live dashboard:
 
 ```bash
 gsc sessions tui --tag needs-attention --view panes --grid 3x3
 ```
+
+We tagged five sessions. Four fit comfortably in one tab. Pi didn't.
 
 <table>
   <tr>
@@ -78,7 +76,7 @@ gsc sessions tui --tag needs-attention --view panes --grid 3x3
   </tr>
 </table>
 
-**Same agents. Same terminal.** On the left is what you see today. Four agents in a 2×2 grid is comfortable, but Pi needs your answer too, and it's in another tab. In the middle, `gsc sessions tui` is built for watching rather than chatting, so it can show every agent that needs you in one view. Press `x` to jump to Pi's pane, or press `g` to add the sessions to a Group in GitSense Chat.
+**Same agents. Same terminal.** On the left is what you see today: Pi is waiting in another tab. In the middle, `gsc sessions tui` is built for watching rather than chatting, so every agent that needs you fits in one view. Press `x` to jump to Pi's pane, or `g` to add the sessions to a Group in GitSense Chat.
 
 <a href="assets/readme/attention-chat-group.webp"><img src="assets/readme/attention-chat-group.webp" alt="The same five sessions in the #needs-attention Group in GitSense Chat, each with its own avatar, title and description." width="100%"></a>
 
