@@ -79,19 +79,9 @@ gsc sessions tui --tag needs-attention --view panes --grid 3x3
 
 **Same agents. Same terminal.** On the left is what you see today. Four agents in a 2×2 grid is comfortable, but Pi needs your answer too, and it's in another tab. On the right, `gsc sessions tui` is built for watching rather than chatting, so it can show every agent that needs you in one view. Press `x` to jump to Pi's pane.
 
-Give yourself a shortcut. Add this shell alias to your `~/.zshrc` or `~/.bashrc`:
-
-```bash
-alias needs-me='gsc sessions tui --tag needs-attention --view panes --grid 3x3 --group-alias needs-attention --group-name "#needs-attention"'
-```
-
-In a new terminal, type `needs-me`. Sessions appear and disappear from the dashboard as the tag is added and removed. To watch a different tag, change `--tag`.
-
-**Want to review them together in GitSense Chat?** From the `needs-me` dashboard, press `g`. The Group name and alias are already filled in. The first time you confirm, GitSense Chat creates the **#needs-attention** Group. Later uses add sessions to the same Group. To include only certain sessions, mark them with `s` before pressing `g`.
-
 <a href="assets/readme/attention-chat-group.webp"><img src="assets/readme/attention-chat-group.webp" alt="The same five sessions in the #needs-attention Group in GitSense Chat, each with its own avatar, title and description." width="100%"></a>
 
-**Same agents. Easier to recognize.** Each session can have its own avatar, so you can tell them apart before you read a word. [Session personas](#session-personas-without-the-gimmick) show how.
+**Same agents. More information.** The dashboard solves the scattered-tabs problem, but it's still a wall of text. Press `g` to add the sessions to a Group in GitSense Chat. Each one has its own avatar, title and description, so you can find the conversation you need before you read a word. [Session personas](#session-personas-without-the-gimmick) show how. Click **Add a lead** to have an agent summarize the requests and help you decide what to handle first.
 
 Clearing a session's attention tag removes it from the live dashboard but leaves it in the Group.
 
