@@ -72,7 +72,7 @@ We tagged five sessions. Four fit comfortably in one tab. Pi didn't.
   <tr>
     <td width="33%" valign="top" align="center"><a href="assets/readme/attention-terminal-tabs.webp"><img src="assets/readme/attention-terminal-tabs.webp" alt="A terminal tab with Claude Code, OpenCode, Antigravity and Codex in a 2×2 grid. Pi also needs an answer, but it's in another tab." width="100%"></a><br><strong>What you see today</strong></td>
     <td width="33%" valign="top" align="center"><a href="assets/readme/attention-tui-panes.webp"><img src="assets/readme/attention-tui-panes.webp" alt="gsc sessions tui shows all five sessions tagged needs-attention, including Pi, with each agent's question." width="100%"></a><br><strong>Every agent that needs you</strong></td>
-    <td width="33%" valign="top" align="center"><a href="assets/readme/attention-tui-group.webp"><img src="assets/readme/attention-tui-group.webp" alt="After pressing g, the dashboard offers to create the #needs-attention Group in GitSense Chat from all five sessions." width="100%"></a><br><strong>Press <code>g</code> to group them</strong></td>
+    <td width="33%" valign="top" align="center"><a href="assets/readme/attention-tui-group.webp"><img src="assets/readme/attention-tui-group.webp" alt="After pressing g, a form lists the five sessions by Persona title and harness, ready to create a review Group in GitSense Chat." width="100%"></a><br><strong>Press <code>g</code> to group them</strong></td>
   </tr>
 </table>
 
