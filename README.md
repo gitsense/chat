@@ -56,19 +56,58 @@ gsc sessions sync start -d
 
 On the left, several agents investigate the same import bug. On the right, GitSense Chat's [native Pi support](#do-more-with-pi) shows the two files Pi read. You can also see which files Pi edited and inspect failed tool calls.
 
-### #needs-attention
+### Scale your attention with #needs-attention
 
-A spinner can tell you an agent is busy. It can't tell you which agent is waiting for your answer. Ask your agents to say what they need in their reply and tag their session with `gsc sessions tags add --self needs-attention`. Once they have an answer, ask them to clear the tag with `gsc sessions tags remove --self needs-attention`.
+A spinner can tell you an agent is busy. It can't tell you which agent is waiting for your answer. When an agent needs a decision, ask it:
+
+> Run `gsc sessions guide` and flag this for my attention.
+
+Your agent puts the request on the first line of its reply and tags the session `needs-attention`. One command gives you a live dashboard of those requests, even when your agents are scattered across dozens of terminal tabs.
+
+```bash
+gsc sessions tui --tag needs-attention --view panes
+```
+
+<table>
+  <tr>
+    <td width="50%" align="center"><strong>Your terminal tabs</strong><br><img src="assets/readme/attention-tabs-placeholder.png" alt="Screenshot placeholder: several terminal tabs with one conversation visible." width="100%"></td>
+    <td width="50%" align="center"><strong>Your attention dashboard</strong><br><img src="assets/readme/attention-panes-placeholder.png" alt="Screenshot placeholder: pending requests from the same sessions in one terminal dashboard." width="100%"></td>
+  </tr>
+</table>
+
+**Same agents. Same terminal.** On the left, you switch between tabs to see what each agent needs. On the right, you can read their requests together.
 
 Give yourself a shortcut. Add this shell alias to your `~/.zshrc` or `~/.bashrc`:
 
 ```bash
-alias needs-me='gsc sessions tui --tag needs-attention --select-all --group-alias needs-attention --group-name "Needs attention"'
+alias needs-me='gsc sessions tui --tag needs-attention --view panes --group-alias needs-attention --group-name "Needs attention"'
 ```
 
-In a new terminal, type `needs-me` to read the tagged agents' latest replies without hunting through tabs or resuming a session.
+In a new terminal, type `needs-me`. Sessions appear and disappear from the dashboard as agents add and remove the tag.
 
-**Answer one or review them together.** Press Enter to open the menu. Choose to copy the highlighted session's resume command or add the selected sessions to the **Needs attention** Group. The first time, this creates the Group. Open it from the GitSense Chat home page to see the requests side by side. Clearing a tag removes the session from future `needs-me` results, but not from the Group.
+### Session personas without the gimmick
+
+"Should I commit these changes?"
+
+That's an easy question to answer if you remember which changes the agent is talking about. A session name and an agent logo can only tell you so much.
+
+Your agent already knows what you worked on. Ask it:
+
+> Run `gsc sessions guide` then update your Persona.
+
+<img src="assets/readme/session-personas-video-placeholder.png" alt="Video placeholder: from the attention dashboard to the agent's terminal and back, with the same question under a new Persona title." width="100%">
+
+Your agent can give the session a meaningful title, describe where the work stands, choose an avatar that reflects the work and reuse tags from your other sessions.
+
+**Prefer to stay in your terminal?** The same Persona title and description appear in your terminal dashboard. Press `/` to filter the sessions on the dashboard, `x` to focus the selected agent's terminal pane or `t` to switch back to the original session titles.
+
+Terminal focus currently supports Rex and Herdr App. Pi can locate its own pane. For other supported agents, ask them to run `gsc sessions whereami`.
+
+You can go the whole day without opening GitSense Chat and still ask your agents to make their sessions easier to find.
+
+**Want to review them together in GitSense Chat?** From the `needs-me` dashboard, press `g`. The Group name and alias are already filled in. The first time you confirm, GitSense Chat creates the **Needs attention** Group. Later uses add sessions to the same Group. To include only certain sessions, mark them with `s` before pressing `g`.
+
+Clearing a session's attention tag removes it from the live dashboard but leaves it in the Group.
 
 ### Beyond tabs and panes
 
