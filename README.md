@@ -16,15 +16,15 @@
 
 <h3 align="center">Same agents. Same replies. More possibilities.</h3>
 
+<a href="assets/readme/hero-terminal-composite-full.webp"><img src="assets/readme/hero-terminal-composite.webp" alt="Five agents in the same terminal panes at two points in the demo: new sessions on the left and their updates after work starts on the right." width="100%"></a>
+
 Five agents in your terminal. On the left, they’re ready to start. On the right, two have finished, one is working, one needs your input, and one is waiting to start.
 
-**The GitSense Chat board below tells you all of that without having to read a single reply.**
-
-<a href="assets/readme/hero-terminal-composite-full.webp"><img src="assets/readme/hero-terminal-composite.webp" alt="Five agents in the same terminal panes at two points in the demo: new sessions on the left and their updates after work starts on the right." width="100%"></a>
+**GitSense Chat tells you all of that without having to read a single reply.**
 
 <a href="assets/readme/hero-demo-final-app.png"><img src="assets/readme/hero-demo-final-app.png" alt="On the board, OpenCode is in Ready, Antigravity is in Working, and Pi is in Needs attention. In Done, Codex shows an importer diff and Claude Code shows a searchable table of order imports." width="100%"></a>
 
-Pi asks about the old CSV headers in its terminal. The same question appears under **Needs attention** on the board. Claude Code's terminal shows one embed line. Its card in **Done** shows `order-imports.csv` as a searchable table.
+Claude Code and Codex each returned a single embed line in their terminals. GitSense Chat displays those same replies as a searchable table and a code diff.
 
 ## Quick start
 
