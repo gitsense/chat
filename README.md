@@ -84,21 +84,33 @@ We tagged five sessions. Four fit comfortably in one tab. Pi didn't.
 
 <a href="assets/readme/attention-chat-group.webp"><img src="assets/readme/attention-chat-group.webp" alt="The same five sessions in the #needs-attention Group in GitSense Chat, each with its own avatar, title and description." width="100%"></a>
 
-**Same agents. More information.** The terminal dashboard solves the scattered-tabs problem, but it's still a wall of text. In GitSense Chat, each session has its own avatar, title and description, so you can find the conversation you need before you read a word. [Session personas](#session-personas-without-the-gimmick) show how. Click **Add a lead** to have an agent summarize the requests and help you decide what to handle first.
+**Same agents. More information.** The terminal dashboard solves the scattered-tabs problem, but it's still a wall of text. In GitSense Chat, each session has its own avatar, title and description, so you can find the conversation you need before you read a word. See [Resume faster](#resume-faster) for how to update those details. Click **Add a lead** to have an agent summarize the requests and help you decide what to handle first.
 
 Clearing a session's attention tag removes it from the live dashboard but leaves it in the Group.
 
-### Session personas without the gimmick
+### Resume faster
 
-Your harness can name an agent session and your terminal can name a tab, but a name can only tell you so much. Even with only four panes in one tab, you still need to remember what each conversation was about and where you left off. If you can't, you end up scrolling back through a wall of text.
+Step away for lunch or switch tasks for a few hours. When you come back, which session were you working in? Where did you leave off?
 
-Your agent already knows what you worked on. Ask it:
+A session name or tab title can only tell you so much. If you can't remember the rest, you're back to scrolling through a wall of text.
+
+**Your agent already knows.** Before switching tasks, ask it:
 
 > run `gsc sessions guide`, then update your persona
 
+Your agent gives its session an avatar, a descriptive title and a summary of where things stand.
+
+**Changed direction? Made a decision?** Ask your agent to update its Persona again so you have less to remember when you come back.
+
+**Just need a title and description?** Run `gsc -r` to find a session and copy its resume command.
+
+**Need more context?** Have your agents join a **Work in progress** Group in GitSense Chat so you know where to look when you return. See their Personas and read their latest replies.
+
+**Want to review several sessions together?** As with [#needs-attention](#scale-your-attention-with-needs-attention), select them in `gsc sessions tui` and press `g` to create a Group. There's no need to plan ahead.
+
 <img src="assets/readme/session-personas-video-placeholder.png" alt="Video placeholder: an agent updates its Persona, and its card's harness logo changes to a bug avatar with a title and a description." width="100%">
 
-**Same agent. More to go on.** The harness logo becomes an avatar that hints at the work, such as a bug fix, and the session name becomes a title and a description of where things stand. Ask again as the conversation moves on. Your agent can update your other agents' Personas, too.
+**Still running?** Jump straight to the agent's pane in Rex or Herdr App. Otherwise, copy its resume command and pick up where you left off.
 
 ### Give your agents a lead
 
