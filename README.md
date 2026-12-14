@@ -102,7 +102,25 @@ Your agent gives its session an avatar, a descriptive title and a summary of whe
 
 **Changed direction? Made a decision?** Ask your agent to update its Persona again so you have less to remember when you come back.
 
-**Just need a title and description?** Run `gsc -r` to find a session and copy its resume command.
+**Just need a title and description?** Run `gsc -r` to find a session in your terminal.
+
+**Using Rex or the Herdr App?** Select a running session, press `Enter`, then `x` to jump straight to its pane.
+
+<p align="center"><strong>Watch the tabs change</strong> as we jump straight to the recording assistant.<br>
+<strong>Pause either video</strong> to see how Persona titles and descriptions give you more to go on than a session name alone.</p>
+
+<table>
+  <tr>
+    <th width="50%">Claude Code in Rex</th>
+    <th width="50%">Codex in Herdr App</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="assets/readme/resume-faster-rex-tui.mp4?raw=true"><img src="assets/readme/resume-faster-rex-tui-play.webp" alt="Watch gsc -r switch to Claude Code's tab in Rex." width="100%"></a><br><a href="assets/readme/resume-faster-rex-tui.mp4?raw=true">Download Rex demo</a> · MP4 · 766 KB · 0:16</td>
+    <td align="center"><a href="assets/readme/resume-faster-herdr-tui.mp4?raw=true"><img src="assets/readme/resume-faster-herdr-tui-play.webp" alt="Watch gsc -r switch to Codex's tab in Herdr App." width="100%"></a><br><a href="assets/readme/resume-faster-herdr-tui.mp4?raw=true">Download Herdr demo</a> · MP4 · 782 KB · 0:16</td>
+  </tr>
+</table>
+
+**Session no longer running?** Copy its resume command and pick up where you left off.
 
 **Need more context?** Have your agents join a **Work in progress** Group in GitSense Chat so you know where to look when you return. See their Personas and read their latest replies.
 
