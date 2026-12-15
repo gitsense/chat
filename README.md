@@ -10,7 +10,7 @@
   <a href="#workflows">Workflows</a> &nbsp;·&nbsp;
   <a href="#plan-a-pizza-party">Plan a pizza party</a> &nbsp;·&nbsp;
   <a href="#give-each-agent-its-own-csv-file">Agent spreadsheets</a> &nbsp;·&nbsp;
-  <a href="#more-ways-to-work">Your tools</a> &nbsp;·&nbsp;
+  <a href="#your-tools-your-muscle-memory">Your tools</a> &nbsp;·&nbsp;
   <a href="#security">Security</a>
 </p>
 
@@ -131,26 +131,30 @@ Review the matches and press `Enter` to create the Group and start a Pi lead. Th
   </tr>
 </table>
 
-**Prefer your terminal?** Click **Rex** or **Herdr App** on a running agent's card to jump straight to its pane.
-
 **Your agents can even move themselves.** Ask them to move into **Needs review** when they're ready for feedback or **Done** when their work is complete. That's what we mean by [**Designed for humans. Built for AI.**](#designed-for-humans-built-for-ai)
 
-### More ways to work
+### Your tools, your muscle memory
+
+**Your tools haven't changed. You just have a better way to access them.**
 
 <table>
   <tr>
     <td width="40%" valign="top">
-      <strong>Your tools, your muscle memory.</strong>
-      <p>Compare the import and failure reports side by side in GitSense Chat. Prefer a spreadsheet? Click the spreadsheet icon to open the CSV in Numbers.</p>
-      <p>Click a filename in Claude Code’s reply to review the diff in Zed, or click Rex to jump back to the terminal.</p>
+      <strong>Review the changes.</strong> Click a filename in Claude Code's reply to review the diff in Zed. Click <strong>Rex</strong> to jump back to Claude Code's pane.
     </td>
-    <td width="60%" align="center"><img src="assets/readme/more-ways-tools-preview.svg" alt="Storyboard: jump to Claude Code in Rex, review a file in Zed or open an agent's CSV in Numbers." width="100%"></td>
+    <td width="60%"><img src="assets/readme/tools-code-preview.svg" alt="Storyboard: open Claude Code’s webhook fix in Zed or focus its terminal pane in Rex." width="100%"></td>
+  </tr>
+  <tr>
+    <td width="40%" valign="top">
+      <strong>Explore the data.</strong> Filter Antigravity's 1,248 orders in Chat to see the 18 failures. Open the CSV in Numbers or click <strong>Herdr App</strong> to return to Antigravity's pane.
+    </td>
+    <td width="60%"><img src="assets/readme/tools-data-preview.svg" alt="Storyboard: explore Antigravity’s order report in Numbers or focus its terminal pane in Herdr App." width="100%"></td>
   </tr>
 </table>
 
-**Use different tools?** Ask your agent:
+**No need to ask again.** Reopen a diff, sort a table or return to a terminal as often as you like. Those clicks don't make model calls or add messages to your agents' conversations.
 
-> Run `gsc experts guide editors`, then help me set up my editor, diff viewer and spreadsheet app.
+**Prefer different tools?** Choose an editor, diff viewer or spreadsheet app from the dropdowns in Chat. If yours isn't listed, copy the setup prompt and give it to your agent.
 
 ## Designed for humans. Built for AI.
 

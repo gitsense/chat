@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="306" viewBox="0 0 800 306">
+  <title>Review Claude Code’s changes in Zed or return to Rex</title>
+  <rect width="800" height="306" rx="16" fill="#101820"/>
+  <g font-family="Arial,sans-serif" fill="#f1f5f9">
+    <text x="28" y="43" font-size="24">Claude Code · Fix duplicate orders</text>
+    <text x="770" y="43" text-anchor="end" font-size="18" fill="#a8bfd3">STORYBOARD</text>
+    <rect x="26" y="68" width="260" height="210" rx="10" fill="#1d2b38"/>
+    <g font-size="24" fill="#8ecfff"><text x="48" y="119">webhooks.py ↗</text><text x="48" y="161">orders.py ↗</text><text x="48" y="203">test_orders.py ↗</text></g>
+    <text x="48" y="255" font-size="24" fill="#62e0bb">Rex ↗</text>
+    <rect x="304" y="68" width="470" height="210" rx="10" fill="#1d2b38"/>
+    <text x="326" y="112" font-size="24">Zed · webhooks.py</text>
+    <g font-family="monospace" font-size="20"><text x="326" y="160" fill="#ffadac">− save_order(db, …)</text><text x="326" y="198" fill="#62e0bb">+ with db:</text><text x="326" y="236" fill="#62e0bb">+     created = save_order(db, …)</text></g>
+  </g>
+</svg>

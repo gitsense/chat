@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="306" viewBox="0 0 800 306">
+  <title>Open Antigravity’s order report in Numbers or return to Herdr App</title>
+  <rect width="800" height="306" rx="16" fill="#101820"/>
+  <g font-family="Arial,sans-serif" fill="#f1f5f9">
+    <text x="28" y="43" font-size="24">Antigravity · Reconcile order imports</text>
+    <text x="770" y="43" text-anchor="end" font-size="18" fill="#a8bfd3">STORYBOARD</text>
+    <rect x="26" y="68" width="260" height="210" rx="10" fill="#1d2b38"/>
+    <g font-size="24"><text x="48" y="119" fill="#8ecfff">orders.csv ↗</text><text x="48" y="161">1,248 orders</text><text x="48" y="203" fill="#ffbd66">18 failures</text><text x="48" y="255" fill="#62e0bb">Herdr App ↗</text></g>
+    <rect x="304" y="68" width="470" height="210" rx="10" fill="#1d2b38"/>
+    <text x="326" y="112" font-size="24">Numbers · orders.csv</text>
+    <path d="M326 178H752M326 224H752M600 135V266" stroke="#405264" stroke-width="2"/>
+    <g font-size="23"><text x="328" y="165" fill="#a8bfd3">Status</text><text x="625" y="165" fill="#a8bfd3">Orders</text><text x="328" y="211">Imported</text><text x="625" y="211">1,230</text><text x="328" y="256" fill="#ffbd66">Failed</text><text x="625" y="256" fill="#ffbd66">18</text></g>
+  </g>
+</svg>
