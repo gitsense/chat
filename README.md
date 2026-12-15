@@ -10,13 +10,8 @@ Use it, and they get more ways to help you.</strong></p>
 <p align="center">
   <a href="#designed-for-humans-built-for-ai">Why GitSense Chat?</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
-  <a href="#resume-faster">Resume faster</a> &nbsp;·&nbsp;
-  <a href="#do-more-with-gitsense-chat">Do more with GitSense Chat</a> &nbsp;·&nbsp;
-  <a href="#your-tools-your-muscle-memory">Your tools</a> &nbsp;·&nbsp;
-  <a href="#your-agents-can-do-more-than-you-think">More examples</a> &nbsp;·&nbsp;
-  <a href="#plan-a-pizza-party">Plan a pizza party</a> &nbsp;·&nbsp;
-  <a href="#give-each-agent-its-own-csv-file">Agent spreadsheets</a> &nbsp;·&nbsp;
   <a href="#do-more-with-pi">Do more with Pi</a> &nbsp;·&nbsp;
+  <a href="#runtime-details">Runtime details</a> &nbsp;·&nbsp;
   <a href="#security">Security</a>
 </p>
 
@@ -31,6 +26,31 @@ Use it, and they get more ways to help you.</strong></p>
 <a href="assets/readme/hero-demo-final-app.png"><img src="assets/readme/hero-demo-final-app.png" alt="On the board, OpenCode is in Ready, Antigravity is in Working, and Pi is in Needs attention. In Done, Codex shows an importer diff and Claude Code shows a searchable table of order imports." width="100%"></a>
 
 <p align="center">Claude Code and Codex each returned a single embed line in their terminals. GitSense Chat displays those same replies as a searchable table and a code diff.</p>
+
+<h3 align="center">What else can you do?</h3>
+
+<table align="center">
+  <tr>
+    <td><a href="#resume-faster">Resume faster</a></td>
+    <td>See why Personas don't have to be a gimmick.</td>
+  </tr>
+  <tr>
+    <td><a href="#do-more-with-gitsense-chat">Bring your agents together</a></td>
+    <td>Let your agents help you organize your work.</td>
+  </tr>
+  <tr>
+    <td><a href="#your-tools-your-muscle-memory">Keep using your favorite tools</a></td>
+    <td>Turn agent replies into shortcuts to your existing tools.</td>
+  </tr>
+  <tr>
+    <td><a href="#plan-a-pizza-party">Plan a pizza party</a></td>
+    <td>Watch your agents build an interface you can use.</td>
+  </tr>
+  <tr>
+    <td><a href="#give-each-agent-its-own-csv-file">Give twelve agents twelve spreadsheets</a></td>
+    <td>Let your lead cut through the noise.</td>
+  </tr>
+</table>
 
 ## Designed for humans. Built for AI.
 
