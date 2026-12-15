@@ -28,7 +28,7 @@
 
 ## Quick start
 
-You don't need a model proxy, API gateway, or custom terminal wrapper, so you can keep using your existing terminal setup.
+**You don't need a model proxy, API gateway, or custom terminal wrapper.** Keep using your existing terminal setup.
 
 To start GitSense Chat locally, paste this into your coding agent's terminal:
 
