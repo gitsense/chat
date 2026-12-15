@@ -54,47 +54,33 @@ For a native install, you'll need Node.js, npm and Git. Run `gsc docs install` f
 gsc sessions sync start -d
 ```
 
-**One command, every agent in one place.** Give the first sync a few minutes, then open **Agent sessions**. Browse past and active sessions from Claude Code, Codex, Antigravity, Pi and OpenCode on one page, including sessions from before you installed GitSense Chat. Read their messages or copy the command to resume a session in your terminal.
-
-<a href="assets/readme/agent-sessions-bug-full.webp"><img src="assets/readme/agent-sessions-bug.webp" alt="All sessions on the left shows several agents investigating the same import bug. Pi sessions on the right shows the two files Pi read." width="100%"></a>
-
-On the left, several agents investigate the same import bug. On the right, GitSense Chat's [native Pi support](#do-more-with-pi) shows the two files Pi read. You can also see which files Pi edited and inspect failed tool calls.
-
-### Scale your attention with #needs-attention
-
-A spinner can tell you an agent is busy. It can't tell you which agent is waiting for your answer.
-
-**Tags can.** Ask your agent to run `gsc sessions guide`, then tag its own session, or another agent's, with `needs-attention` or any tag you like. One command shows every session with that tag in a live dashboard:
-
-```bash
-gsc sessions tui --tag needs-attention --view panes --grid 3x3
-```
-
-We tagged five sessions. Four fit comfortably in one tab. Pi didn't.
-
-<table>
-  <tr>
-    <td width="33%" valign="top" align="center"><a href="assets/readme/attention-terminal-tabs.webp"><img src="assets/readme/attention-terminal-tabs.webp" alt="A terminal tab with Claude Code, OpenCode, Antigravity and Codex in a 2×2 grid. Pi also needs an answer, but it's in another tab." width="100%"></a><br><strong>What you see today</strong></td>
-    <td width="33%" valign="top" align="center"><a href="assets/readme/attention-tui-panes.webp"><img src="assets/readme/attention-tui-panes.webp" alt="gsc sessions tui shows all five sessions tagged needs-attention, including Pi, with each agent's question." width="100%"></a><br><strong>Every agent that needs you</strong></td>
-    <td width="33%" valign="top" align="center"><a href="assets/readme/attention-tui-group.webp"><img src="assets/readme/attention-tui-group.webp" alt="After pressing g, a form lists the five sessions by Persona title and harness, ready to create a review Group in GitSense Chat." width="100%"></a><br><strong>Press <code>g</code> to group them</strong></td>
-  </tr>
-</table>
-
-**Same agents. Same terminal.** On the left is what you see today: Pi is waiting in another tab. In the middle, `gsc sessions tui` is built for watching rather than chatting, so every agent that needs you fits in one view. Press `x` to jump to Pi's pane, or `g` to add the sessions to a Group in GitSense Chat.
-
-<a href="assets/readme/attention-chat-group.webp"><img src="assets/readme/attention-chat-group.webp" alt="The same five sessions in the #needs-attention Group in GitSense Chat, each with its own avatar, title and description." width="100%"></a>
-
-**Same agents. More information.** The terminal dashboard solves the scattered-tabs problem, but it's still a wall of text. In GitSense Chat, each session has its own avatar, title and description, so you can find the conversation you need before you read a word. See [Resume faster](#resume-faster) for how to update those details. Click **Add a lead** to have an agent summarize the requests and help you decide what to handle first.
-
-Clearing a session's attention tag removes it from the live dashboard but leaves it in the Group.
+Give the first sync a few minutes, then try the session finder in your terminal.
 
 ### Resume faster
 
-Step away for lunch or switch tasks for a few hours. When you come back, which session were you working in? Where did you leave off?
+```bash
+gsc -r
+```
 
-A session name or tab title can only tell you so much. If you can't remember the rest, you're back to scrolling through a wall of text.
+Find sessions from Claude Code, Codex, Antigravity, Pi and OpenCode, including conversations from before you installed GitSense Chat. Select a session and press `Enter` to see your options. Copy its resume command or, if it's running in Rex or Herdr App, press `x` to jump straight to its pane.
 
-**Your agent already knows.** Before switching tasks, ask it:
+<p align="center"><strong>Watch the tabs change</strong> in Rex and Herdr App.<br>
+<strong>Pause either video</strong> to see how a Persona's title and description give you more to go on than a session name alone.</p>
+
+<table>
+  <tr>
+    <th width="33%">Any terminal</th>
+    <th width="33%">Claude Code in Rex</th>
+    <th width="33%">Codex in Herdr App</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="assets/readme/agent-sessions-tui-resume-full.webp"><img src="assets/readme/agent-sessions-tui-resume.webp" alt="The session finder offers to copy the resume command for an Antigravity session." width="100%"></a><br><a href="assets/readme/agent-sessions-tui-resume-full.webp">Copy a resume command</a> · Screenshot</td>
+    <td align="center"><a href="assets/readme/resume-faster-rex-tui.mp4?raw=true"><img src="assets/readme/resume-faster-rex-tui-play.webp" alt="Watch gsc -r switch to Claude Code's tab in Rex." width="100%"></a><br><a href="assets/readme/resume-faster-rex-tui.mp4?raw=true">Download Rex demo</a> · MP4 · 766 KB · 0:16</td>
+    <td align="center"><a href="assets/readme/resume-faster-herdr-tui.mp4?raw=true"><img src="assets/readme/resume-faster-herdr-tui-play.webp" alt="Watch gsc -r switch to Codex's tab in Herdr App." width="100%"></a><br><a href="assets/readme/resume-faster-herdr-tui.mp4?raw=true">Download Herdr demo</a> · MP4 · 782 KB · 0:16</td>
+  </tr>
+</table>
+
+**Give your agents an identity that evolves with the conversation.** A session name or tab title can only tell you so much. Your agent already knows what you've been working on. Ask it:
 
 > run `gsc sessions guide`, then update your persona
 
@@ -102,37 +88,54 @@ Your agent gives its session an avatar, a descriptive title and a summary of whe
 
 **Changed direction? Made a decision?** Ask your agent to update its Persona again so you have less to remember when you come back.
 
-**Just need a title and description?** Run `gsc -r` to find a session in your terminal.
+### More ways to work
 
-**Using Rex or the Herdr App?** Select a running session, press `Enter`, then `x` to jump straight to its pane.
+You can do all of that without opening GitSense Chat. But you might want to after seeing what else your agents can do.
 
-<p align="center"><strong>Watch the tabs change</strong> as we jump straight to the recording assistant.<br>
-<strong>Pause either video</strong> to see how Persona titles and descriptions give you more to go on than a session name alone.</p>
+Add `--today --dashboard` to `gsc -r` to see today's work in GitSense Chat. Confirm the time range, then open the dashboard in your browser.
+
+```bash
+gsc -r --today --dashboard
+```
 
 <table>
   <tr>
-    <th width="50%">Claude Code in Rex</th>
-    <th width="50%">Codex in Herdr App</th>
+    <td width="40%" valign="top">
+      <strong>Part 1 · More than a spinner</strong>
+      <p>Which of your agents needs an answer? Switch from the default view to Focus, then Tiles. In a 3×2 grid, you can see five familiar panes, each with an avatar, a title and a summary of where things stand.</p>
+      <p>We added <code>--tag demo</code> to show just these five sessions.</p>
+    </td>
+    <td width="60%" align="center"><img src="assets/readme/more-ways-tiles-preview.svg" alt="Storyboard: five agents in a 3×2 grid. Codex is waiting for a retry limit." width="100%"></td>
   </tr>
   <tr>
-    <td align="center"><a href="assets/readme/resume-faster-rex-tui.mp4?raw=true"><img src="assets/readme/resume-faster-rex-tui-play.webp" alt="Watch gsc -r switch to Claude Code's tab in Rex." width="100%"></a><br><a href="assets/readme/resume-faster-rex-tui.mp4?raw=true">Download Rex demo</a> · MP4 · 766 KB · 0:16</td>
-    <td align="center"><a href="assets/readme/resume-faster-herdr-tui.mp4?raw=true"><img src="assets/readme/resume-faster-herdr-tui-play.webp" alt="Watch gsc -r switch to Codex's tab in Herdr App." width="100%"></a><br><a href="assets/readme/resume-faster-herdr-tui.mp4?raw=true">Download Herdr demo</a> · MP4 · 782 KB · 0:16</td>
+    <td width="40%" valign="top">
+      <strong>Part 2 · <a href="#your-tools-your-muscle-memory">Your tools, your muscle memory</a></strong>
+      <p>Click Rex to jump back to Claude Code's terminal. Click a filename in its reply to review that diff in Zed. Compare two agents' tables side by side, then click the spreadsheet icon to open a CSV in Numbers.</p>
+    </td>
+    <td width="60%" align="center"><img src="assets/readme/more-ways-tools-preview.svg" alt="Storyboard: jump to Claude Code in Rex, review a file in Zed or open an agent's CSV in Numbers." width="100%"></td>
+  </tr>
+  <tr>
+    <td width="40%" valign="top">
+      <strong>Part 3 · Give your agents more ways to help</strong>
+      <p>OpenCode's report shows that the largest order eligible for retry is $500. Switch to the <code>needs-attention</code> dashboard. Codex is waiting for a limit.</p>
+      <p>Reply <strong>“Retry eligible orders up to $500.”</strong></p>
+      <p>Codex updates its Persona and removes its tag. Its tile disappears from the dashboard. The session stays in your terminal.</p>
+    </td>
+    <td width="60%" align="center"><img src="assets/readme/more-ways-attention-preview.svg" alt="Storyboard: Codex records the $500 limit and drops out of the needs-attention view." width="100%"></td>
   </tr>
 </table>
 
-**Session no longer running?** Copy its resume command and pick up where you left off.
+To follow a tag instead of a time range, run:
 
-**Need more context?** Have your agents join a **Work in progress** Group in GitSense Chat so you know where to look when you return. See their Personas and read their latest replies.
+```bash
+gsc -r --tag needs-attention --dashboard
+```
 
-**Want to review several sessions together?** As with [#needs-attention](#scale-your-attention-with-needs-attention), select them in `gsc sessions tui` and press `g` to create a Group. There's no need to plan ahead.
-
-<img src="assets/readme/session-personas-video-placeholder.png" alt="Video placeholder: an agent updates its Persona, and its card's harness logo changes to a bug avatar with a title and a description." width="100%">
-
-**Still running?** Jump straight to the agent's pane in Rex or Herdr App. Otherwise, copy its resume command and pick up where you left off.
+You choose the tags. You or any agent that can run `gsc` can add or remove them on other agents' sessions, even across different harnesses.
 
 ### Give your agents a lead
 
-The **#needs-attention** Group brings together agents waiting for your answer. You can also group agents working on the same problem and give them a lead.
+A dashboard shows you who's waiting. Put those sessions in a Group and ask a lead agent: **What does each agent need from me?**
 
 Five agents investigated the same import bug. Instead of reading five transcripts and comparing their findings yourself, you can ask a lead to put the results in a table showing where the agents agree and where they don't.
 
@@ -168,6 +171,10 @@ An agent can name its card, update its status, and move the card to another sect
 ## Do more with Pi
 
 Pi shows what GitSense Chat can do when an agent lets extensions run inside a session. Pi is open source, and [Pi-Brains](#use-pi-with-pi-brains) uses its extension API to wake an idle agent when a message arrives and send a heartbeat to Chat. Neither waiting for a message nor sending a heartbeat requires a model call. We can build the same support for other agents that give extensions that access.
+
+<a href="assets/readme/agent-sessions-bug-full.webp"><img src="assets/readme/agent-sessions-bug.webp" alt="All sessions shows several agents investigating an import bug. Pi sessions shows Pi's reply about the 18 missing orders." width="100%"></a>
+
+On the left, several agents investigate the same import bug. On the right, the **Pi sessions** tab shows why Pi thinks 18 orders were skipped.
 
 **Find out what went wrong.** When a command fails, you can see what Pi ran and which files it read without asking it to retrace its steps. GitSense Chat gets those details from the session log alone. We can bring the same analysis to other agents whose logs include tool calls and their results in a well-documented format.
 

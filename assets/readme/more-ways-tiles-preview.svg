@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <title>Part 1 storyboard: five agents in Tiles</title>
+  <rect width="800" height="450" rx="18" fill="#101820"/>
+  <g font-family="Arial,sans-serif" fill="#f1f5f9">
+    <text x="28" y="45" font-size="20" fill="#9cb2c5">01 / STORYBOARD</text>
+    <text x="772" y="45" text-anchor="end" font-size="23">Default → Focus → <tspan fill="#62e0bb" font-weight="bold">Tiles</tspan></text>
+    <g fill="#1d2b38" stroke="#405264" stroke-width="2">
+      <rect x="26" y="78" width="240" height="158" rx="12"/>
+      <rect x="280" y="78" width="240" height="158" rx="12" stroke="#ffbd66" fill="#342c25"/>
+      <rect x="534" y="78" width="240" height="158" rx="12"/>
+      <rect x="26" y="251" width="240" height="158" rx="12"/>
+      <rect x="280" y="251" width="240" height="158" rx="12"/>
+      <rect x="534" y="251" width="240" height="158" rx="12" stroke-dasharray="7 8" fill="none"/>
+    </g>
+    <g font-size="21" fill="#a8bfd3"><text x="42" y="115">Claude Code</text><text x="296" y="115" fill="#ffbd66">Codex</text><text x="550" y="115">Pi</text><text x="42" y="288">Antigravity</text><text x="296" y="288">OpenCode</text></g>
+    <g font-size="24" font-weight="bold"><text x="42" y="159">Duplicate orders</text><text x="296" y="159">Retry limit</text><text x="550" y="159">Orders API</text><text x="42" y="332">Order imports</text><text x="296" y="332">Failed orders</text></g>
+    <g font-size="21" fill="#62e0bb"><text x="42" y="204">3 files to review</text><text x="296" y="204" fill="#ffbd66">Needs your input</text><text x="550" y="204">3 pages updated</text><text x="42" y="377">1,230 imported</text><text x="296" y="377">12 eligible for retry</text></g>
+  </g>
+</svg>

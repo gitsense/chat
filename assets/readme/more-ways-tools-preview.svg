@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <title>Part 2 storyboard: open work in Rex, Zed and Numbers</title>
+  <rect width="800" height="450" rx="18" fill="#101820"/>
+  <g font-family="Arial,sans-serif" fill="#f1f5f9">
+    <text x="28" y="45" font-size="20" fill="#9cb2c5">02 / STORYBOARD</text>
+    <text x="772" y="45" text-anchor="end" font-size="23">GitSense Chat → Your tools</text>
+    <g fill="#1d2b38"><rect x="26" y="78" width="748" height="102" rx="12"/><rect x="26" y="193" width="748" height="102" rx="12"/><rect x="26" y="308" width="748" height="102" rx="12"/></g>
+    <g font-size="21" fill="#a8bfd3"><text x="49" y="115">Claude Code · Terminal pane</text><text x="49" y="230">Claude Code · Review changes</text><text x="49" y="345">OpenCode · Filter and sort</text></g>
+    <g font-size="27" font-weight="bold"><text x="49" y="155">Fix duplicate orders</text><text x="49" y="270">webhooks.py</text><text x="49" y="385">failures.csv</text></g>
+    <g font-size="30" font-weight="bold" fill="#62e0bb"><text x="545" y="140">→ Rex</text><text x="545" y="255">→ Zed</text><text x="545" y="370">→ Numbers</text></g>
+  </g>
+</svg>

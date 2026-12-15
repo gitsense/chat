@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <title>Part 3 storyboard: a decision clears an attention tag</title>
+  <rect width="800" height="450" rx="18" fill="#101820"/>
+  <g font-family="Arial,sans-serif" fill="#f1f5f9">
+    <text x="28" y="45" font-size="20" fill="#9cb2c5">03 / STORYBOARD</text>
+    <text x="772" y="45" text-anchor="end" font-size="23" fill="#ffbd66">#needs-attention</text>
+    <rect x="26" y="78" width="748" height="107" rx="12" stroke="#ffbd66" stroke-width="2" fill="#342c25"/>
+    <text x="48" y="118" font-size="22" fill="#ffbd66">Codex · Retry failed orders</text>
+    <text x="48" y="159" font-size="27">What’s the maximum order value I can retry?</text>
+    <rect x="203" y="206" width="571" height="73" rx="12" fill="#244361"/>
+    <text x="227" y="252" font-size="26">You: Retry eligible orders up to $500.</text>
+    <rect x="26" y="300" width="748" height="110" rx="12" stroke="#405264" stroke-width="2" stroke-dasharray="7 8" fill="none"/>
+    <text x="400" y="345" font-size="26" text-anchor="middle" fill="#62e0bb">Codex clears its tag and leaves this view.</text>
+    <text x="400" y="383" font-size="22" text-anchor="middle" fill="#a8bfd3">The session stays in your terminal.</text>
+  </g>
+</svg>
