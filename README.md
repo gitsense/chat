@@ -92,11 +92,13 @@ Find sessions from Claude Code, Codex, Antigravity, Pi and OpenCode, including c
   </tr>
 </table>
 
-**Want to bring several sessions together?** In `gsc -r`, select them with `Tab` and press `g` to create a Group in GitSense Chat.
+**Go beyond tabs and panes.** As tabs and panes multiply, it gets harder to see how your work fits together. GitSense Chat gives you a visual, interactive workspace to organize your agents, regardless of where they're running.
 
-**Go beyond tabs and panes.** Organize your agents around the work, regardless of where they're running.
+**Explore new ways to follow the work.** Start with `gsc -r` in your terminal, select your sessions with `Tab` and press `g` to create a GitSense Chat Group.
 
-Bring related conversations together across terminals. Arrange them into sections or add the same session to multiple Groups. You can find the agent waiting for your retry limit in both **Active** and **Order Processing**.
+Think of a Group as a breakout room and a control room rolled into one. Bring related conversations together, watch the work unfold and decide what needs your attention next.
+
+Organize your agents into sections, use a Kanban board or create a layout that works for you. The same agent can even participate in multiple Groups.
 
 <img src="assets/readme/resume-faster-group-preview.svg" alt="Storyboard: the Order Processing Group puts two order reports side by side, with code and documentation changes below and Codex's retry question on the right. Rex and Herdr App links focus the corresponding terminal panes." width="100%">
 
