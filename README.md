@@ -112,6 +112,8 @@ Review the matches and press `Enter` to create the Group and start a Pi lead. In
 
 **Five panes. Two terminals. Together.** Click **Rex** or **Herdr App** to jump straight to the agent you want to resume. Your terminal layouts stay exactly as you left them.
 
+**Prefer to do it yourself?** Drag and drop cards between sections. Or ask your lead to move them for you. You and your agents work on the same board.
+
 **Your agents can even move themselves.** Ask them to move into **Needs review** when they're ready for feedback or **Done** when their work is complete. That's what we mean by [**Designed for humans. Built for AI.**](#designed-for-humans-built-for-ai)
 
 ### More ways to work
