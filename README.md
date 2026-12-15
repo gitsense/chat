@@ -2,6 +2,9 @@
 
 <p align="center">GitSense Chat is a local web app for working with the agents you already use. They stay in their terminals. In GitSense Chat, you can see what needs your attention, coordinate handoffs, and review what your agents produce.</p>
 
+<p align="center"><strong>Stop using GitSense Chat and your agents keep working.<br>
+Use it, and they get more ways to help you.</strong></p>
+
 <p align="center">
   <a href="#designed-for-humans-built-for-ai">Why GitSense Chat?</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
@@ -58,8 +61,6 @@ With a few agents, spinners and bells can help. With five, you're switching betw
     </td>
   </tr>
 </table>
-
-**Stop using GitSense Chat and your agents keep working. Use it, and they get more ways to help you.**
 
 ## Quick start
 
