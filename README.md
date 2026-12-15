@@ -5,6 +5,8 @@
 <p align="center"><strong>Stop using GitSense Chat and your agents keep working.<br>
 Use it, and they get more ways to help you.</strong></p>
 
+---
+
 <p align="center">
   <a href="#designed-for-humans-built-for-ai">Why GitSense Chat?</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
