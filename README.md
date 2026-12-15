@@ -10,7 +10,7 @@
   <a href="#workflows">Workflows</a> &nbsp;·&nbsp;
   <a href="#plan-a-pizza-party">Plan a pizza party</a> &nbsp;·&nbsp;
   <a href="#give-each-agent-its-own-csv-file">Agent spreadsheets</a> &nbsp;·&nbsp;
-  <a href="#your-tools-your-muscle-memory">Your tools</a> &nbsp;·&nbsp;
+  <a href="#more-ways-to-work">Your tools</a> &nbsp;·&nbsp;
   <a href="#security">Security</a>
 </p>
 
@@ -94,72 +94,63 @@ Find sessions from Claude Code, Codex, Antigravity, Pi and OpenCode, including c
 
 **Go beyond tabs and panes.** As tabs and panes multiply, it gets harder to see how your work fits together. GitSense Chat gives you a visual, interactive workspace to organize your agents, regardless of where they're running.
 
-**Explore new ways to follow the work.** Think of a GitSense Chat Group as a breakout room and a control room rolled into one. Bring related conversations together, watch the work unfold and decide what needs your attention next.
+**Explore new ways to follow your work and pick up where you left off.** Think of a GitSense Chat Group as a breakout room and a control room rolled into one.
 
-In `gsc -r`, select sessions with `Tab` and press `g` to create a Group. If you've already tagged your work, you can bring those sessions together and give them a lead in one step. We tagged five sessions `active`:
+To create a Group, run `gsc -r`, select sessions with `Tab` and press `g`. **Want help managing it?** If you've tagged your work, you can create a Group and bring in a lead with one command. We tagged five sessions `active`:
 
 ```bash
 gsc -r --tag active --group-with-lead
 ```
 
-Review the matches and press `Enter` to create the Group and start a Pi lead. In the demo, we ask the lead to bring our guide into the new Group. **The guide is an agent, too.** It stays in the original Group while we use it in the new one.
+Review the matches and press `Enter` to create the Group and start a Pi lead. Then tell the lead how you want to organize the board, or ask for suggestions.
 
-**Let your lead help.** Tell it how you want to organize the work. Not sure? Just ask for suggestions.
+<table>
+  <tr>
+    <th width="50%">1. Create a Group</th>
+    <th width="50%">2. Work with your lead</th>
+  </tr>
+  <tr>
+    <td valign="top">
+      <img src="assets/readme/resume-faster-create-preview.svg" alt="Storyboard: five sessions tagged active in the terminal become the Order Processing Group." width="100%">
+      <p><strong>Five agents. Two terminals. Together.</strong> We bring the five sessions into one Group, then ask the lead to bring our demo guide along. The guide is an agent, too. It now appears in both Groups.</p>
+    </td>
+    <td valign="top">
+      <img src="assets/readme/resume-faster-lead-preview.svg" alt="Storyboard: the lead puts two reports side by side, changes below and the retry decision on the right." width="100%">
+      <p><strong>Describe how you want to work.</strong> We ask the lead to organize the board, drag the failure report into the decision panel, then ask the lead to move it back. You and your agents work on the same board.</p>
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2">3. Resume faster in GitSense Chat</th>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <p><strong>Not all work needs to continue in the terminal.</strong> Pi has been stopped since before we created the Group, but we can still review its documentation changes in Zed. What if the guide leaves a question unanswered?</p>
+      <img src="assets/readme/resume-faster-pi-preview.svg" alt="Storyboard: review Pi’s documentation while it’s stopped, start the same session in tmux and ask a follow-up from its card." width="100%">
+      <p><strong>Pick up right where you are.</strong> Click <strong>Stopped</strong> on Pi’s card to start the same session in tmux. Ask your question and read the reply without leaving GitSense Chat.</p>
+    </td>
+  </tr>
+</table>
 
-> Put the two reports side by side, with the code and documentation changes below. Keep anything waiting for my decision in a panel on the right.
-
-<img src="assets/readme/resume-faster-group-preview.svg" alt="Storyboard: the Order Processing Group puts two order reports side by side, with code and documentation changes below and Codex's retry question on the right. Rex and Herdr App links focus the corresponding terminal panes." width="100%">
-
-**Five panes. Two terminals. Together.** Click **Rex** or **Herdr App** to jump straight to the agent you want to resume. Your terminal layouts stay exactly as you left them.
-
-**Prefer to do it yourself?** Drag and drop cards between sections. Or ask your lead to move them for you. You and your agents work on the same board.
+**Prefer your terminal?** Click **Rex** or **Herdr App** on a running agent's card to jump straight to its pane.
 
 **Your agents can even move themselves.** Ask them to move into **Needs review** when they're ready for feedback or **Done** when their work is complete. That's what we mean by [**Designed for humans. Built for AI.**](#designed-for-humans-built-for-ai)
 
 ### More ways to work
 
-A **Group** lets you choose **who to follow**. A **Dashboard** lets you choose **what to follow**. Sessions appear and disappear as they start or stop matching your filters.
-
-Add `--today --dashboard` to `gsc -r` to see today's work in GitSense Chat. Confirm the time range, then open the dashboard in your browser.
-
-```bash
-gsc -r --today --dashboard
-```
-
 <table>
   <tr>
     <td width="40%" valign="top">
-      <strong>Part 1 · More than a spinner</strong>
-      <p>See all your agents in a familiar tiled layout, regardless of which tab or terminal they're running in. Each pane shows an avatar, a title and a summary of where things stand. <strong>You pick how many to watch at once.</strong></p>
-      <p>We added <code>--tag demo</code> to show just these five sessions.</p>
-    </td>
-    <td width="60%" align="center"><img src="assets/readme/more-ways-tiles-preview.svg" alt="Storyboard: five agents in a 3×2 grid. Codex is waiting for a retry limit." width="100%"></td>
-  </tr>
-  <tr>
-    <td width="40%" valign="top">
-      <strong>Part 2 · <a href="#your-tools-your-muscle-memory">Your tools, your muscle memory</a></strong>
-      <p>Click Rex to jump back to Claude Code's terminal. Click a filename in its reply to review that diff in Zed. Compare two agents' tables side by side, then click the spreadsheet icon to open a CSV in Numbers.</p>
+      <strong>Your tools, your muscle memory.</strong>
+      <p>Compare the import and failure reports side by side in GitSense Chat. Prefer a spreadsheet? Click the spreadsheet icon to open the CSV in Numbers.</p>
+      <p>Click a filename in Claude Code’s reply to review the diff in Zed, or click Rex to jump back to the terminal.</p>
     </td>
     <td width="60%" align="center"><img src="assets/readme/more-ways-tools-preview.svg" alt="Storyboard: jump to Claude Code in Rex, review a file in Zed or open an agent's CSV in Numbers." width="100%"></td>
   </tr>
-  <tr>
-    <td width="40%" valign="top">
-      <strong>Part 3 · Give your agents more ways to help</strong>
-      <p>OpenCode's report shows that the largest order eligible for retry is $500. Switch to the <code>needs-attention</code> dashboard. Codex is waiting for a limit.</p>
-      <p>Reply <strong>“Retry eligible orders up to $500.”</strong></p>
-      <p>Codex updates its Persona and removes its tag. Its tile disappears from the dashboard. The session stays in your terminal.</p>
-    </td>
-    <td width="60%" align="center"><img src="assets/readme/more-ways-attention-preview.svg" alt="Storyboard: Codex records the $500 limit and drops out of the needs-attention view." width="100%"></td>
-  </tr>
 </table>
 
-To follow a tag instead of a time range, run:
+**Use different tools?** Ask your agent:
 
-```bash
-gsc -r --tag needs-attention --dashboard
-```
-
-You choose the tags. You or any agent that can run `gsc` can add or remove them on other agents' sessions, even across different harnesses.
+> Run `gsc experts guide editors`, then help me set up my editor, diff viewer and spreadsheet app.
 
 ## Designed for humans. Built for AI.
 
@@ -250,12 +241,6 @@ In the demo, you turn on remote updates and ask the lead, "We're choosing betwee
 <p align="center"><a href="assets/readme/csv-agents-demo.mp4?raw=true">Download</a> · MP4 · 15.2 MB · 4:32</p>
 
 <a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/csv-agents-focus-play.webp" alt="Watch the CSV agents demo: Focus view shows four selected tables in their original sections." width="100%"></a>
-
-## Your tools, your muscle memory
-
-Read a diff on the board or open it in Zed. Sort a table in GitSense Chat or open the CSV in Numbers. Register your editor, diff viewer and spreadsheet app once, and GitSense Chat can open files, diffs and tables in them. Ask your agent:
-
-> Run `gsc experts guide editors`, then help me set up my editor, diff viewer and spreadsheet app.
 
 ## Runtime details
 

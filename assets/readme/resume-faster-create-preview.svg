@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <title>Create a Group from five tagged sessions</title>
+  <rect width="800" height="450" rx="18" fill="#101820"/>
+  <g font-family="Arial,sans-serif" fill="#f1f5f9">
+    <text x="30" y="47" font-size="21" fill="#a8bfd3">01 / STORYBOARD</text>
+    <text x="770" y="47" font-size="22" text-anchor="end">Terminal → GitSense Chat</text>
+    <rect x="28" y="77" width="744" height="69" rx="10" fill="#080f16"/>
+    <text x="48" y="121" font-family="monospace" font-size="28" fill="#62e0bb">$ gsc -r --tag active --group-with-lead</text>
+    <g fill="#1d2b38"><rect x="28" y="170" width="312" height="250" rx="12"/><rect x="400" y="170" width="372" height="250" rx="12"/></g>
+    <g font-size="26"><text x="49" y="209" fill="#62e0bb">5 tagged active</text><text x="49" y="250">Claude Code</text><text x="49" y="285">Codex</text><text x="49" y="320">Pi</text><text x="49" y="355">Antigravity</text><text x="49" y="390">OpenCode</text></g>
+    <text x="370" y="305" text-anchor="middle" fill="#62e0bb" font-size="42">→</text>
+    <text x="425" y="211" font-size="21" fill="#a8bfd3">NEW GROUP</text>
+    <text x="425" y="263" font-size="32" font-weight="bold">Order Processing</text>
+    <text x="425" y="307" font-size="25">Five sessions + a Pi lead</text>
+    <text x="425" y="380" font-size="26" fill="#62e0bb">+ Demo Guide</text>
+  </g>
+</svg>

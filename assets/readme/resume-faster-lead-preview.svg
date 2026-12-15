@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <title>Work with your lead on the Order Processing board</title>
+  <rect width="800" height="450" rx="18" fill="#101820"/>
+  <g font-family="Arial,sans-serif" fill="#f1f5f9">
+    <text x="30" y="47" font-size="21" fill="#a8bfd3">02 / STORYBOARD</text>
+    <text x="770" y="47" font-size="22" text-anchor="end">Order Processing</text>
+    <rect x="28" y="77" width="744" height="69" rx="10" fill="#244361"/>
+    <text x="48" y="120" font-size="26">“Move the failure report back alongside the import report.”</text>
+    <g font-size="20" fill="#a8bfd3"><text x="28" y="191">REPORTS</text><text x="28" y="329">CHANGES TO REVIEW</text><text x="540" y="191" fill="#ffbd66">YOUR DECISION</text></g>
+    <g fill="#1d2b38"><rect x="28" y="208" width="236" height="81" rx="10"/><rect x="280" y="208" width="236" height="81" rx="10" stroke="#62e0bb" stroke-width="3"/><rect x="28" y="344" width="236" height="76" rx="10"/><rect x="280" y="344" width="236" height="76" rx="10"/><rect x="540" y="208" width="232" height="212" rx="10" fill="#342c25" stroke="#ffbd66"/></g>
+    <g font-size="25"><text x="46" y="257">1,248 orders</text><text x="298" y="257" fill="#62e0bb">18 failures</text><text x="46" y="391">Duplicate order fix</text><text x="298" y="391">Orders API guide</text><text x="560" y="257" fill="#ffbd66">Retry approval</text><text x="560" y="317">What’s the limit</text><text x="560" y="350">per order?</text></g>
+  </g>
+</svg>
