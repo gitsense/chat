@@ -90,7 +90,7 @@ Find sessions from Claude Code, Codex, Antigravity, Pi and OpenCode, including c
   </tr>
 </table>
 
-**Need more to work with?** Your terminal organizes agents into workspaces, tabs and panes. GitSense Chat lets you organize them around the work.
+**Go beyond tabs and panes.** Organize your agents around the work, regardless of where they're running.
 
 Bring related conversations together across terminals. Arrange them into sections or add the same session to multiple Groups. You can find the agent waiting for your retry limit in both **Active** and **Order Processing**.
 
