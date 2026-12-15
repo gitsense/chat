@@ -13,10 +13,10 @@ Use it, and they get more ways to help you.</strong></p>
   <a href="#resume-faster">Resume faster</a> &nbsp;·&nbsp;
   <a href="#do-more-with-gitsense-chat">Do more with GitSense Chat</a> &nbsp;·&nbsp;
   <a href="#your-tools-your-muscle-memory">Your tools</a> &nbsp;·&nbsp;
-  <a href="#do-more-with-pi">Do more with Pi</a> &nbsp;·&nbsp;
-  <a href="#workflows">Workflows</a> &nbsp;·&nbsp;
+  <a href="#your-agents-can-do-more-than-you-think">More examples</a> &nbsp;·&nbsp;
   <a href="#plan-a-pizza-party">Plan a pizza party</a> &nbsp;·&nbsp;
   <a href="#give-each-agent-its-own-csv-file">Agent spreadsheets</a> &nbsp;·&nbsp;
+  <a href="#do-more-with-pi">Do more with Pi</a> &nbsp;·&nbsp;
   <a href="#security">Security</a>
 </p>
 
@@ -134,7 +134,7 @@ Find sessions from Claude Code, Codex, Antigravity, Pi and OpenCode, including c
 
 Found the sessions you want to work with? Select them with `Tab` in `gsc -r` and press `g` to bring them together in a Group. Your agents stay in their terminals.
 
-**Want help coordinating the work?** We tagged five sessions `active` so we could bring them together and give them a lead with one command:
+**Want help coordinating the work?** Ask your agents to update their Personas and tag themselves `active`. Then bring them together and give them a lead with one command:
 
 ```bash
 gsc -r --tag active --group-with-lead
@@ -191,35 +191,17 @@ Review the matches and press `Enter` to create the Group and start a Pi lead.
 
 **Prefer different tools?** Choose an editor, diff viewer or spreadsheet app from the dropdowns in Chat. If yours isn't listed, copy the setup prompt and give it to your agent.
 
-## Do more with Pi
+## Your agents can do more than you think
 
-Pi shows what GitSense Chat can do when an agent lets extensions run inside a session. Pi is open source, and [Pi-Brains](#use-pi-with-pi-brains) uses its extension API to wake an idle agent when a message arrives and send a heartbeat to Chat. Neither waiting for a message nor sending a heartbeat requires a model call. We can build the same support for other agents that give extensions that access.
+You can use the board to tell your agents what to do next. Your agents can also use it to show you what deserves a closer look.
 
-<a href="assets/readme/agent-sessions-bug-full.webp"><img src="assets/readme/agent-sessions-bug.webp" alt="All sessions shows several agents investigating an import bug. Pi sessions shows Pi's reply about the 18 missing orders." width="100%"></a>
+<a id="workflows"></a>
 
-On the left, several agents investigate the same import bug. On the right, the **Pi sessions** tab shows why Pi thinks 18 orders were skipped.
+### Plan a pizza party
 
-**Find out what went wrong.** When a command fails, you can see what Pi ran and which files it read without asking it to retrace its steps. GitSense Chat gets those details from the session log alone. We can bring the same analysis to other agents whose logs include tool calls and their results in a well-documented format.
+**You drive the workflow.** Pick your toppings, click **Add** and watch your pizza appear in **Your Order**. Change your mind? **Add** and **Reset** run local programs without waking a model. Once the lead approves the order, **Restaurants** shows options you can sort and filter.
 
-<table>
-  <tr>
-    <td width="33%" valign="top" align="center"><a href="assets/pi-session-files.png"><img src="assets/readme/pi-session-files-thumb.webp" alt="Pi's file tree shows read and edit activity." width="100%"></a><br><strong>See which files Pi read or edited</strong></td>
-    <td width="33%" valign="top" align="center"><a href="assets/pi-session-error.png"><img src="assets/readme/pi-session-error-thumb.webp" alt="A failed tool call expanded to show the command Pi ran." width="100%"></a><br><strong>Inspect a failed command</strong></td>
-    <td width="33%" valign="top" align="center"><a href="assets/pi-session-search.png"><img src="assets/readme/pi-session-search-thumb.webp" alt="A search for inbox.go shows matching tool calls in a Pi session." width="100%"></a><br><strong>Find a past tool call</strong></td>
-  </tr>
-</table>
-
-**Ask focused questions about a session.** On a Pi session's Overview, choose a saved analyzer such as Change Review, Risk and Impact, or Tests and Validation. Session Insights uses the session log to help you investigate failed commands, recovery attempts and verification after edits.
-
-## Workflows
-
-Skills teach an agent how to do a task. Workflows shape how people and agents work through it together.
-
-A workflow is a folder of plain-text instructions and optional small programs. It can set up the board, give agents steps that need their judgment, and run programs for steps like adding items or updating the board. The workflow can also specify whose approval a step needs.
-
-## Plan a pizza party
-
-Yes, a pizza party. Pick your toppings and save your pizzas to **Your Order**. **Add** and **Reset** run local programs without waking a model. Once the lead approves the order, **Restaurants** shows options you can sort and filter.
+Skills teach an agent how to do a task. Workflows shape how people and agents work through it together. Here, the workflow sets up the board and tells the agents when to wait for approval.
 
 <table>
   <tr>
@@ -241,13 +223,15 @@ Yes, a pizza party. Pick your toppings and save your pizzas to **Your Order**. *
 
 [More recipes for working with your agents](https://github.com/gitsense/workflows)
 
-## Give each agent its own CSV file
+### Give each agent its own CSV file
 
-**Twelve spreadsheets, twelve agents. Which one do you ask?** One agent per spreadsheet sounds like a nightmare, and without a way to manage them, it is. Twelve panes or terminal tabs get hard to follow, even after you rename them.
+**Let your lead cut through the noise.** Twelve agents have twelve spreadsheets. You need to choose between two vendors. Which sheets should you look at first?
 
-In GitSense Chat, every agent stays on the board by name and section, and each card shows its latest answer: a short summary of what it knows, or its full table. Fold the ones you don't need, focus on the few you do, and ask the owner when you need an answer. Not sure who to ask? Ask your lead. It reads every agent's summary and builds a map of who knows what.
+Each agent's card shows a summary or an interactive table. The lead reads the summaries to learn who knows what. Turn on remote updates and ask:
 
-In the demo, you turn on remote updates and ask the lead, "We're choosing between Fernhollow and Plinthdesk. Add the four sheets I should review." It adds four sheets to Focus view and tells you what to look at in each one.
+> We're choosing between Fernhollow and Plinthdesk. Add the four sheets I should review.
+
+The lead brings those four tables into Focus view and tells you what to look for in each one. You can sort and filter the data yourself or ask the agent responsible for a sheet a follow-up question.
 
 <table>
   <tr>
@@ -259,6 +243,26 @@ In the demo, you turn on remote updates and ask the lead, "We're choosing betwee
 <p align="center"><a href="assets/readme/csv-agents-demo.mp4?raw=true">Download</a> · MP4 · 15.2 MB · 4:32</p>
 
 <a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/csv-agents-focus-play.webp" alt="Watch the CSV agents demo: Focus view shows four selected tables in their original sections." width="100%"></a>
+
+## Do more with Pi
+
+Pi shows what GitSense Chat can do when an agent lets extensions run inside a session. Pi is open source, and [Pi-Brains](#use-pi-with-pi-brains) uses its extension API to wake an idle agent when a message arrives and send a heartbeat to Chat. Neither waiting for a message nor sending a heartbeat requires a model call. We can build the same support for other agents that give extensions that access.
+
+<a href="assets/readme/agent-sessions-bug-full.webp"><img src="assets/readme/agent-sessions-bug.webp" alt="All sessions shows several agents investigating an import bug. Pi sessions shows Pi's reply about the 18 missing orders." width="100%"></a>
+
+On the left, several agents investigate the same import bug. On the right, the **Pi sessions** tab shows why Pi thinks 18 orders were skipped.
+
+**Find out what went wrong.** When a command fails, you can see what Pi ran and which files it read without asking it to retrace its steps. GitSense Chat gets those details from the session log alone. We can bring the same analysis to other agents whose logs include tool calls and their results in a well-documented format.
+
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center"><a href="assets/pi-session-files.png"><img src="assets/readme/pi-session-files-thumb.webp" alt="Pi's file tree shows read and edit activity." width="100%"></a><br><strong>See which files Pi read or edited</strong></td>
+    <td width="33%" valign="top" align="center"><a href="assets/pi-session-error.png"><img src="assets/readme/pi-session-error-thumb.webp" alt="A failed tool call expanded to show the command Pi ran." width="100%"></a><br><strong>Inspect a failed command</strong></td>
+    <td width="33%" valign="top" align="center"><a href="assets/pi-session-search.png"><img src="assets/readme/pi-session-search-thumb.webp" alt="A search for inbox.go shows matching tool calls in a Pi session." width="100%"></a><br><strong>Find a past tool call</strong></td>
+  </tr>
+</table>
+
+**Ask focused questions about a session.** On a Pi session's Overview, choose a saved analyzer such as Change Review, Risk and Impact, or Tests and Validation. Session Insights uses the session log to help you investigate failed commands, recovery attempts and verification after edits.
 
 ## Runtime details
 
