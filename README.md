@@ -54,7 +54,17 @@ For a native install, you'll need Node.js, npm and Git. Run `gsc docs install` f
 gsc sessions sync start -d
 ```
 
-Give the first sync a few minutes, then try the session finder in your terminal.
+Give the first sync a few minutes.
+
+### Personas without the gimmick
+
+**Give the work an identity, not just the agent.** Simply ask:
+
+> run `gsc sessions guide`, then update your persona
+
+Your agent picks an avatar, a title and a description based on what you've been working on. Ask again as the work evolves.
+
+Want your agent to be a project manager, code reviewer or personal assistant? You can do that, too.
 
 ### Resume faster
 
@@ -79,14 +89,6 @@ Find sessions from Claude Code, Codex, Antigravity, Pi and OpenCode, including c
     <td align="center"><a href="assets/readme/resume-faster-herdr-tui.mp4?raw=true"><img src="assets/readme/resume-faster-herdr-tui-play.webp" alt="Watch gsc -r switch to Codex's tab in Herdr App." width="100%"></a><br><a href="assets/readme/resume-faster-herdr-tui.mp4?raw=true">Download Herdr demo</a> · MP4 · 782 KB · 0:16</td>
   </tr>
 </table>
-
-**Give your agents an identity that evolves with the conversation.** A session name or tab title can only tell you so much. Your agent already knows what you've been working on. Ask it:
-
-> run `gsc sessions guide`, then update your persona
-
-Your agent gives its session an avatar, a descriptive title and a summary of where things stand.
-
-**Changed direction? Made a decision?** Ask your agent to update its Persona again so you have less to remember when you come back.
 
 ### More ways to work
 
