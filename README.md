@@ -36,9 +36,9 @@ With a few agents, spinners and bells can help. With five, you're switching betw
 <table>
   <tr>
     <td width="40%" valign="top">
-      <strong>Follow your agents' work</strong>
+      <strong>More than spinners and bells</strong>
       <p>Each card represents an agent. Its avatar and title help you recognize the work at a glance.</p>
-      <p>Watch an agent name its card <strong>Planner</strong> and mark its plan ready for review. When you approve the plan, the agent moves its card to <strong>Approved</strong>.</p>
+      <p>Watch an agent name its card <strong>Planner</strong> and move it to <strong>Approved</strong> when you approve its plan.</p>
     </td>
     <td width="60%" valign="top">
       <a href="assets/follow-your-agents-work.mp4?raw=true"><img src="assets/follow-your-agents-work-play.webp" alt="Watch the Planner move its card to Approved after you reply in Chat." width="100%"></a><br>
@@ -47,8 +47,10 @@ With a few agents, spinners and bells can help. With five, you're switching betw
   </tr>
   <tr>
     <td width="40%" valign="top">
-      <a id="build-hello-world-together"></a><strong>Build Hello World together</strong>
-      <p>You choose the steps. Claude coordinates the handoffs, and your agents share the source, diff and sign-off on the board.</p>
+      <a id="build-hello-world-together"></a><strong>You conduct. Claude coordinates. Your agents deliver.</strong>
+      <p>Watch them build Hello World together to see how you can direct the work without managing every handoff.</p>
+      <p>Pi writes the program. Codex builds on it. Antigravity reviews the changes. You set the pace, and Claude takes care of the coordination.</p>
+      <p><strong>Follow every step and review what each agent produces, all from the same board.</strong></p>
     </td>
     <td width="60%" valign="top">
       <a href="assets/readme/hello-world-final-board.webp"><img src="assets/readme/hello-world-final-board.webp" alt="The finished hello-world board with Status and Artifacts above the Rust source, diff, and sign-off." width="100%"></a><br>
