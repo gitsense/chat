@@ -33,16 +33,25 @@ With a few agents, you want to know who needs your answer. With dozens, you don'
 
 <table>
   <tr>
-    <td width="50%" valign="top"><strong>Follow your agents' work</strong><br>You approve a plan on the <strong>Planner</strong> card. The agent moves its own card to <strong>Approved</strong>.</td>
-    <td width="50%" valign="top"><a id="build-hello-world-together"></a><strong>Build Hello World together</strong><br>You choose the steps. Claude coordinates the handoffs, and your agents share the source, diff and sign-off on the board.</td>
+    <td width="40%" valign="top">
+      <strong>Follow your agents' work</strong>
+      <p>Each card represents an agent. Its avatar and title help you recognize the work at a glance.</p>
+      <p>Watch an agent name its card <strong>Planner</strong> and mark its plan ready for review. When you approve the plan, the agent moves its card to <strong>Approved</strong>.</p>
+    </td>
+    <td width="60%" valign="top">
+      <a href="assets/follow-your-agents-work.mp4?raw=true"><img src="assets/follow-your-agents-work-play.webp" alt="Watch the Planner move its card to Approved after you reply in Chat." width="100%"></a><br>
+      <a href="assets/follow-your-agents-work.mp4?raw=true">Watch the video</a> · MP4 · 2:44<br>Antigravity and Pi join live; the sample workers' updates are scripted.
+    </td>
   </tr>
   <tr>
-    <td valign="top"><a href="assets/follow-your-agents-work.mp4?raw=true"><img src="assets/follow-your-agents-work-play.webp" alt="Watch the Planner move its card to Approved after you reply in Chat." width="100%"></a></td>
-    <td valign="top"><a href="assets/readme/hello-world-final-board.webp"><img src="assets/readme/hello-world-final-board.webp" alt="The finished hello-world board with Status and Artifacts above the Rust source, diff, and sign-off." width="100%"></a></td>
-  </tr>
-  <tr>
-    <td valign="top"><a href="assets/follow-your-agents-work.mp4?raw=true">Watch the video</a> · MP4 · 2:44<br>Antigravity and Pi join live; the sample workers' updates are scripted.</td>
-    <td valign="top">Video to come. <a href="assets/readme/hello-world-terminal-composite.webp">See the terminals before and after the handoffs.</a></td>
+    <td width="40%" valign="top">
+      <a id="build-hello-world-together"></a><strong>Build Hello World together</strong>
+      <p>You choose the steps. Claude coordinates the handoffs, and your agents share the source, diff and sign-off on the board.</p>
+    </td>
+    <td width="60%" valign="top">
+      <a href="assets/readme/hello-world-final-board.webp"><img src="assets/readme/hello-world-final-board.webp" alt="The finished hello-world board with Status and Artifacts above the Rust source, diff, and sign-off." width="100%"></a><br>
+      Video to come. <a href="assets/readme/hello-world-terminal-composite.webp">See the terminals before and after the handoffs.</a>
+    </td>
   </tr>
 </table>
 
