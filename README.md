@@ -29,7 +29,7 @@
 
 ## Designed for humans. Built for AI.
 
-With a few agents, spinners and bells can help. With five, you're switching between tabs. With a dozen, you're managing the work as much as you're doing it.
+With a few agents, spinners and bells can help. With five, you're switching between tabs to see what all those spinners mean. With a dozen, you're managing the work as much as you're doing it.
 
 **Let your agents help you manage it.** Start by asking them to [make their work easier to recognize](#ask-your-agent-to-help-you). Then ask them to keep you up to date on the board and coordinate handoffs with each other.
 
