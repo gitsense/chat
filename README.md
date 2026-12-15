@@ -90,9 +90,17 @@ Find sessions from Claude Code, Codex, Antigravity, Pi and OpenCode, including c
   </tr>
 </table>
 
+**Need more to work with?** Your terminal organizes agents into workspaces, tabs and panes. GitSense Chat lets you organize them around the work.
+
+Bring related conversations together across terminals. Arrange them into sections or add the same session to multiple Groups. You can find the agent waiting for your retry limit in both **Active** and **Order Processing**.
+
+<img src="assets/readme/resume-faster-group-preview.svg" alt="Storyboard: the Order Processing Group puts two order reports side by side, with code and documentation changes below and Codex's retry question on the right. Rex and Herdr App links focus the corresponding terminal panes." width="100%">
+
+**Five panes. Two terminals. Together.** Click **Rex** or **Herdr App** to jump straight to the agent you want to resume. Your terminal layouts stay exactly as you left them.
+
 ### More ways to work
 
-You can do all of that without opening GitSense Chat. But you might want to after seeing what else your agents can do.
+A **Group** lets you choose **who to follow**. A **Dashboard** lets you choose **what to follow**. Sessions appear and disappear as they start or stop matching your filters.
 
 Add `--today --dashboard` to `gsc -r` to see today's work in GitSense Chat. Confirm the time range, then open the dashboard in your browser.
 

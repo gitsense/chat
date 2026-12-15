@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="540" viewBox="0 0 1280 540">
+  <title>Order Processing — jump from a Group to Rex or Herdr App</title>
+  <rect width="1280" height="540" rx="18" fill="#101820"/>
+  <g font-family="Arial,sans-serif" fill="#f1f5f9">
+    <text x="30" y="48" font-size="30" font-weight="bold">Order Processing</text>
+    <text x="823" y="46" font-size="18" text-anchor="end" fill="#a8bfd3">GITSENSE CHAT / GROUP</text>
+    <text x="1248" y="46" font-size="18" text-anchor="end" fill="#a8bfd3">TERMINAL PREVIEW</text>
+    <path d="M850 25V515" stroke="#405264" stroke-width="2"/>
+    <g font-size="19" font-weight="bold" fill="#a8bfd3">
+      <text x="30" y="97">ORDER ANALYSIS</text><text x="30" y="320">CHANGES TO REVIEW</text>
+      <text x="567" y="97" fill="#ffbd66">NEEDS YOUR INPUT</text>
+    </g>
+    <g fill="#1d2b38" stroke="#405264">
+      <rect x="30" y="115" width="250" height="163" rx="12"/><rect x="296" y="115" width="250" height="163" rx="12"/>
+      <rect x="30" y="338" width="250" height="172" rx="12"/><rect x="296" y="338" width="250" height="172" rx="12"/>
+      <rect x="566" y="115" width="257" height="395" rx="12" fill="#302b26" stroke="#bb8748"/>
+    </g>
+    <g font-size="21" fill="#b1c6d8">
+      <text x="47" y="150">Antigravity</text><text x="313" y="150">OpenCode</text>
+      <text x="47" y="374">Claude Code</text><text x="313" y="374">Pi</text><text x="584" y="150" fill="#ffbd66">Codex</text>
+    </g>
+    <g font-size="23" font-weight="bold">
+      <text x="47" y="192">1,248 orders</text><text x="313" y="192">18 failed orders</text>
+      <text x="47" y="412">Duplicate order fix</text><text x="313" y="412">Orders API guide</text><text x="584" y="192">Retry approval</text>
+    </g>
+    <g font-size="21">
+      <text x="584" y="240">What’s the most</text><text x="584" y="269">I can retry per order?</text>
+      <text x="47" y="444" fill="#b1c6d8">3 files to review</text><text x="313" y="444" fill="#b1c6d8">3 pages updated</text>
+    </g>
+    <g font-size="21" fill="#62e0bb">
+      <text x="47" y="251">Herdr App ↗</text><text x="313" y="251">Rex ↗</text><text x="313" y="488">Rex ↗</text>
+      <rect x="46" y="458" width="104" height="40" rx="8"/><rect x="584" y="303" width="160" height="44" rx="8"/>
+      <text x="62" y="486" fill="#101820" font-weight="bold">Rex ↗</text><text x="600" y="333" fill="#101820" font-weight="bold">Herdr App ↗</text>
+    </g>
+    <g fill="#0a1016" stroke="#405264"><rect x="880" y="79" width="368" height="195" rx="12"/><rect x="880" y="306" width="368" height="204" rx="12"/></g>
+    <g font-size="22" font-weight="bold"><text x="899" y="114">Herdr App</text><text x="899" y="341">Rex</text></g>
+    <g fill="#142e2c" stroke="#62e0bb" stroke-width="2"><rect x="894" y="130" width="340" height="76" rx="5"/><rect x="894" y="357" width="340" height="76" rx="5"/></g>
+    <g font-family="monospace" font-size="19" fill="#62e0bb">
+      <text x="908" y="160">Codex</text><text x="908" y="189">&gt; Retry limit? ▋</text>
+      <text x="908" y="387">Claude Code</text><text x="908" y="416">&gt; 3 files changed ▋</text>
+      <g fill="#a8bfd3"><text x="908" y="248">Antigravity</text><text x="908" y="478">Pi</text><text x="1081" y="478">OpenCode</text></g>
+    </g>
+    <path d="M1063 445V498" stroke="#405264"/>
+  </g>
+</svg>
