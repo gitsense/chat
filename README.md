@@ -68,6 +68,8 @@ Want your agent to be a project manager, code reviewer or personal assistant? Yo
 
 ### Resume faster
 
+**Start in your terminal.** Open GitSense Chat when you want more ways to organize and resume your work.
+
 ```bash
 gsc -r
 ```
