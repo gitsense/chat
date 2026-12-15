@@ -104,7 +104,7 @@ gsc -r --today --dashboard
   <tr>
     <td width="40%" valign="top">
       <strong>Part 1 · More than a spinner</strong>
-      <p>Which of your agents needs an answer? Switch from the default view to Focus, then Tiles. In a 3×2 grid, you can see five familiar panes, each with an avatar, a title and a summary of where things stand.</p>
+      <p>See all your agents in a familiar tiled layout, regardless of which tab or terminal they're running in. Each pane shows an avatar, a title and a summary of where things stand. <strong>You pick how many to watch at once.</strong></p>
       <p>We added <code>--tag demo</code> to show just these five sessions.</p>
     </td>
     <td width="60%" align="center"><img src="assets/readme/more-ways-tiles-preview.svg" alt="Storyboard: five agents in a 3×2 grid. Codex is waiting for a retry limit." width="100%"></td>
