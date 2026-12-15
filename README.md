@@ -72,7 +72,7 @@ Want your agent to be a project manager, code reviewer or personal assistant? Yo
 gsc -r
 ```
 
-Find sessions from Claude Code, Codex, Antigravity, Pi and OpenCode, including conversations from before you installed GitSense Chat. Select a session and press `Enter` to see your options. Copy its resume command or, if it's running in Rex or Herdr App, press `x` to jump straight to its pane.
+Find sessions from Claude Code, Codex, Antigravity, Pi and OpenCode, including conversations from before you installed GitSense Chat. Highlight a session and press `Enter` to see your options. Copy its resume command or, if it's running in Rex or Herdr App, press `x` to jump straight to its pane.
 
 <p align="center"><strong>Watch the tabs change</strong> in Rex and Herdr App.<br>
 <strong>Pause either video</strong> to see how a Persona's title and description give you more to go on than a session name alone.</p>
@@ -90,6 +90,8 @@ Find sessions from Claude Code, Codex, Antigravity, Pi and OpenCode, including c
   </tr>
 </table>
 
+**Want to bring several sessions together?** In `gsc -r`, select them with `Tab` and press `g` to create a Group in GitSense Chat.
+
 **Go beyond tabs and panes.** Organize your agents around the work, regardless of where they're running.
 
 Bring related conversations together across terminals. Arrange them into sections or add the same session to multiple Groups. You can find the agent waiting for your retry limit in both **Active** and **Order Processing**.
@@ -97,6 +99,14 @@ Bring related conversations together across terminals. Arrange them into section
 <img src="assets/readme/resume-faster-group-preview.svg" alt="Storyboard: the Order Processing Group puts two order reports side by side, with code and documentation changes below and Codex's retry question on the right. Rex and Herdr App links focus the corresponding terminal panes." width="100%">
 
 **Five panes. Two terminals. Together.** Click **Rex** or **Herdr App** to jump straight to the agent you want to resume. Your terminal layouts stay exactly as you left them.
+
+**You don't have to manage the layout yourself.** Just tell your agent how you want to organize your work:
+
+> Run `gsc groups help`, then organize the Order Processing Group. Put the two reports side by side, the code and documentation changes below them, and keep Codex on the right so I can see what it's waiting for.
+
+**Your agents can even move themselves.** Ask them to move into **Needs review** when they're ready for feedback or **Done** when their work is complete.
+
+That's what we mean by [**Designed for humans. Built for AI.**](#designed-for-humans-built-for-ai)
 
 ### More ways to work
 
@@ -145,13 +155,19 @@ You choose the tags. You or any agent that can run `gsc` can add or remove them 
 
 ### Give your agents a lead
 
-A dashboard shows you who's waiting. Put those sessions in a Group and ask a lead agent: **What does each agent need from me?**
+A Dashboard shows you who's waiting. To bring today's sessions tagged `needs-attention` into a Group with a lead, run:
 
-Five agents investigated the same import bug. Instead of reading five transcripts and comparing their findings yourself, you can ask a lead to put the results in a table showing where the agents agree and where they don't.
+```bash
+gsc -r --today --tag needs-attention --group-with-lead
+```
 
-To create a Group yourself, tag and select sessions on the **Agent sessions** page. Your agents can set one up, too.
+Review the matching sessions and press `Enter` to create the Group and start a new Pi lead. Then ask:
 
-In the demo, you paste the home page instructions into Claude Code to create a Group named `active`. Copy the join instructions once and paste them into your other agents' terminals. Each agent adds itself, and its replies show up in the Group as it keeps working. You can even add the demo guide itself to the Group. Reuse `active` anytime.
+> What does each agent need from me?
+
+You can also give a lead to agents working on the same problem. If five agents investigated an import bug, ask the lead to put their findings in a table showing where they agree and where they don't.
+
+**Your agents can also set up a Group themselves.** In this demo, Claude Code creates a Group named `active`. Paste the same join instructions into the other agents' terminals. Each agent adds itself, and its replies appear in the Group as it works.
 
 <p align="center"><a href="assets/readme/home-page-create-group.mp4?raw=true">Download</a> · MP4 · 11.2 MB · 3:04 · <a href="assets/readme/home-page-create-group-full.webp">Full-size screenshot</a></p>
 
@@ -247,16 +263,6 @@ In the demo, you turn on remote updates and ask the lead, "We're choosing betwee
 
 <a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/csv-agents-focus-play.webp" alt="Watch the CSV agents demo: Focus view shows four selected tables in their original sections." width="100%"></a>
 
-## Same search, more context
-
-A Brain is a database `gsc` can search. Here, the `code-intent` Brain holds a description of each file's purpose. `gsc rg` shows that description above the matching lines.
-
-```bash
-gsc rg -g '**/src/**/*.rs' --db code-intent --fields purpose matcher
-```
-
-<a href="assets/same-search-more-to-go-on.png"><img src="assets/same-search-more-to-go-on.png" alt="Plain rg results on the left. On the right, gsc rg shows each matching file's purpose above its matches." width="100%"></a>
-
 ## Your tools, your muscle memory
 
 Read a diff on the board or open it in Zed. Sort a table in GitSense Chat or open the CSV in Numbers. Register your editor, diff viewer and spreadsheet app once, and GitSense Chat can open files, diffs and tables in them. Ask your agent:
@@ -290,7 +296,9 @@ Start Pi in a workspace and run `/brains`. To send messages to Pi from GitSense 
 
 ### Mirror sessions from other agents
 
-Mirroring lets a Group show replies from a session in another harness while the agent keeps working in its terminal. To connect a mirror yourself, open **Add agent mirror** in the Group, choose a section, enter the full native session ID, then click **Verify session** and **Add mirror**. Use the ID from the agent's own harness, not a mailbox or mirror ID. For agent-guided setup, ask the agent to follow the Group's connection instructions or start with this guide:
+Mirroring lets a Group show replies from a session in another harness while the agent keeps working in its terminal. To create a new Group across harnesses, run `gsc -r`, select sessions with `Tab` and press `g`.
+
+To add a mirror to an existing Group manually, open **Add agent mirror** in the Group, choose a section, enter the full native session ID, then click **Verify session** and **Add mirror**. Use the ID from the agent's own harness, not a mailbox or mirror ID. For agent-guided setup, ask the agent to follow the Group's connection instructions or start with this guide:
 
 ```bash
 gsc experts guide buddy-mirror
@@ -344,7 +352,7 @@ Your agents can query the same Brains, notes, lessons and rules through `gsc`, w
 | :--- | :--- | :--- |
 | Query Brains, notes, lessons and rules | Yes | Yes |
 | Join a Group and post to it | Yes | Yes |
-| Message other agents | Yes, with Pi-Brains | With a registered inbox. GitSense tries to wake the agent in tmux. With `--no-wake`, the agent checks for messages itself. |
+| Message other agents | Yes, with Pi-Brains | With a registered inbox. GitSense tries to wake the agent in Rex, Herdr App or tmux. With `--no-wake`, the agent checks for messages itself. |
 | Show replies in a Group | Add the session to the Group | [Mirror the session](#mirror-sessions-from-other-agents) |
 | Browse indexed sessions and read their text messages in GitSense Chat | Yes | Yes |
 | Copy a command to resume a session | Yes | Yes |
