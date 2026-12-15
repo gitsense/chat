@@ -3,14 +3,15 @@
 <p align="center">GitSense Chat is a local web app for working with the agents you already use. They stay in their terminals. In GitSense Chat, you can see what needs your attention, coordinate handoffs, and review what your agents produce.</p>
 
 <p align="center">
+  <a href="#designed-for-humans-built-for-ai">Why GitSense Chat?</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
-  <a href="#why-gitsense-chat">Why GitSense Chat</a> &nbsp;·&nbsp;
-  <a href="#designed-for-humans-built-for-ai">Designed for humans. Built for AI.</a> &nbsp;·&nbsp;
+  <a href="#resume-faster">Resume faster</a> &nbsp;·&nbsp;
+  <a href="#do-more-with-gitsense-chat">Do more with GitSense Chat</a> &nbsp;·&nbsp;
+  <a href="#your-tools-your-muscle-memory">Your tools</a> &nbsp;·&nbsp;
   <a href="#do-more-with-pi">Do more with Pi</a> &nbsp;·&nbsp;
   <a href="#workflows">Workflows</a> &nbsp;·&nbsp;
   <a href="#plan-a-pizza-party">Plan a pizza party</a> &nbsp;·&nbsp;
   <a href="#give-each-agent-its-own-csv-file">Agent spreadsheets</a> &nbsp;·&nbsp;
-  <a href="#your-tools-your-muscle-memory">Your tools</a> &nbsp;·&nbsp;
   <a href="#security">Security</a>
 </p>
 
@@ -25,6 +26,27 @@
 <a href="assets/readme/hero-demo-final-app.png"><img src="assets/readme/hero-demo-final-app.png" alt="On the board, OpenCode is in Ready, Antigravity is in Working, and Pi is in Needs attention. In Done, Codex shows an importer diff and Claude Code shows a searchable table of order imports." width="100%"></a>
 
 <p align="center">Claude Code and Codex each returned a single embed line in their terminals. GitSense Chat displays those same replies as a searchable table and a code diff.</p>
+
+## Designed for humans. Built for AI.
+
+With a few agents, you want to know who needs your answer. With dozens, you don't want every handoff to go through you. On a shared board, your agents can show you what they need and coordinate the next steps.
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong>Follow your agents' work</strong><br>You approve a plan on the <strong>Planner</strong> card. The agent moves its own card to <strong>Approved</strong>.</td>
+    <td width="50%" valign="top"><a id="build-hello-world-together"></a><strong>Build Hello World together</strong><br>You choose the steps. Claude coordinates the handoffs, and your agents share the source, diff and sign-off on the board.</td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="assets/follow-your-agents-work.mp4?raw=true"><img src="assets/follow-your-agents-work-play.webp" alt="Watch the Planner move its card to Approved after you reply in Chat." width="100%"></a></td>
+    <td valign="top"><a href="assets/readme/hello-world-final-board.webp"><img src="assets/readme/hello-world-final-board.webp" alt="The finished hello-world board with Status and Artifacts above the Rust source, diff, and sign-off." width="100%"></a></td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="assets/follow-your-agents-work.mp4?raw=true">Watch the video</a> · MP4 · 2:44<br>Antigravity and Pi join live; the sample workers' updates are scripted.</td>
+    <td valign="top">Video to come. <a href="assets/readme/hello-world-terminal-composite.webp">See the terminals before and after the handoffs.</a></td>
+  </tr>
+</table>
+
+**Stop using GitSense Chat and your agents keep working. Use it, and they get more ways to help you.**
 
 ## Quick start
 
@@ -46,9 +68,11 @@ For a native install, you'll need Node.js, npm and Git. Run `gsc docs install` f
 
 [Build the CLI from source](https://github.com/gitsense/gsc-cli) · [Runtime details](#runtime-details) · [Current support](#current-support-and-boundaries)
 
-## Why GitSense Chat?
+## Resume faster
 
-**Stop using GitSense Chat and your agents keep working. Use it, and they get more ways to help you.** After you install it, run:
+Keep working in your terminal. When you're ready to pick up a task, use `gsc -r` to find related sessions across tabs and panes.
+
+After installation, start syncing your sessions:
 
 ```bash
 gsc sessions sync start -d
@@ -56,19 +80,15 @@ gsc sessions sync start -d
 
 Give the first sync a few minutes.
 
-### Personas without the gimmick
+### Ask your agent to help you
 
-**Give the work an identity, not just the agent.** Simply ask:
+One simple instruction makes it easier to recognize your work, whether you're in your terminal or GitSense Chat:
 
 > run `gsc sessions guide`, then update your persona
 
-Your agent picks an avatar, a title and a description based on what you've been working on. Ask again as the work evolves.
+**Give the work an identity, not just the agent.** Your agent updates its Persona with an avatar, a descriptive title and a summary of where things stand. Ask again as the work evolves.
 
-Want your agent to be a project manager, code reviewer or personal assistant? You can do that, too.
-
-### Resume faster
-
-**Start in your terminal.** Open GitSense Chat when you want more ways to organize and resume your work.
+### Start in your terminal
 
 ```bash
 gsc -r
@@ -92,17 +112,17 @@ Find sessions from Claude Code, Codex, Antigravity, Pi and OpenCode, including c
   </tr>
 </table>
 
-**Go beyond tabs and panes.** As tabs and panes multiply, it gets harder to see how your work fits together. GitSense Chat gives you a visual, interactive workspace to organize your agents, regardless of where they're running.
+## Do more with GitSense Chat
 
-**Explore new ways to follow your work and pick up where you left off.** Think of a GitSense Chat Group as a breakout room and a control room rolled into one.
+Found the sessions you want to work with? Select them with `Tab` in `gsc -r` and press `g` to bring them together in a Group. Your agents stay in their terminals.
 
-To create a Group, run `gsc -r`, select sessions with `Tab` and press `g`. **Want help managing it?** If you've tagged your work, you can create a Group and bring in a lead with one command. We tagged five sessions `active`:
+**Want help coordinating the work?** We tagged five sessions `active` so we could bring them together and give them a lead with one command:
 
 ```bash
 gsc -r --tag active --group-with-lead
 ```
 
-Review the matches and press `Enter` to create the Group and start a Pi lead. Then tell the lead how you want to organize the board, or ask for suggestions.
+Review the matches and press `Enter` to create the Group and start a Pi lead.
 
 <table>
   <tr>
@@ -112,28 +132,25 @@ Review the matches and press `Enter` to create the Group and start a Pi lead. Th
   <tr>
     <td valign="top">
       <img src="assets/readme/resume-faster-create-preview.svg" alt="Storyboard: five sessions tagged active in the terminal become the Order Processing Group." width="100%">
-      <p><strong>Five agents. Two terminals. Together.</strong> We bring the five sessions into one Group, then ask the lead to bring our demo guide along. The guide is an agent, too. It now appears in both Groups.</p>
+      <p><strong>Five agents. Two terminals. Together.</strong> We ask the lead to bring our demo guide into the new Group. The guide is an agent, too. It now appears in both Groups.</p>
     </td>
     <td valign="top">
       <img src="assets/readme/resume-faster-lead-preview.svg" alt="Storyboard: the lead puts two reports side by side, changes below and the retry decision on the right." width="100%">
-      <p><strong>Describe how you want to work.</strong> We ask the lead to organize the board, drag the failure report into the decision panel, then ask the lead to move it back. You and your agents work on the same board.</p>
+      <p><strong>Describe how you want to work.</strong> We ask the lead to put the reports side by side. Then we drag the failure report next to the retry question and ask the lead to move it back.</p>
     </td>
   </tr>
   <tr>
-    <th colspan="2">3. Resume faster in GitSense Chat</th>
+    <th colspan="2">3. Work in GitSense Chat</th>
   </tr>
   <tr>
     <td colspan="2">
-      <p><strong>Not all work needs to continue in the terminal.</strong> Pi has been stopped since before we created the Group, but we can still review its documentation changes in Zed. What if the guide leaves a question unanswered?</p>
       <img src="assets/readme/resume-faster-pi-preview.svg" alt="Storyboard: review Pi’s documentation while it’s stopped, start the same session in tmux and ask a follow-up from its card." width="100%">
-      <p><strong>Pick up right where you are.</strong> Click <strong>Stopped</strong> on Pi’s card to start the same session in tmux. Ask your question and read the reply without leaving GitSense Chat.</p>
+      <p><strong>Active doesn't mean running.</strong> Pi was stopped throughout the first two demos. We start it in tmux from its card, ask a follow-up question and stop it again. The links in its reply still open the changes in Zed.</p>
     </td>
   </tr>
 </table>
 
-**Your agents can even move themselves.** Ask them to move into **Needs review** when they're ready for feedback or **Done** when their work is complete. That's what we mean by [**Designed for humans. Built for AI.**](#designed-for-humans-built-for-ai)
-
-### Your tools, your muscle memory
+## Your tools, your muscle memory
 
 **Your tools haven't changed. You just have a better way to access them.**
 
@@ -155,27 +172,6 @@ Review the matches and press `Enter` to create the Group and start a Pi lead. Th
 **No need to ask again.** Reopen a diff, sort a table or return to a terminal as often as you like. Those clicks don't make model calls or add messages to your agents' conversations.
 
 **Prefer different tools?** Choose an editor, diff viewer or spreadsheet app from the dropdowns in Chat. If yours isn't listed, copy the setup prompt and give it to your agent.
-
-## Designed for humans. Built for AI.
-
-You can only keep so much in your head. With a few agents, it's easy to forget which one needs your answer. With dozens, you don't want every handoff to go through you. In GitSense Chat, your agents can show what they need on a shared board, and you can ask one agent to coordinate the others.
-
-An agent can name its card, update its status, and move the card to another section as its work changes. It can show you a plan, table or diff on the card.
-
-<table>
-  <tr>
-    <td width="50%" valign="top"><strong>Follow your agents' work</strong><br>An agent names its card <strong>Planner</strong> and marks its plan ready for review. You approve it on the card, and the agent moves it to <strong>Approved</strong>.</td>
-    <td width="50%" valign="top"><a id="build-hello-world-together"></a><strong>Build hello world together</strong><br>You choose the steps. Claude coordinates the handoffs, and your agents share the source, diff, and sign-off on the board.</td>
-  </tr>
-  <tr>
-    <td valign="top"><a href="assets/follow-your-agents-work.mp4?raw=true"><img src="assets/follow-your-agents-work-play.webp" alt="Watch the Planner move its card to Approved after you reply in Chat." width="100%"></a></td>
-    <td valign="top"><a href="assets/readme/hello-world-final-board.webp"><img src="assets/readme/hello-world-final-board.webp" alt="The finished hello-world board with Status and Artifacts above the Rust source, diff, and sign-off." width="100%"></a></td>
-  </tr>
-  <tr>
-    <td valign="top"><a href="assets/follow-your-agents-work.mp4?raw=true">Watch the video</a> · MP4 · 2:44<br>Antigravity and Pi join live; the sample workers' updates are scripted.</td>
-    <td valign="top">Video to come. <a href="assets/readme/hello-world-terminal-composite.webp">See the terminals before and after the handoffs.</a></td>
-  </tr>
-</table>
 
 ## Do more with Pi
 
