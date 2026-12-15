@@ -86,7 +86,9 @@ For a native install, you'll need Node.js, npm and Git. Run `gsc docs install` f
 
 ## Resume faster
 
-Keep working in your terminal. When you're ready to pick up a task, use `gsc -r` to find related sessions across tabs and panes.
+**A session name isn't enough? Too many tabs? Don't want to scroll through a wall of text?**
+
+Run `gsc -r` to find your work across agents and terminals. If you're using Rex or Herdr App, highlight a running session and press `Enter`, then `x` to jump straight to its pane.
 
 After installation, start syncing your sessions:
 
@@ -110,7 +112,7 @@ One simple instruction makes it easier to recognize your work, whether you're in
 gsc -r
 ```
 
-Find sessions from Claude Code, Codex, Antigravity, Pi and OpenCode, including conversations from before you installed GitSense Chat. Highlight a session and press `Enter` to see your options. Copy its resume command or, if it's running in Rex or Herdr App, press `x` to jump straight to its pane.
+Find sessions from Claude Code, Codex, Antigravity, Pi and OpenCode, including conversations from before you installed GitSense Chat. To resume a stopped session, highlight it and press `Enter` to see the option to copy its resume command.
 
 <p align="center"><strong>Watch the tabs change</strong> in Rex and Herdr App.<br>
 <strong>Pause either video</strong> to see how a Persona's title and description give you more to go on than a session name alone.</p>
