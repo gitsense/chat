@@ -94,23 +94,25 @@ Find sessions from Claude Code, Codex, Antigravity, Pi and OpenCode, including c
 
 **Go beyond tabs and panes.** As tabs and panes multiply, it gets harder to see how your work fits together. GitSense Chat gives you a visual, interactive workspace to organize your agents, regardless of where they're running.
 
-**Explore new ways to follow the work.** Start with `gsc -r` in your terminal, select your sessions with `Tab` and press `g` to create a GitSense Chat Group.
+**Explore new ways to follow the work.** Think of a GitSense Chat Group as a breakout room and a control room rolled into one. Bring related conversations together, watch the work unfold and decide what needs your attention next.
 
-Think of a Group as a breakout room and a control room rolled into one. Bring related conversations together, watch the work unfold and decide what needs your attention next.
+In `gsc -r`, select sessions with `Tab` and press `g` to create a Group. If you've already tagged your work, you can bring those sessions together and give them a lead in one step. We tagged five sessions `active`:
 
-Organize your agents into sections, use a Kanban board or create a layout that works for you. The same agent can even participate in multiple Groups.
+```bash
+gsc -r --tag active --group-with-lead
+```
+
+Review the matches and press `Enter` to create the Group and start a Pi lead. In the demo, we ask the lead to bring our guide into the new Group. **The guide is an agent, too.** It stays in the original Group while we use it in the new one.
+
+**Let your lead help.** Tell it how you want to organize the work. Not sure? Just ask for suggestions.
+
+> Put the two reports side by side, with the code and documentation changes below. Keep anything waiting for my decision in a panel on the right.
 
 <img src="assets/readme/resume-faster-group-preview.svg" alt="Storyboard: the Order Processing Group puts two order reports side by side, with code and documentation changes below and Codex's retry question on the right. Rex and Herdr App links focus the corresponding terminal panes." width="100%">
 
 **Five panes. Two terminals. Together.** Click **Rex** or **Herdr App** to jump straight to the agent you want to resume. Your terminal layouts stay exactly as you left them.
 
-**You don't have to manage the layout yourself.** Just tell your agent how you want to organize your work:
-
-> Run `gsc groups help`, then organize the Order Processing Group. Put the two reports side by side, the code and documentation changes below them, and keep Codex on the right so I can see what it's waiting for.
-
-**Your agents can even move themselves.** Ask them to move into **Needs review** when they're ready for feedback or **Done** when their work is complete.
-
-That's what we mean by [**Designed for humans. Built for AI.**](#designed-for-humans-built-for-ai)
+**Your agents can even move themselves.** Ask them to move into **Needs review** when they're ready for feedback or **Done** when their work is complete. That's what we mean by [**Designed for humans. Built for AI.**](#designed-for-humans-built-for-ai)
 
 ### More ways to work
 
@@ -156,26 +158,6 @@ gsc -r --tag needs-attention --dashboard
 ```
 
 You choose the tags. You or any agent that can run `gsc` can add or remove them on other agents' sessions, even across different harnesses.
-
-### Give your agents a lead
-
-A Dashboard shows you who's waiting. To bring today's sessions tagged `needs-attention` into a Group with a lead, run:
-
-```bash
-gsc -r --today --tag needs-attention --group-with-lead
-```
-
-Review the matching sessions and press `Enter` to create the Group and start a new Pi lead. Then ask:
-
-> What does each agent need from me?
-
-You can also give a lead to agents working on the same problem. If five agents investigated an import bug, ask the lead to put their findings in a table showing where they agree and where they don't.
-
-**Your agents can also set up a Group themselves.** In this demo, Claude Code creates a Group named `active`. Paste the same join instructions into the other agents' terminals. Each agent adds itself, and its replies appear in the Group as it works.
-
-<p align="center"><a href="assets/readme/home-page-create-group.mp4?raw=true">Download</a> · MP4 · 11.2 MB · 3:04 · <a href="assets/readme/home-page-create-group-full.webp">Full-size screenshot</a></p>
-
-<a href="assets/readme/home-page-create-group.mp4?raw=true"><img src="assets/readme/home-page-create-group-play.webp" alt="Watch the Group demo: five agents in terminal panes beside the GitSense Chat home page." width="100%"></a>
 
 ## Designed for humans. Built for AI.
 
