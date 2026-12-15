@@ -19,7 +19,7 @@ Use it, and they get more ways to help you.</strong></p>
 
 <a href="assets/readme/hero-terminal-composite-full.webp"><img src="assets/readme/hero-terminal-composite.webp" alt="Five agents in the same terminal panes at two points in the demo: new sessions on the left and their updates after work starts on the right." width="100%"></a>
 
-<p align="center">Five agents in your terminal. On the left, they’re ready to start. On the right, two have finished, one is working, one needs your input, and one is waiting to start.</p>
+<p align="center">Five agents in your terminal. On the left, they're ready to start. On the right, two have finished, one is working, one needs your input, and one is waiting to start.</p>
 
 <p align="center"><strong>GitSense Chat tells you all of that without having to read a single reply.</strong></p>
 
@@ -43,12 +43,12 @@ Use it, and they get more ways to help you.</strong></p>
     <td>Turn agent replies into shortcuts to your existing tools.</td>
   </tr>
   <tr>
-    <td><a href="#plan-a-pizza-party">Plan a pizza party</a></td>
-    <td>Watch your agents build an interface you can use.</td>
+    <td><a href="#share-the-controls-with-your-agents">Plan a pizza party</a></td>
+    <td>See what happens when you share the controls with your agents.</td>
   </tr>
   <tr>
-    <td><a href="#give-each-agent-its-own-csv-file">Give twelve agents twelve spreadsheets</a></td>
-    <td>Let your lead cut through the noise.</td>
+    <td><a href="#let-your-agents-help-you-manage-a-firehose-of-information">Give twelve agents twelve spreadsheets</a></td>
+    <td>Let your lead help you manage a firehose of information.</td>
   </tr>
 </table>
 
@@ -102,6 +102,14 @@ curl -fsSL https://raw.githubusercontent.com/gitsense/chat/refs/heads/main/insta
 
 For a native install, you'll need Node.js, npm and Git. Run `gsc docs install` for the steps that match your CLI. You don't need a model API key to open the app.
 
+**Make your existing sessions discoverable.** Start syncing your sessions in the background:
+
+```bash
+gsc sessions sync start -d
+```
+
+Give the first sync a few minutes.
+
 [Build the CLI from source](https://github.com/gitsense/gsc-cli) · [Runtime details](#runtime-details) · [Current support](#current-support-and-boundaries)
 
 ## Resume faster
@@ -109,14 +117,6 @@ For a native install, you'll need Node.js, npm and Git. Run `gsc docs install` f
 **A session name isn't enough? Too many tabs? Don't want to scroll through a wall of text?**
 
 Run `gsc -r` to find your work across agents and terminals. If you're using Rex or Herdr App, highlight a running session and press `Enter`, then `x` to jump straight to its pane.
-
-After installation, start syncing your sessions:
-
-```bash
-gsc sessions sync start -d
-```
-
-Give the first sync a few minutes.
 
 ### Ask your agent to help you
 
@@ -150,6 +150,8 @@ Find sessions from Claude Code, Codex, Antigravity, Pi and OpenCode, including c
   </tr>
 </table>
 
+[Set up terminal switching in Rex and Herdr App](#current-support-and-boundaries)
+
 ## Do more with GitSense Chat
 
 Found the sessions you want to work with? Select them with `Tab` in `gsc -r` and press `g` to bring them together in a Group. Your agents stay in their terminals.
@@ -182,7 +184,7 @@ Review the matches and press `Enter` to create the Group and start a Pi lead.
   </tr>
   <tr>
     <td colspan="2">
-      <img src="assets/readme/resume-faster-pi-preview.svg" alt="Storyboard: review Pi’s documentation while it’s stopped, start the same session in tmux and ask a follow-up from its card." width="100%">
+      <img src="assets/readme/resume-faster-pi-preview.svg" alt="Storyboard: review Pi's documentation while it's stopped, start the same session in tmux and ask a follow-up from its card." width="100%">
       <p><strong>Active doesn't mean running.</strong> Pi was stopped throughout the first two demos. We start it in tmux from its card, ask a follow-up question and stop it again. The links in its reply still open the changes in Zed.</p>
     </td>
   </tr>
@@ -197,13 +199,13 @@ Review the matches and press `Enter` to create the Group and start a Pi lead.
     <td width="40%" valign="top">
       <strong>Review the changes.</strong> Click a filename in Claude Code's reply to review the diff in Zed. Click <strong>Rex</strong> to jump back to Claude Code's pane.
     </td>
-    <td width="60%"><img src="assets/readme/tools-code-preview.svg" alt="Storyboard: open Claude Code’s webhook fix in Zed or focus its terminal pane in Rex." width="100%"></td>
+    <td width="60%"><img src="assets/readme/tools-code-preview.svg" alt="Storyboard: open Claude Code's webhook fix in Zed or focus its terminal pane in Rex." width="100%"></td>
   </tr>
   <tr>
     <td width="40%" valign="top">
       <strong>Explore the data.</strong> Filter Antigravity's 1,248 orders in Chat to see the 18 failures. Open the CSV in Numbers or click <strong>Herdr App</strong> to return to Antigravity's pane.
     </td>
-    <td width="60%"><img src="assets/readme/tools-data-preview.svg" alt="Storyboard: explore Antigravity’s order report in Numbers or focus its terminal pane in Herdr App." width="100%"></td>
+    <td width="60%"><img src="assets/readme/tools-data-preview.svg" alt="Storyboard: explore Antigravity's order report in Numbers or focus its terminal pane in Herdr App." width="100%"></td>
   </tr>
 </table>
 
@@ -213,15 +215,18 @@ Review the matches and press `Enter` to create the Group and start a Pi lead.
 
 ## Your agents can do more than you think
 
-You can use the board to tell your agents what to do next. Your agents can also use it to show you what deserves a closer look.
+What if your agents could do more than tell you what to do next? What if they could interact with the same workspace you do?
 
 <a id="workflows"></a>
+<a id="plan-a-pizza-party"></a>
 
-### Plan a pizza party
+### Share the controls with your agents
 
-**You drive the workflow.** Pick your toppings, click **Add** and watch your pizza appear in **Your Order**. Change your mind? **Add** and **Reset** run local programs without waking a model. Once the lead approves the order, **Restaurants** shows options you can sort and filter.
+**Let's plan a pizza party.** Pick your toppings or ask Antigravity to pick them for you. Don't like its choices? Change them yourself.
 
-Skills teach an agent how to do a task. Workflows shape how people and agents work through it together. Here, the workflow sets up the board and tells the agents when to wait for approval.
+Ask Claude Code and Codex to review your order. Your lead checks their sign-offs, makes sure there's enough pizza for everyone and checks for dietary conflicts before revealing the restaurants.
+
+**You decide where your agents help and where you take over.** The **Add** and **Reset** buttons run local programs without making a model call.
 
 <table>
   <tr>
@@ -243,15 +248,15 @@ Skills teach an agent how to do a task. Workflows shape how people and agents wo
 
 [More recipes for working with your agents](https://github.com/gitsense/workflows)
 
-### Give each agent its own CSV file
+<a id="give-each-agent-its-own-csv-file"></a>
 
-**Let your lead cut through the noise.** Twelve agents have twelve spreadsheets. You need to choose between two vendors. Which sheets should you look at first?
+### Let your agents help you manage a firehose of information
 
-Each agent's card shows a summary or an interactive table. The lead reads the summaries to learn who knows what. Turn on remote updates and ask:
+**Twelve agents. Twelve spreadsheets. One decision.**
 
-> We're choosing between Fernhollow and Plinthdesk. Add the four sheets I should review.
+Give each agent a CSV file. Ask your lead to read the agents' summaries, build a map of who knows what and have each agent show its table.
 
-The lead brings those four tables into Focus view and tells you what to look for in each one. You can sort and filter the data yourself or ask the agent responsible for a sheet a follow-up question.
+Now everything is in one place. But there's still too much to take in.
 
 <table>
   <tr>
@@ -259,6 +264,12 @@ The lead brings those four tables into Focus view and tells you what to look for
     <td width="50%" valign="top" align="center"><a href="assets/readme/csv-agents-part-2.webp"><img src="assets/readme/csv-agents-part-2.webp" alt="Each terminal pane shows one embed directive, and each Chat card displays its table, including support-volume.csv's 7,103 rows." width="100%"></a><br><strong>Same agents. Fewer tokens.</strong></td>
   </tr>
 </table>
+
+**Your lead can do more than reply.** In Focus view, turn on remote updates, share the setup instructions with your lead and ask:
+
+> We're choosing between Fernhollow and Plinthdesk. Add the four sheets I should review.
+
+Watch your lead bring those four tables into view and explain what to look for in each one. Switch to **Tiles** to browse your agents like a file tree. Explore the data yourself or ask an agent a follow-up question.
 
 <p align="center"><a href="assets/readme/csv-agents-demo.mp4?raw=true">Download</a> · MP4 · 15.2 MB · 4:32</p>
 
