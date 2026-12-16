@@ -6,7 +6,7 @@ GitSense Chat is a local web app for working with the agents you already use. Se
 
 ---
 
-<p align="center">
+<p>
   <a href="#designed-for-humans-built-for-ai">Why GitSense Chat?</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
   <a href="#do-more-with-pi">Do more with Pi</a> &nbsp;·&nbsp;
