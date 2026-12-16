@@ -16,7 +16,9 @@ GitSense Chat is a local, collaborative workspace for you and the agents you alr
 
 ### Same agents. Same replies. More possibilities.
 
-Yes, it's a pizza party planner. Just one example of what you and your agents can build together in GitSense Chat. Every card is an agent you can run in your terminal of choice.
+Yes, it's a pizza party planner. Just one example of what you and your agents can build together in GitSense Chat.
+
+Every card is an agent you can run in your terminal of choice. Using Rex or Herdr App? [Jump straight to a running agent's pane.](#resume-faster)
 
 **No proxy or wrapper required.**
 
