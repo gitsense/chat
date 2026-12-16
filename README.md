@@ -62,7 +62,7 @@ With a few agents, spinners and bells can help. With five, you're switching betw
     </td>
     <td width="60%" valign="top">
       <a href="assets/follow-your-agents-work.mp4?raw=true"><img src="assets/follow-your-agents-work-play.webp" alt="Watch the Planner move its card to Approved after you reply in Chat." width="100%"></a><br>
-      <a href="assets/follow-your-agents-work.mp4?raw=true">Download</a> · MP4 · 14.4 MB · 2:44<br>Antigravity and Pi join live; the sample workers' updates are scripted.
+      <a href="assets/follow-your-agents-work.webp">Full image</a> · <a href="assets/follow-your-agents-work.mp4?raw=true">Download</a> · MP4 · 14.4 MB · 2:44
     </td>
   </tr>
   <tr>
@@ -73,8 +73,7 @@ With a few agents, spinners and bells can help. With five, you're switching betw
     </td>
     <td width="60%" valign="top">
       <a href="assets/readme/build-hello-world-together.mp4?raw=true"><img src="assets/readme/build-hello-world-together-play.webp" alt="Watch Claude Code coordinate the handoffs as Pi, Codex and Antigravity build and review Hello World." width="100%"></a><br>
-      <a href="assets/readme/build-hello-world-together.mp4?raw=true">Download</a> · MP4 · 11.0 MB · 2:25<br>
-      <a href="assets/readme/hello-world-final-board.webp">See the finished board</a> · <a href="assets/readme/hello-world-terminal-composite.webp">See the terminals before and after the handoffs</a>
+      <a href="assets/readme/hello-world-final-board.webp">Full image</a> · <a href="assets/readme/build-hello-world-together.mp4?raw=true">Download</a> · MP4 · 11.0 MB · 2:25
     </td>
   </tr>
 </table>
