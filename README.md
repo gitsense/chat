@@ -2,6 +2,9 @@
 
 <p align="center">GitSense Chat is a local web app for working with the agents you already use. See what needs your attention, coordinate handoffs and review what your agents produce.</p>
 
+<p align="center"><strong>Stop using GitSense Chat and your agents keep working.<br>
+Use it, and they get more ways to help you.</strong></p>
+
 ---
 
 <p align="center">
@@ -18,12 +21,8 @@
 
 <a href="assets/readme/hero-demo-final-app.png"><img src="assets/readme/hero-demo-final-app.png" alt="On the board, OpenCode is in Ready, Antigravity is in Working, and Pi is in Needs attention. In Done, Codex shows an importer diff and Claude Code shows a searchable table of order imports." width="100%"></a>
 
-<p align="center">Claude Code and Codex each replied with a single line. GitSense Chat made those replies interactive.</p>
-
-<p align="center"><strong>Ask your agents to create a Group, join it and organize themselves.</strong> You don't even have to leave your terminal.</p>
-
-<p align="center"><strong>Stop using GitSense Chat and your agents keep working.<br>
-Use it, and they get more ways to help you.</strong></p>
+<p align="center">Ask your agents to create a Group, join it and organize themselves without leaving your terminal.<br>
+<a href="#your-tools-your-muscle-memory">Want to see how a single line of text becomes an interactive table or code diff?</a></p>
 
 <h3 align="center">So what else can GitSense Chat do?</h3>
 
@@ -191,6 +190,8 @@ Review the matches and press `Enter` to create the Group and start a Pi lead.
 ## Your tools, your muscle memory
 
 **Your tools haven't changed. You just have a better way to access them.**
+
+In the terminal, a single line in an agent's reply points to a CSV file or a pair of files to compare. GitSense Chat displays that same line as an interactive table or a code diff.
 
 <table>
   <tr>
