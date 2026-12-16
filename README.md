@@ -29,7 +29,9 @@ We've built a pizza party planner with GitSense Chat. Our order is ready, but th
 
 **One line of text. Another interactive table. [Fewer tokens.](#do-more-with-fewer-tokens)**
 
-Watch us edit the order in Zed, ask the Restaurants agent a question and stop it. Then we sort the results while it's offline and open the CSV in Numbers.
+Edit the order in your preferred editor. Ask the Restaurants agent a question, then stop it to free up RAM and CPU. Keep sorting and filtering the results right on the agent's card while it's offline, or open them in your favorite spreadsheet app.
+
+We use Zed and Numbers in this demo.
 
 ## Quick start
 
