@@ -1,6 +1,6 @@
 <h1 align="center">GitSense Chat</h1>
 
-GitSense Chat is a local web app for working with the agents you already use. See what needs your attention, coordinate handoffs and review what your agents produce.
+GitSense Chat is a local, collaborative workspace for you and the agents you already use. See what needs your attention, coordinate handoffs and review what your agents produce.
 
 **Stop using GitSense Chat and your agents keep working. Use it, and they get more ways to help you.**
 
@@ -16,11 +16,13 @@ GitSense Chat is a local web app for working with the agents you already use. Se
 
 ### Same agents. Same replies. More possibilities.
 
-Yes, it's a pizza party planner. It's just one example of a workspace you can build with your agents in GitSense Chat. Every card is an agent you can run in your terminal of choice.
+Yes, it's a pizza party planner. Just one example of what you and your agents can build together in GitSense Chat. Every card is an agent you can run in your terminal of choice.
 
 **No proxy or wrapper required.**
 
 <a href="#share-the-controls-with-your-agents"><img src="assets/readme/pizza-board-teaser-preview.png" alt="Placeholder for the Pizza Party planner showing the agents, topping and size controls, and shared order." width="100%"></a>
+
+**Offline doesn't mean unusable.** The Pi badge on the **Toppings** card identifies the agent behind it. You can change your selections without keeping Pi running or making a model call. Start it whenever you want to ask a question.
 
 <a id="workflows"></a>
 <a id="plan-a-pizza-party"></a>
@@ -28,7 +30,7 @@ Yes, it's a pizza party planner. It's just one example of a workspace you can bu
 
 ### Your agents can do more than you think
 
-Pick your toppings or ask Antigravity to pick them for you. Adjust its choices, then ask Claude Code and Codex to review the order. Your lead checks that there's enough pizza for everyone and looks for dietary conflicts before approving it.
+Pick your toppings or ask Antigravity to pick them for you. Refine its choices, then ask Claude Code and Codex to review the order.
 
 <table>
   <tr>
@@ -48,14 +50,16 @@ Pick your toppings or ask Antigravity to pick them for you. Adjust its choices, 
   </tr>
 </table>
 
-**Notice the Offline cards?** You can still change your toppings and see your order without keeping those agents running. **Add** and **Reset** run local programs without making a model call.
+**Even the demo guide is an agent.** In these videos, I use the guide while it's offline. I check off steps to track my progress, copy prompts and open slides right from its card.
+
+I could also start the guide and ask, "Where did I leave off?" or "What's next?"
 
 Want to talk to your data? Start the **Restaurants** agent and ask, "Which restaurants best match our order and why?" It can reply with a table you can sort and filter.
 
 <details>
 <summary>How does the pizza party workflow work?</summary>
 
-**Skills teach an agent how to do a task. Workflows shape how people and agents work through it together.** The pizza party workflow sets up the shared controls, assigns roles and keeps the restaurant options hidden until the lead approves the order.
+**Skills teach an agent how to do a task. Workflows shape how people and agents work through it together.** The pizza party workflow sets up the shared controls and assigns roles. **Add** and **Reset** run local programs without making a model call. The lead checks the reviews, quantities and dietary restrictions before approving the order and revealing the restaurant options.
 
 [Explore more workflows](https://github.com/gitsense/workflows)
 
