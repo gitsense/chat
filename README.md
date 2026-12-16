@@ -245,7 +245,9 @@ Ask Claude Code and Codex to review your order. Your lead checks their sign-offs
   </tr>
 </table>
 
-[More recipes for working with your agents](https://github.com/gitsense/workflows)
+**Skills teach an agent how to do a task. Workflows shape how people and agents work through it together.**
+
+[Explore more workflows for working with your agents](https://github.com/gitsense/workflows)
 
 <a id="give-each-agent-its-own-csv-file"></a>
 
