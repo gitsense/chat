@@ -1,8 +1,8 @@
 <h1 align="center">GitSense Chat</h1>
 
-<p align="center">GitSense Chat is a local web app for working with the agents you already use. See what needs your attention, coordinate handoffs and review what your agents produce.</p>
+GitSense Chat is a local web app for working with the agents you already use. See what needs your attention, coordinate handoffs and review what your agents produce.
 
-<p align="center"><strong>Stop using GitSense Chat and your agents keep working. Use it, and they get more ways to help you.</strong></p>
+**Stop using GitSense Chat and your agents keep working. Use it, and they get more ways to help you.**
 
 ---
 
@@ -14,11 +14,11 @@
   <a href="#security">Security</a>
 </p>
 
-<h3 align="center">Same agents. Same replies. More possibilities.</h3>
+### Same agents. Same replies. More possibilities.
 
-<p align="center">Yes, it's a pizza party planner. It's just one example of a workspace you can build with your agents in GitSense Chat. Every card is an agent you can run in your terminal of choice.</p>
+Yes, it's a pizza party planner. It's just one example of a workspace you can build with your agents in GitSense Chat. Every card is an agent you can run in your terminal of choice.
 
-<p align="center"><strong>No proxy or wrapper required.</strong></p>
+**No proxy or wrapper required.**
 
 <a href="#share-the-controls-with-your-agents"><img src="assets/readme/pizza-board-teaser-preview.png" alt="Placeholder for the Pizza Party planner showing the agents, topping and size controls, and shared order." width="100%"></a>
 
@@ -26,9 +26,9 @@
 <a id="plan-a-pizza-party"></a>
 <a id="share-the-controls-with-your-agents"></a>
 
-<h3 align="center" id="your-agents-can-do-more-than-you-think">Your agents can do more than you think</h3>
+### Your agents can do more than you think
 
-<p align="center">Pick your toppings or ask Antigravity to pick them for you. Adjust its choices, then ask Claude Code and Codex to review the order. Your lead checks that there's enough pizza for everyone and looks for dietary conflicts before approving it.</p>
+Pick your toppings or ask Antigravity to pick them for you. Adjust its choices, then ask Claude Code and Codex to review the order. Your lead checks that there's enough pizza for everyone and looks for dietary conflicts before approving it.
 
 <table>
   <tr>
