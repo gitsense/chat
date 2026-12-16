@@ -22,7 +22,7 @@ Yes, it's a pizza party planner. Just one example of what you and your agents ca
 
 <a href="#share-the-controls-with-your-agents"><img src="assets/readme/pizza-board-teaser-preview.png" alt="Placeholder for the Pizza Party planner showing the agents, topping and size controls, and shared order." width="100%"></a>
 
-**Offline doesn't mean unusable.** The Pi badge on the **Toppings** card identifies the agent behind it. You can change your selections without keeping Pi running or making a model call. Start it whenever you want to ask a question.
+**Notice "Offline" in the bottom-left corner of the Toppings card?** The Pi badge tells you there's an agent behind it. You can change your selections without keeping the agent running or making a model call. Start it whenever you want to ask a question.
 
 <a id="plan-a-pizza-party"></a>
 <a id="share-the-controls-with-your-agents"></a>
