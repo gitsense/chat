@@ -20,8 +20,7 @@
 
 <a href="assets/readme/hero-demo-final-app.png"><img src="assets/readme/hero-demo-final-app.png" alt="On the board, OpenCode is in Ready, Antigravity is in Working, and Pi is in Needs attention. In Done, Codex shows an importer diff and Claude Code shows a searchable table of order imports." width="100%"></a>
 
-<p align="center">Ask your agents to create a Group, join it and organize themselves without leaving your terminal.<br>
-<a href="#your-tools-your-muscle-memory">Want to see how a single line of text becomes an interactive table or code diff?</a></p>
+<p align="center"><a href="#resume-faster">From terminal to Group</a> · <a href="#your-tools-your-muscle-memory">From single-line replies to interactive tables and diffs</a></p>
 
 <h3 align="center">So what else can GitSense Chat do?</h3>
 
