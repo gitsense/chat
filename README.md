@@ -68,9 +68,8 @@ With a few agents, spinners and bells can help. With five, you're switching betw
   <tr>
     <td width="40%" valign="top">
       <a id="build-hello-world-together"></a><strong>You conduct. Claude coordinates. Your agents deliver.</strong>
-      <p>Watch them build Hello World together to see how you can direct the work without managing every handoff.</p>
-      <p>Pi writes the program. Codex builds on it. Antigravity reviews the changes. You set the pace, and Claude takes care of the coordination.</p>
-      <p><strong>Follow every step and review what each agent produces, all from the same board.</strong></p>
+      <p>Watch Pi, Codex and Antigravity build Hello World together. You set the pace without managing every handoff.</p>
+      <p><strong>Follow the progress. Review the results. All from the same board.</strong></p>
     </td>
     <td width="60%" valign="top">
       <a href="assets/readme/hello-world-final-board.webp"><img src="assets/readme/hello-world-final-board.webp" alt="The finished hello-world board with Status and Artifacts above the Rust source, diff, and sign-off." width="100%"></a><br>
