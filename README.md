@@ -16,11 +16,11 @@
 
 <p align="center">Every card below is an actual agent running in a terminal of your choice. No wrappers required.</p>
 
-<p align="center"><strong>Ask your agents to create a Group, join it and organize themselves.</strong> You don't even have to leave your terminal.</p>
-
 <a href="assets/readme/hero-demo-final-app.png"><img src="assets/readme/hero-demo-final-app.png" alt="On the board, OpenCode is in Ready, Antigravity is in Working, and Pi is in Needs attention. In Done, Codex shows an importer diff and Claude Code shows a searchable table of order imports." width="100%"></a>
 
 <p align="center">Claude Code and Codex each replied with a single line. GitSense Chat made those replies interactive.</p>
+
+<p align="center"><strong>Ask your agents to create a Group, join it and organize themselves.</strong> You don't even have to leave your terminal.</p>
 
 <p align="center"><strong>Stop using GitSense Chat and your agents keep working.<br>
 Use it, and they get more ways to help you.</strong></p>
