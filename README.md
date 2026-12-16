@@ -67,8 +67,8 @@ With a few agents, spinners and bells can help. With five, you're switching betw
   </tr>
   <tr>
     <td width="40%" valign="top">
-      <a id="build-hello-world-together"></a><strong>You conduct. Claude coordinates. Your agents deliver.</strong>
-      <p>Watch Pi, Codex and Antigravity build Hello World together. You set the pace without managing every handoff.</p>
+      <a id="build-hello-world-together"></a><strong>You set the pace</strong>
+      <p>Watch Pi, Codex and Antigravity build Hello World together. You decide when to start each step. Claude Code coordinates the handoffs.</p>
       <p><strong>Follow the progress. Review the results. All from the same board.</strong></p>
     </td>
     <td width="60%" valign="top">
