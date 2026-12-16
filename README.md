@@ -16,16 +16,20 @@ GitSense Chat is a local, collaborative workspace for you and the agents you alr
 
 <a id="part-4-focus-on-what-matters"></a>
 
-### You've probably asked an agent to create a spreadsheet. Have you ever asked the spreadsheet a question?
+### What if the spreadsheet itself was an agent?
 
-Our pizza order is approved. We have a table of restaurants, but it doesn't tell us how far away they are or what our order will cost.
+You've probably asked an agent to create a spreadsheet. In GitSense Chat, you can ask the table itself.
+
+We've built a pizza party planner with GitSense Chat. Our order is ready, but the table of restaurants doesn't tell us how far away they are or what our order will cost.
 
 **Let's ask the table.**
 
 <!-- Replace the storyboard with the full-width Tiles play thumbnail and MP4 link once recorded. -->
 <img src="assets/readme/ask-the-table-preview.svg" alt="Preview: asking the Restaurants agent which three restaurants are closest to the office and what the order would cost at each." width="100%">
 
-We edit the order in Zed, then ask the Restaurants agent to compare distances and estimated costs. We stop the agent, sort the results while it's offline and open the CSV in Numbers.
+**One line of text. Another interactive table. [Fewer tokens.](#do-more-with-fewer-tokens)**
+
+Watch us edit the order in Zed, ask the Restaurants agent a question and stop it. Then we sort the results while it's offline and open the CSV in Numbers.
 
 **Same agents. Same terminals. Same tools. No proxy or wrapper required.**
 
