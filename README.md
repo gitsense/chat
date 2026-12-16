@@ -16,36 +16,50 @@
 
 <h3 align="center">Same agents. Same replies. More possibilities.</h3>
 
-<p align="center">Yes, it's a pizza party planner. Every card is an agent you can run in your terminal of choice. Even the <strong>Toppings</strong> card. <strong>No proxy or wrapper required.</strong></p>
+<p align="center">Yes, it's a pizza party planner. It's just one example of a workspace you can build with your agents in GitSense Chat. Every card is an agent you can run in your terminal of choice.</p>
+
+<p align="center"><strong>No proxy or wrapper required.</strong></p>
 
 <a href="#share-the-controls-with-your-agents"><img src="assets/readme/pizza-board-teaser-preview.png" alt="Placeholder for the Pizza Party planner showing the agents, topping and size controls, and shared order." width="100%"></a>
 
-<p align="center">A pizza party planner is just one example of a workspace you can build with your agents in GitSense Chat. Ask an agent to pick the toppings, adjust its choices yourself and let the others review the order before your lead approves it.</p>
+<a id="workflows"></a>
+<a id="plan-a-pizza-party"></a>
+<a id="share-the-controls-with-your-agents"></a>
 
-<h3 align="center">Now imagine what else you could do with the agents you already use.</h3>
+<h3 align="center" id="your-agents-can-do-more-than-you-think">Your agents can do more than you think</h3>
 
-<table align="center">
+<p align="center">Pick your toppings or ask Antigravity to pick them for you. Adjust its choices, then ask Claude Code and Codex to review the order. Your lead checks that there's enough pizza for everyone and looks for dietary conflicts before approving it.</p>
+
+<table>
   <tr>
-    <td><a href="#resume-faster">Resume faster</a></td>
-    <td>See why Personas don't have to be a gimmick.</td>
+    <td width="33%" align="center"><strong>Part 1: Build the board</strong></td>
+    <td width="33%" align="center"><strong>Part 2: Build the team</strong></td>
+    <td width="33%" align="center"><strong>Part 3: Build the pizza</strong></td>
   </tr>
   <tr>
-    <td><a href="#do-more-with-gitsense-chat">Bring your agents together</a></td>
-    <td>Let your agents help you organize your work.</td>
+    <td><a href="assets/readme/pizza-party-part-1.mp4?raw=true"><img src="assets/readme/pizza-build-board.webp" alt="Watch Part 1: Pi's reply appears in its terminal and on the home page above the Group created notice." width="100%"></a></td>
+    <td><a href="assets/readme/pizza-party-part-2.mp4?raw=true"><img src="assets/readme/pizza-build-team.webp" alt="Watch Part 2: Claude Code, Codex, and Antigravity are on the Pizza Party board with their roles." width="100%"></a></td>
+    <td><a href="assets/readme/pizza-party-part-3.mp4?raw=true"><img src="assets/readme/pizza-build-pizza.webp" alt="Watch Part 3: the Pizza Party board shows the saved pizzas and the lead's approval in Your Order." width="100%"></a></td>
   </tr>
   <tr>
-    <td><a href="#your-tools-your-muscle-memory">Keep using your favorite tools</a></td>
-    <td>Turn agent replies into shortcuts to your existing tools.</td>
-  </tr>
-  <tr>
-    <td><a href="#share-the-controls-with-your-agents">Plan a pizza party</a></td>
-    <td>See what happens when you share the controls with your agents.</td>
-  </tr>
-  <tr>
-    <td><a href="#let-your-agents-help-you-manage-a-firehose-of-information">Give twelve agents twelve spreadsheets</a></td>
-    <td>Let your lead help you manage a firehose of information.</td>
+    <td align="center"><a href="assets/readme/pizza-party-part-1.mp4?raw=true">Download</a> · MP4 · 11.7 MB · 1:30</td>
+    <td align="center"><a href="assets/readme/pizza-party-part-2.mp4?raw=true">Download</a> · MP4 · 10.4 MB · 1:54</td>
+    <td align="center"><a href="assets/readme/pizza-party-part-3.mp4?raw=true">Download</a> · MP4 · 17.6 MB · 3:23</td>
   </tr>
 </table>
+
+**Notice the Offline cards?** You can still change your toppings and see your order without keeping those agents running. **Add** and **Reset** run local programs without making a model call.
+
+Want to talk to your data? Start the **Restaurants** agent and ask, "Which restaurants best match our order and why?" It can reply with a table you can sort and filter.
+
+<details>
+<summary>How does the pizza party workflow work?</summary>
+
+**Skills teach an agent how to do a task. Workflows shape how people and agents work through it together.** The pizza party workflow sets up the shared controls, assigns roles and keeps the restaurant options hidden until the lead approves the order.
+
+[Explore more workflows](https://github.com/gitsense/workflows)
+
+</details>
 
 ## Designed for humans. Built for AI.
 
@@ -89,6 +103,31 @@ With a few agents, spinners and bells can help. With five, you're switching betw
     </td>
   </tr>
 </table>
+
+<a id="give-each-agent-its-own-csv-file"></a>
+<a id="let-your-agents-help-you-manage-a-firehose-of-information"></a>
+
+<details>
+<summary><strong>Twelve agents. Twelve spreadsheets. One decision.</strong> See how your lead cuts through the noise.</summary>
+
+Give each agent a CSV file. Ask your lead to read the agents' summaries, build a map of who knows what and have each agent show its table.
+
+Now everything is in one place. But there's still too much to take in.
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center"><a href="assets/readme/csv-agents-part-1.webp"><img src="assets/readme/csv-agents-part-1.webp" alt="The pricing.csv and support-volume.csv agents in two terminal panes, with the same summaries on their Chat cards." width="100%"></a><br><strong>Same agents. Same summaries.</strong></td>
+    <td width="50%" valign="top" align="center"><a href="assets/readme/csv-agents-part-2.webp"><img src="assets/readme/csv-agents-part-2.webp" alt="Each terminal pane shows one embed directive, and each Chat card displays its table, including support-volume.csv's 7,103 rows." width="100%"></a><br><strong>Same agents. Fewer tokens.</strong></td>
+  </tr>
+</table>
+
+**Your lead can do more than reply.** In Focus view, turn on remote updates, share the setup instructions with your lead and ask:
+
+> We're choosing between Fernhollow and Plinthdesk. Add the four sheets I should review.
+
+Watch your lead bring those four tables into view and explain what to look for in each one. Switch to **Tiles** to browse your agents like a file tree. Explore the data yourself or ask an agent a follow-up question.
+
+</details>
 
 ## Quick start
 
@@ -220,70 +259,6 @@ In the terminal, a single line in an agent's reply points to a CSV file or a pai
 **No need to ask again.** Reopen a diff, sort a table or return to a terminal as often as you like. Those clicks don't make model calls or add messages to your agents' conversations.
 
 **Prefer different tools?** Choose an editor, diff viewer or spreadsheet app from the dropdowns in Chat. If yours isn't listed, copy the setup prompt and give it to your agent.
-
-## Your agents can do more than you think
-
-What if your agents could do more than tell you what to do next? What if they could interact with the same workspace you do?
-
-<a id="workflows"></a>
-<a id="plan-a-pizza-party"></a>
-
-### Share the controls with your agents
-
-**Let's plan a pizza party.** Pick your toppings or ask Antigravity to pick them for you. Don't like its choices? Change them yourself.
-
-Ask Claude Code and Codex to review your order. Your lead checks their sign-offs, makes sure there's enough pizza for everyone and checks for dietary conflicts before revealing the restaurants.
-
-**You decide where your agents help and where you take over.** The **Add** and **Reset** buttons run local programs without making a model call.
-
-<table>
-  <tr>
-    <td width="33%" align="center"><strong>Part 1: Build the board</strong></td>
-    <td width="33%" align="center"><strong>Part 2: Build the team</strong></td>
-    <td width="33%" align="center"><strong>Part 3: Build the pizza</strong></td>
-  </tr>
-  <tr>
-    <td><a href="assets/readme/pizza-party-part-1.mp4?raw=true"><img src="assets/readme/pizza-build-board.webp" alt="Watch Part 1: Pi's reply appears in its terminal and on the home page above the Group created notice." width="100%"></a></td>
-    <td><a href="assets/readme/pizza-party-part-2.mp4?raw=true"><img src="assets/readme/pizza-build-team.webp" alt="Watch Part 2: Claude Code, Codex, and Antigravity are on the Pizza Party board with their roles." width="100%"></a></td>
-    <td><a href="assets/readme/pizza-party-part-3.mp4?raw=true"><img src="assets/readme/pizza-build-pizza.webp" alt="Watch Part 3: the Pizza Party board shows the saved pizzas and the lead's approval in Your Order." width="100%"></a></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="assets/readme/pizza-party-part-1.mp4?raw=true">Download</a> · MP4 · 11.7 MB · 1:30</td>
-    <td align="center"><a href="assets/readme/pizza-party-part-2.mp4?raw=true">Download</a> · MP4 · 10.4 MB · 1:54</td>
-    <td align="center"><a href="assets/readme/pizza-party-part-3.mp4?raw=true">Download</a> · MP4 · 17.6 MB · 3:23</td>
-  </tr>
-</table>
-
-**What if you could talk to your data?** Start the Restaurants agent and ask, "Which restaurants best match our order and why?" It can reply with a comparison table you can sort and filter.
-
-**Skills teach an agent how to do a task. Workflows shape how people and agents work through it together.**
-
-[Explore more workflows for working with your agents](https://github.com/gitsense/workflows)
-
-<a id="give-each-agent-its-own-csv-file"></a>
-
-### Let your agents help you manage a firehose of information
-
-**Twelve agents. Twelve spreadsheets. One decision.**
-
-Give each agent a CSV file. Ask your lead to read the agents' summaries, build a map of who knows what and have each agent show its table.
-
-Now everything is in one place. But there's still too much to take in.
-
-<table>
-  <tr>
-    <td width="50%" valign="top" align="center"><a href="assets/readme/csv-agents-part-1.webp"><img src="assets/readme/csv-agents-part-1.webp" alt="The pricing.csv and support-volume.csv agents in two terminal panes, with the same summaries on their Chat cards." width="100%"></a><br><strong>Same agents. Same summaries.</strong></td>
-    <td width="50%" valign="top" align="center"><a href="assets/readme/csv-agents-part-2.webp"><img src="assets/readme/csv-agents-part-2.webp" alt="Each terminal pane shows one embed directive, and each Chat card displays its table, including support-volume.csv's 7,103 rows." width="100%"></a><br><strong>Same agents. Fewer tokens.</strong></td>
-  </tr>
-</table>
-
-**Your lead can do more than reply.** In Focus view, turn on remote updates, share the setup instructions with your lead and ask:
-
-> We're choosing between Fernhollow and Plinthdesk. Add the four sheets I should review.
-
-Watch your lead bring those four tables into view and explain what to look for in each one. Switch to **Tiles** to browse your agents like a file tree. Explore the data yourself or ask an agent a follow-up question.
-
-[Watch the twelve-spreadsheet demo](#do-more-with-fewer-tokens)
 
 ## Do more with Pi
 
