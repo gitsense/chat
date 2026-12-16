@@ -22,9 +22,9 @@ Every card is an agent you can run in your terminal of choice. Using Rex or Herd
 
 **No proxy or wrapper required.**
 
-<a href="#share-the-controls-with-your-agents"><img src="assets/readme/pizza-board-teaser-preview.png" alt="Placeholder for the Pizza Party planner showing the agents, topping and size controls, and shared order." width="100%"></a>
+<a href="assets/readme/plan-a-pizza-party.webp"><img src="assets/readme/plan-a-pizza-party.webp" alt="Pizza Party planner with agent reviewers, offline Pi cards for toppings and pizza sizes, an approved order for 12 guests and a sortable restaurant table." width="100%"></a>
 
-**Notice "Offline" in the bottom-left corner of the Toppings card?** The Pi badge tells you there's an agent behind it. You can change your selections without keeping the agent running or making a model call. Start it whenever you want to ask a question.
+**Notice "offline" in the bottom-left corner of the Toppings card?** The little Pi badge on the mushroom tells you there's an agent behind it. You can change your selections without keeping that agent running or making a model call.
 
 <a id="plan-a-pizza-party"></a>
 <a id="share-the-controls-with-your-agents"></a>
@@ -55,7 +55,7 @@ Pick your toppings or ask Antigravity to pick them for you. Refine its choices, 
 
 I could also start the guide and ask, "Where did I leave off?" or "What's next?"
 
-Want to talk to your data? Start the **Restaurants** agent and ask, "Which restaurants best match our order and why?" It can reply with a table you can sort and filter.
+**What if you could talk to your data?** Notice the Restaurants card is offline, too. Once your order is approved, you can start its agent and ask, "Which restaurants best match our order and why?" It can reply with an interactive table you can sort and filter.
 
 <a id="workflows"></a>
 
