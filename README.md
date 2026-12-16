@@ -71,7 +71,7 @@ Give the first sync a few minutes.
 
 Yes, it's a pizza party planner. Just one example of what you and your agents can build together in GitSense Chat.
 
-Every card is an agent you can run in your terminal of choice. The [pizza party workflow](#more-than-skills) defines what you can do, what your agents can do and how you work together.
+Every card is an agent you can run in your terminal of choice. For this demo, we defined a [pizza party workflow](#more-than-skills) that determines how we and our agents work together.
 
 <a href="assets/readme/plan-a-pizza-party.webp"><img src="assets/readme/plan-a-pizza-party.webp" alt="Pizza Party planner with agent reviewers, offline Pi cards for toppings and pizza sizes, an approved order for 12 guests and a sortable restaurant table." width="100%"></a>
 
@@ -113,6 +113,8 @@ I could also start the guide and ask, "Where did I leave off?" or "What's next?"
 **Skills teach an agent how to do a task. Workflows shape how people and agents work through it together.**
 
 The pizza party workflow sets up the shared controls and assigns roles. **Add** and **Reset** run local programs without making a model call. The lead checks the reviews, quantities and dietary restrictions before approving the order and revealing the restaurant options.
+
+**Need to review complex legal documents?** Define a workflow you and your agents agree to follow. Assign responsibilities, establish review criteria and decide where human approval is required.
 
 [Explore more workflows](https://github.com/gitsense/workflows)
 
