@@ -1,6 +1,6 @@
 <h1 align="center">GitSense Chat</h1>
 
-GitSense Chat is a local, collaborative workspace for you and the agents you already use. See what needs your attention, coordinate handoffs and review what your agents produce.
+GitSense Chat is a local, collaborative workspace for you and the agents you already use.
 
 **Stop using GitSense Chat and your agents keep working. Use it, and they get more ways to help you.**
 
@@ -14,13 +14,28 @@ GitSense Chat is a local, collaborative workspace for you and the agents you alr
   <a href="#security">Security</a>
 </p>
 
-### Same agents. Same replies. More possibilities.
+<a id="part-4-focus-on-what-matters"></a>
+
+### You've probably asked an agent to create a spreadsheet. Have you ever asked the spreadsheet a question?
+
+Our pizza order is approved. We have a table of restaurants, but it doesn't tell us how far away they are or what our order will cost.
+
+**Let's ask the table.**
+
+<!-- Replace the storyboard with the full-width Tiles play thumbnail and MP4 link once recorded. -->
+<img src="assets/readme/ask-the-table-preview.svg" alt="Preview: asking the Restaurants agent which three restaurants are closest to the office and what the order would cost at each." width="100%">
+
+We edit the order in Zed, then ask the Restaurants agent to compare distances and estimated costs. We stop the agent, sort the results while it's offline and open the CSV in Numbers.
+
+**Same agents. Same terminals. Same tools. No proxy or wrapper required.**
+
+<a id="same-agents-same-replies-more-possibilities"></a>
+
+### How did we get here?
 
 Yes, it's a pizza party planner. Just one example of what you and your agents can build together in GitSense Chat.
 
 Every card is an agent you can run in your terminal of choice. Using Rex or Herdr App? [Jump straight to a running agent's pane.](#resume-faster)
-
-**No proxy. No wrapper. No need to move your agents into another app.**
 
 <a href="assets/readme/plan-a-pizza-party.webp"><img src="assets/readme/plan-a-pizza-party.webp" alt="Pizza Party planner with agent reviewers, offline Pi cards for toppings and pizza sizes, an approved order for 12 guests and a sortable restaurant table." width="100%"></a>
 
@@ -54,8 +69,6 @@ Pick your toppings or ask Antigravity to pick them for you. Refine its choices, 
 **Even the demo guide is an agent.** In these videos, I use the guide while it's offline. From its card, I check off steps, copy prompts and open callouts in TextEdit.
 
 I could also start the guide and ask, "Where did I leave off?" or "What's next?"
-
-**What if you could talk to your data?** Notice the Restaurants card is offline, too. Once your order is approved, you can start its agent and ask, "Which restaurants best match our order and why?" It can reply with an interactive table you can sort and filter.
 
 <a id="workflows"></a>
 

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 630" width="1120" height="630">
+  <title>Let's ask the table — storyboard preview</title>
+  <rect width="1120" height="630" rx="14" fill="#18212d"/>
+  <rect x="32" y="30" width="1056" height="570" rx="12" fill="white"/>
+  <g font-family="Arial, sans-serif" fill="#253243" font-size="20">
+    <text x="64" y="76" font-weight="bold">Pizza Party</text><text x="200" y="76" fill="#52667c">/　Tiles　/　Restaurants</text>
+    <text x="1056" y="76" text-anchor="end" font-size="16" fill="#52667c">STORYBOARD PREVIEW</text>
+    <path d="M32 100H1088" stroke="#cbd5e1"/>
+    <text x="66" y="151" font-size="26" font-weight="bold">Restaurants</text><text x="1050" y="151" text-anchor="end" fill="#586e84">restaurants.csv</text>
+    <rect x="66" y="178" width="988" height="50" fill="#edf2f7"/>
+    <path d="M66 228H1054M66 280H1054M66 332H1054M66 384H1054M66 436H1054" stroke="#d6dfe9"/>
+    <g font-weight="bold"><text x="84" y="210">Restaurant</text><text x="386" y="210">Large</text><text x="550" y="210">Medium</text><text x="738" y="210">Rating</text><text x="914" y="210">Reviews</text></g>
+    <g><text x="84" y="262">Crust &amp; Confetti</text><text x="386" y="262">18.00</text><text x="550" y="262">15.00</text><text x="738" y="262">4.7</text><text x="914" y="262">128</text></g>
+    <g><text x="84" y="314">Slice Expectations</text><text x="386" y="314">16.50</text><text x="550" y="314">14.00</text><text x="738" y="314">4.6</text><text x="914" y="314">96</text></g>
+    <g><text x="84" y="366">Mozzarella Moon</text><text x="386" y="366">20.00</text><text x="550" y="366">17.00</text><text x="738" y="366">4.8</text><text x="914" y="366">215</text></g>
+    <g><text x="84" y="418">The Rolling Dough</text><text x="386" y="418">17.00</text><text x="550" y="418">14.50</text><text x="738" y="418">4.5</text><text x="914" y="418">84</text></g>
+    <text x="70" y="469" fill="#586e84" font-size="16">14 rows · Fictional demo data</text>
+    <rect x="66" y="495" width="988" height="78" rx="12" stroke="#6598e6" fill="#f7faff"/>
+    <text x="85" y="542">Which three restaurants are closest to the office, and how much would our order cost at each?</text>
+  </g>
+  <circle cx="560" cy="315" r="48" fill="#171c24" fill-opacity=".94"/><path d="M548 290L585 315L548 340Z" fill="white"/>
+</svg>
