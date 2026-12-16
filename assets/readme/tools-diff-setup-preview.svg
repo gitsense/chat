@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="354" viewBox="0 0 800 354">
+  <title>Diff tool setup screenshot placeholder</title>
+  <rect width="800" height="354" rx="12" fill="#edf2f7"/>
+  <rect x="48" y="28" width="704" height="298" rx="14" fill="white" stroke="#b5c4d6"/>
+  <g font-family="Arial, sans-serif" fill="#24364a">
+    <text x="80" y="86" font-size="30" font-weight="bold">Diff tool setup</text>
+    <text x="718" y="84" font-size="19" text-anchor="end" fill="#53677e" letter-spacing="2">SCREENSHOT PREVIEW</text>
+    <rect x="80" y="116" width="640" height="104" rx="8" fill="#edf2f7"/>
+    <path d="M106 145h550 M106 169h490 M106 193h320" stroke="#b5c4d6" stroke-width="10" stroke-linecap="round"/>
+    <rect x="458" y="244" width="262" height="58" rx="10" fill="#225dc0"/>
+    <text x="589" y="282" font-size="25" text-anchor="middle" fill="white">Copy instructions</text>
+  </g>
+</svg>

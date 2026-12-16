@@ -266,28 +266,24 @@ Review the matches and press `Enter` to create the Group and start a Pi lead.
 
 ## Your tools, your muscle memory
 
-**Your tools haven't changed. You just have a better way to access them.**
-
-In the terminal, a single line in an agent's reply points to a CSV file or a pair of files to compare. GitSense Chat displays that same line as an interactive table or a code diff.
+Remember the [pizza party](#part-4-focus-on-what-matters)? We opened the order in Zed and the restaurant comparison in Numbers. Those were our choices. **You can use yours.**
 
 <table>
   <tr>
     <td width="40%" valign="top">
-      <strong>Review the changes.</strong> Click a filename in Claude Code's reply to review the diff in Zed. Click <strong>Rex</strong> to jump back to Claude Code's pane.
+      <strong>Choose your preferred tools.</strong> Use the dropdowns in GitSense Chat to choose an editor, a diff viewer and a spreadsheet app.
     </td>
-    <td width="60%"><img src="assets/readme/tools-code-preview.svg" alt="Storyboard: open Claude Code's webhook fix in Zed or focus its terminal pane in Rex." width="100%"></td>
+    <td width="60%"><img src="assets/readme/tools-dropdowns-preview.svg" alt="Placeholder for the editor, diff viewer and spreadsheet app dropdowns." width="100%"></td>
   </tr>
   <tr>
     <td width="40%" valign="top">
-      <strong>Explore the data.</strong> Filter Antigravity's 1,248 orders in Chat to see the 18 failures. Open the CSV in Numbers or click <strong>Herdr App</strong> to return to Antigravity's pane.
+      <strong>Don't see your favorite tool?</strong> Copy the setup instructions and give them to your agent. Here we're setting up a diff viewer.
     </td>
-    <td width="60%"><img src="assets/readme/tools-data-preview.svg" alt="Storyboard: explore Antigravity's order report in Numbers or focus its terminal pane in Herdr App." width="100%"></td>
+    <td width="60%"><img src="assets/readme/tools-diff-setup-preview.svg" alt="Placeholder for the Diff tool setup dialog with instructions and a copy button." width="100%"></td>
   </tr>
 </table>
 
-**No need to ask again.** Reopen a diff, sort a table or return to a terminal as often as you like. Those clicks don't make model calls or add messages to your agents' conversations.
-
-**Prefer different tools?** Choose an editor, diff viewer or spreadsheet app from the dropdowns in Chat. If yours isn't listed, copy the setup prompt and give it to your agent.
+**No need to ask again.** Reopen a diff, sort a table or open a file in your preferred app as often as you like. Those clicks don't make model calls or add messages to your agents' conversations.
 
 ## Do more with Pi
 
