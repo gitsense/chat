@@ -51,7 +51,7 @@ Pick your toppings or ask Antigravity to pick them for you. Refine its choices, 
   </tr>
 </table>
 
-**Even the demo guide is an agent.** In these videos, I use the guide while it's offline. I check off steps to track my progress, copy prompts and open slides right from its card.
+**Even the demo guide is an agent.** In these videos, I use the guide while it's offline. From its card, I check off steps, copy prompts and open callouts in TextEdit.
 
 I could also start the guide and ask, "Where did I leave off?" or "What's next?"
 
@@ -69,9 +69,11 @@ The pizza party workflow sets up the shared controls and assigns roles. **Add** 
 
 ## Designed for humans. Built for AI.
 
-With a few agents, spinners and bells can help. With five, you're switching between tabs to see what all those spinners mean. With a dozen, you're managing the work as much as you're doing it.
+With a few agents, spinners and bells can help. With five, you're switching between tabs to see what all those spinners mean. With a dozen, you're managing the flow of information as much as the work itself.
 
-**Let your agents help you manage it.** Start by asking them to [make their work easier to recognize](#ask-your-agent-to-help-you). Then ask them to keep you up to date on the board and coordinate handoffs with each other.
+**Let your agents help you manage both.** Ask them to [make their work easier to recognize](#ask-your-agent-to-help-you), keep you up to date and coordinate handoffs.
+
+Then go a step further. **Let your agents change what you see.** Tell them what you're working on and have them bring the information that matters into focus.
 
 <table>
   <tr>
@@ -99,9 +101,9 @@ With a few agents, spinners and bells can help. With five, you're switching betw
   <tr>
     <td width="40%" valign="top">
       <a id="do-more-with-fewer-tokens"></a><strong>Do more with fewer tokens</strong>
-      <p>Your agents don't need to include the data in their replies. They can simply tell GitSense Chat where to find it.</p>
+      <p>Twelve agents. Twelve spreadsheets. One decision. Ask your lead to bring the four most relevant spreadsheets into view and explain why.</p>
+      <p>Your agents don't need to include the data in their replies. They simply tell GitSense Chat where to find it.</p>
       <p><strong>7,103 rows of data. One line in your terminal.</strong></p>
-      <p>Sort, filter and explore the table without another model call or adding messages to your agent's context.</p>
     </td>
     <td width="60%" valign="top">
       <a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/csv-agents-focus-play.webp" alt="Watch twelve agents share their spreadsheets and a lead bring four tables into Focus view for a vendor comparison." width="100%"></a><br>
@@ -114,7 +116,7 @@ With a few agents, spinners and bells can help. With five, you're switching betw
 <a id="let-your-agents-help-you-manage-a-firehose-of-information"></a>
 
 <details>
-<summary><strong>Twelve agents. Twelve spreadsheets. One decision.</strong> See how your lead cuts through the noise.</summary>
+<summary>See how your lead cuts through the noise in Focus view</summary>
 
 Give each agent a CSV file. Ask your lead to read the agents' summaries, build a map of who knows what and have each agent show its table.
 
@@ -131,7 +133,7 @@ Now everything is in one place. But there's still too much to take in.
 
 > We're choosing between Fernhollow and Plinthdesk. Add the four sheets I should review.
 
-Watch your lead bring those four tables into view and explain what to look for in each one. Switch to **Tiles** to browse your agents like a file tree. Explore the data yourself or ask an agent a follow-up question.
+Watch your lead bring those four tables into view and explain what to look for in each one. Switch to **Tiles** to browse your agents like a file tree. Sort and filter the data without another model call, or ask an agent a follow-up question.
 
 </details>
 
