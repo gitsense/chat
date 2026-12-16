@@ -48,9 +48,11 @@ Our pizza order is ready. Let's ask the table:
 <!-- Replace the storyboard with the full-width Tiles play thumbnail and MP4 link once recorded. -->
 <img src="assets/readme/ask-the-table-preview.svg" alt="Preview: asking the Restaurants agent which three restaurants are closest to the office and what the order would cost at each." width="100%">
 
-**Three restaurants on the card, with distances and prices you can sort, even after the agent stops.** Open the table in your spreadsheet app and the order in your editor. We use Numbers and Zed.
+The Restaurants agent answers with an interactive table instead of a wall of text.
 
-**What if there were 1,000 restaurants?** Ask your agent to remove one and show you the updated table. It edits the CSV and displays the result on its card. No scrolling through 999 rows in your terminal. No switching apps to check.
+**You don't even need to keep the agent running to interact with its answer.** Stop it to free up RAM and CPU, then keep sorting and filtering the results without another model call.
+
+Open the table in your spreadsheet app and the order in your editor. We use Numbers and Zed.
 
 <a id="give-each-agent-its-own-csv-file"></a>
 <a id="let-your-agents-help-you-manage-a-firehose-of-information"></a>
