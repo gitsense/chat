@@ -2,7 +2,9 @@
 
 GitSense Chat is a local, collaborative workspace for you and your terminal agents. Find sessions you started days ago, bring agents from different terminals together and let them coordinate their work.
 
-Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your existing terminals. No proxy or wrapper required.
+Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your terminal of choice, whether that's iTerm2, Ghostty or Terminal.app. No proxy or wrapper required.
+
+**Using Rex or Herdr App?** [Jump straight to a running agent's pane](#resume-faster) and [set up agent-to-agent messaging](#current-support-and-boundaries) without starting tmux.
 
 **Stop using GitSense Chat and your agents keep working. Use it, and they get more ways to help you.**
 
@@ -38,8 +40,6 @@ We use Zed and Numbers in this demo.
 ## Quick start
 
 **Try GitSense Chat without changing how you work.** You don't need to restart your agents, configure a model proxy or set up an API gateway.
-
-**Using Rex or Herdr App?** [Jump straight to a running agent's pane](#resume-faster) without hunting through tabs.
 
 To start GitSense Chat locally, paste this into your coding agent's terminal:
 
