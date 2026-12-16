@@ -39,6 +39,8 @@ We use Zed and Numbers in this demo.
 
 Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your existing terminals. You don't need to restart your agents, configure a model proxy or API gateway, or install a terminal wrapper.
 
+**Using Rex or Herdr App?** [Jump straight to a running agent's pane](#resume-faster) without hunting through tabs.
+
 To start GitSense Chat locally, paste this into your coding agent's terminal:
 
 ```text
@@ -69,7 +71,7 @@ Give the first sync a few minutes.
 
 Yes, it's a pizza party planner. Just one example of what you and your agents can build together in GitSense Chat.
 
-Every card is an agent you can run in your terminal of choice. Using Rex or Herdr App? [Jump straight to a running agent's pane.](#resume-faster)
+Every card is an agent you can run in your terminal of choice.
 
 <a href="assets/readme/plan-a-pizza-party.webp"><img src="assets/readme/plan-a-pizza-party.webp" alt="Pizza Party planner with agent reviewers, offline Pi cards for toppings and pizza sizes, an approved order for 12 guests and a sortable restaurant table." width="100%"></a>
 
