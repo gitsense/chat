@@ -20,7 +20,7 @@ Yes, it's a pizza party planner. Just one example of what you and your agents ca
 
 Every card is an agent you can run in your terminal of choice. Using Rex or Herdr App? [Jump straight to a running agent's pane.](#resume-faster)
 
-**No proxy or wrapper required.**
+**No proxy. No wrapper. No need to move your agents into another app.**
 
 <a href="assets/readme/plan-a-pizza-party.webp"><img src="assets/readme/plan-a-pizza-party.webp" alt="Pizza Party planner with agent reviewers, offline Pi cards for toppings and pizza sizes, an approved order for 12 guests and a sortable restaurant table." width="100%"></a>
 
