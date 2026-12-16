@@ -37,9 +37,7 @@ We use Zed and Numbers in this demo.
 
 **Try GitSense Chat without changing how you work.**
 
-No model proxy. No API gateway. No terminal wrapper. No need to restart your agents or move them into another application.
-
-Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your existing terminals.
+Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your existing terminals. You don't need to restart your agents, configure a model proxy or API gateway, or install a terminal wrapper.
 
 To start GitSense Chat locally, paste this into your coding agent's terminal:
 
@@ -206,7 +204,7 @@ One simple instruction makes it easier to recognize your work, whether you're in
 gsc -r
 ```
 
-Find sessions from Claude Code, Codex, Antigravity, Pi and OpenCode, including conversations from before you installed GitSense Chat. To resume a stopped session, highlight it and press `Enter` to see the option to copy its resume command.
+Find sessions from Claude Code, Codex, Pi, Antigravity and OpenCode, including conversations from before you installed GitSense Chat. To resume a stopped session, highlight it and press `Enter` to see the option to copy its resume command.
 
 <p align="center"><strong>Watch the tabs change</strong> in Rex and Herdr App.<br>
 <strong>Pause either video</strong> to see how a Persona's title and description give you more to go on than a session name alone.</p>
@@ -313,7 +311,7 @@ On the left, several agents investigate the same import bug. On the right, the *
 
 ### Index local sessions
 
-On macOS and Linux, `gsc sessions sync start -d` starts a separate background watcher and local SQLite index for each supported harness it detects: Pi, Antigravity, Codex, Claude Code and OpenCode. GitSense Chat uses those indexes to show sessions, and `gsc sessions query` searches them from the terminal. This doesn't require `txcript`, add sessions to a Group, or register an inbox.
+On macOS and Linux, `gsc sessions sync start -d` starts a separate background watcher and local SQLite index for each supported harness it detects: Claude Code, Codex, Pi, Antigravity and OpenCode. GitSense Chat uses those indexes to show sessions, and `gsc sessions query` searches them from the terminal. This doesn't require `txcript`, add sessions to a Group, or register an inbox.
 
 ```bash
 gsc sessions sync start -d
@@ -382,7 +380,7 @@ You choose whether programs can run from the board, and for how long. In the piz
 
 ## Current support and boundaries
 
-Claude Code, Codex, Antigravity, Pi and OpenCode can each join a Group and post updates to it.
+Claude Code, Codex, Pi, Antigravity and OpenCode can each join a Group and post updates to it.
 
 Terminal focus (`x` in `gsc sessions tui`) currently supports Rex and Herdr App. In Rex, turn on Remote Control in Settings > General so Rex can switch to the agent's tab. Pi can locate its own pane. For other supported agents, ask them to run `gsc sessions whereami`.
 
