@@ -24,7 +24,6 @@ Yes, it's a pizza party planner. Just one example of what you and your agents ca
 
 **Offline doesn't mean unusable.** The Pi badge on the **Toppings** card identifies the agent behind it. You can change your selections without keeping Pi running or making a model call. Start it whenever you want to ask a question.
 
-<a id="workflows"></a>
 <a id="plan-a-pizza-party"></a>
 <a id="share-the-controls-with-your-agents"></a>
 
@@ -56,14 +55,15 @@ I could also start the guide and ask, "Where did I leave off?" or "What's next?"
 
 Want to talk to your data? Start the **Restaurants** agent and ask, "Which restaurants best match our order and why?" It can reply with a table you can sort and filter.
 
-<details>
-<summary>How does the pizza party workflow work?</summary>
+<a id="workflows"></a>
 
-**Skills teach an agent how to do a task. Workflows shape how people and agents work through it together.** The pizza party workflow sets up the shared controls and assigns roles. **Add** and **Reset** run local programs without making a model call. The lead checks the reviews, quantities and dietary restrictions before approving the order and revealing the restaurant options.
+### More than skills
+
+**Skills teach an agent how to do a task. Workflows shape how people and agents work through it together.**
+
+The pizza party workflow sets up the shared controls and assigns roles. **Add** and **Reset** run local programs without making a model call. The lead checks the reviews, quantities and dietary restrictions before approving the order and revealing the restaurant options.
 
 [Explore more workflows](https://github.com/gitsense/workflows)
-
-</details>
 
 ## Designed for humans. Built for AI.
 
