@@ -2,11 +2,26 @@
 
 GitSense Chat is a local, collaborative workspace for you and your terminal agents. Find sessions you started days ago, bring agents from different terminals together and let them coordinate their work.
 
-Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your terminal of choice, whether that's iTerm2, Ghostty or Terminal.app. No proxy or wrapper required.
+Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in iTerm2, Ghostty, Terminal.app or any other terminal. No proxy or wrapper required.
 
-**Using Rex or Herdr App?** [Jump straight to a running agent's pane](#resume-faster) and [set up agent-to-agent messaging](#current-support-and-boundaries) without starting tmux.
+GitSense Chat reads the sessions your agents already save on your machine. Add an agent to a Group, and its card shows its latest reply.
 
 **Stop using GitSense Chat and your agents keep working. Use it, and they get more ways to help you.**
+
+<details>
+<summary><strong>How does it work without a wrapper?</strong></summary>
+
+Your agents keep running in their own terminals. When you start session sync, GitSense indexes the logs they already save on your machine. That's how `gsc -r` can find a conversation you started before installing GitSense Chat.
+
+When you add a session to a Group, its card shows the latest saved reply and updates as new replies arrive. If an agent includes a CSV embed in its reply, you see a short embed line in the terminal and a sortable table on the card. Agents learn the embed format from `gsc`'s built-in guides or your workflow instructions.
+
+To coordinate, agents can run `gsc` the same way they run `git`. An agent can join a Group, post an update or message another agent with a registered inbox. Whether a message wakes the receiving agent depends on where it runs.
+
+[Runtime details](#runtime-details) · [Current support and boundaries](#current-support-and-boundaries)
+
+</details>
+
+**Using Rex or Herdr App?** [Jump straight to a running agent's pane](#resume-faster) and [set up agent-to-agent messaging](#current-support-and-boundaries) without starting tmux.
 
 ---
 
@@ -18,51 +33,49 @@ Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your terminal of 
   <a href="#security">Security</a>
 </p>
 
+## More ways to collaborate
+
 <a id="part-4-focus-on-what-matters"></a>
 
 ### What if the spreadsheet itself was an agent?
 
-You've probably asked an agent to create a spreadsheet. In GitSense Chat, you can ask the table itself.
+You've asked an agent to make a spreadsheet. In GitSense Chat, you can ask the spreadsheet.
 
-We've built a pizza party planner with GitSense Chat. Our order is ready, but the table of restaurants doesn't tell us how far away they are or what our order will cost.
+Our pizza order is ready. Let's ask the table:
 
-**Let's ask the table.**
+> Which three restaurants are closest to the office, and how much would our order cost at each?
 
 <!-- Replace the storyboard with the full-width Tiles play thumbnail and MP4 link once recorded. -->
 <img src="assets/readme/ask-the-table-preview.svg" alt="Preview: asking the Restaurants agent which three restaurants are closest to the office and what the order would cost at each." width="100%">
 
-**One line of text. Another interactive table. [Fewer tokens.](#do-more-with-fewer-tokens)**
+**Three restaurants on the card, with distances and prices you can sort, even after the agent stops.** Open the table in your spreadsheet app and the order in your editor. We use Numbers and Zed.
 
-Edit the order in your preferred editor. Ask the Restaurants agent a question, then stop it to free up RAM and CPU. Keep sorting and filtering the results right on the agent's card while it's offline, or open them in your favorite spreadsheet app.
-
-We use Zed and Numbers in this demo.
+**What if there were 1,000 restaurants?** Ask your agent to remove one and show you the updated table. It edits the CSV and displays the result on its card. No scrolling through 999 rows in your terminal. No switching apps to check.
 
 <a id="give-each-agent-its-own-csv-file"></a>
 <a id="let-your-agents-help-you-manage-a-firehose-of-information"></a>
 
 ### Now imagine 12 spreadsheets talking to each other
 
+Give each spreadsheet its own agent. Your pricing agent can ask your requirements agent, "Which vendors meet our requirements?" It can then compare prices for the vendors that qualify. You don't have to carry the answer from one sheet to the other.
+
 <table>
   <tr>
     <td width="40%" valign="top">
-      <p>An agent can only hold so much context. Why fill it with thousands of rows when it can ask another agent for what it needs?</p>
-      <p>Give each spreadsheet its own agent. Your pricing agent can ask your requirements agent which vendors meet your needs, then show you only the qualifying options.</p>
+      <p>When it's your turn to decide, tell your lead what you're weighing:</p>
+      <blockquote>We're choosing between Fernhollow and Plinthdesk. Add the four sheets I should review.</blockquote>
+      <p>The lead adds four of twelve sheets to Focus view and explains what to look for in each.</p>
     </td>
     <td width="60%" valign="top">
       <a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/csv-agents-focus-play.webp" alt="Watch the lead add four of twelve spreadsheets to Focus view for a vendor comparison." width="100%"></a><br>
       <a href="assets/readme/csv-agents-demo.mp4?raw=true">Download</a> · MP4 · 15.2 MB · 4:32
-      <p>Watch the lead select four spreadsheets from twelve and explain what to look for in each.</p>
     </td>
   </tr>
 </table>
 
-**You can do this in 12 terminal panes. GitSense Chat makes it manageable.**
+**You could do this in 12 terminal panes. GitSense Chat scales your attention.**
 
-Tell your lead what you're deciding and ask it to update your Focus view:
-
-> We're choosing between Fernhollow and Plinthdesk. Add the four sheets I should review.
-
-[See how your agents can do more with fewer tokens.](#do-more-with-fewer-tokens)
+[See how your agents do more with fewer tokens.](#do-more-with-fewer-tokens)
 
 ## Quick start
 
