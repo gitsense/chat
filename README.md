@@ -16,13 +16,13 @@
 
 <h3 align="center">Same agents. Same replies. More possibilities.</h3>
 
-<p align="center">Every card below is an actual agent running in a terminal of your choice. No wrappers required.</p>
+<p align="center">Yes, it's a pizza party planner. Every card is an agent you can run in your terminal of choice. Even the <strong>Toppings</strong> card. <strong>No proxy or wrapper required.</strong></p>
 
-<a href="assets/readme/hero-demo-final-app.png"><img src="assets/readme/hero-demo-final-app.png" alt="On the board, OpenCode is in Ready, Antigravity is in Working, and Pi is in Needs attention. In Done, Codex shows an importer diff and Claude Code shows a searchable table of order imports." width="100%"></a>
+<a href="#share-the-controls-with-your-agents"><img src="assets/readme/pizza-board-teaser-preview.png" alt="Placeholder for the Pizza Party planner showing the agents, topping and size controls, and shared order." width="100%"></a>
 
-<p align="center"><a href="#resume-faster">From terminal to Group</a> · <a href="#your-tools-your-muscle-memory">From single-line replies to interactive tables and diffs</a></p>
+<p align="center">A pizza party planner is just one example of a workspace you can build with your agents in GitSense Chat. Ask an agent to pick the toppings, adjust its choices yourself and let the others review the order before your lead approves it.</p>
 
-<h3 align="center">So what else can GitSense Chat do?</h3>
+<h3 align="center">Now imagine what else you could do with the agents you already use.</h3>
 
 <table align="center">
   <tr>
@@ -74,6 +74,18 @@ With a few agents, spinners and bells can help. With five, you're switching betw
     <td width="60%" valign="top">
       <a href="assets/readme/build-hello-world-together.mp4?raw=true"><img src="assets/readme/build-hello-world-together-play.webp" alt="Watch Claude Code coordinate the handoffs as Pi, Codex and Antigravity build and review Hello World." width="100%"></a><br>
       <a href="assets/readme/hello-world-final-board.webp">Full image</a> · <a href="assets/readme/build-hello-world-together.mp4?raw=true">Download</a> · MP4 · 11.0 MB · 2:25
+    </td>
+  </tr>
+  <tr>
+    <td width="40%" valign="top">
+      <a id="do-more-with-fewer-tokens"></a><strong>Do more with fewer tokens</strong>
+      <p>Your agents don't need to include the data in their replies. They can simply tell GitSense Chat where to find it.</p>
+      <p><strong>7,103 rows of data. One line in your terminal.</strong></p>
+      <p>Sort, filter and explore the table without another model call or adding messages to your agent's context.</p>
+    </td>
+    <td width="60%" valign="top">
+      <a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/csv-agents-focus-play.webp" alt="Watch twelve agents share their spreadsheets and a lead bring four tables into Focus view for a vendor comparison." width="100%"></a><br>
+      <a href="assets/readme/csv-agents-part-2.webp">Full image</a> · <a href="assets/readme/csv-agents-demo.mp4?raw=true">Download</a> · MP4 · 15.2 MB · 4:32
     </td>
   </tr>
 </table>
@@ -242,6 +254,8 @@ Ask Claude Code and Codex to review your order. Your lead checks their sign-offs
   </tr>
 </table>
 
+**What if you could talk to your data?** Start the Restaurants agent and ask, "Which restaurants best match our order and why?" It can reply with a comparison table you can sort and filter.
+
 **Skills teach an agent how to do a task. Workflows shape how people and agents work through it together.**
 
 [Explore more workflows for working with your agents](https://github.com/gitsense/workflows)
@@ -269,9 +283,7 @@ Now everything is in one place. But there's still too much to take in.
 
 Watch your lead bring those four tables into view and explain what to look for in each one. Switch to **Tiles** to browse your agents like a file tree. Explore the data yourself or ask an agent a follow-up question.
 
-<p align="center"><a href="assets/readme/csv-agents-demo.mp4?raw=true">Download</a> · MP4 · 15.2 MB · 4:32</p>
-
-<a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/csv-agents-focus-play.webp" alt="Watch the CSV agents demo: Focus view shows four selected tables in their original sections." width="100%"></a>
+[Watch the twelve-spreadsheet demo](#do-more-with-fewer-tokens)
 
 ## Do more with Pi
 
