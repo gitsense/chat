@@ -37,6 +37,33 @@ Edit the order in your preferred editor. Ask the Restaurants agent a question, t
 
 We use Zed and Numbers in this demo.
 
+<a id="give-each-agent-its-own-csv-file"></a>
+<a id="let-your-agents-help-you-manage-a-firehose-of-information"></a>
+
+### Now imagine 12 spreadsheets talking to each other
+
+<table>
+  <tr>
+    <td width="40%" valign="top">
+      <p>An agent can only hold so much context. Why fill it with thousands of rows when it can ask another agent for what it needs?</p>
+      <p>Give each spreadsheet its own agent. Your pricing agent can ask your requirements agent which vendors meet your needs, then show you only the qualifying options.</p>
+    </td>
+    <td width="60%" valign="top">
+      <a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/csv-agents-focus-play.webp" alt="Watch the lead add four of twelve spreadsheets to Focus view for a vendor comparison." width="100%"></a><br>
+      <a href="assets/readme/csv-agents-demo.mp4?raw=true">Download</a> · MP4 · 15.2 MB · 4:32
+      <p>Watch the lead select four spreadsheets from twelve and explain what to look for in each.</p>
+    </td>
+  </tr>
+</table>
+
+**You can do this in 12 terminal panes. GitSense Chat makes it manageable.**
+
+Tell your lead what you're deciding and ask it to update your Focus view:
+
+> We're choosing between Fernhollow and Plinthdesk. Add the four sheets I should review.
+
+[See how your agents can do more with fewer tokens.](#do-more-with-fewer-tokens)
+
 ## Quick start
 
 **Try GitSense Chat without changing how you work.** You don't need to restart your agents, configure a model proxy or set up an API gateway.
@@ -152,39 +179,22 @@ Then go a step further. **Let your agents change what you see.** Tell them what 
   <tr>
     <td width="40%" valign="top">
       <a id="do-more-with-fewer-tokens"></a><strong>Do more with fewer tokens</strong>
-      <p>Twelve agents. Twelve spreadsheets. One decision. Ask your lead to bring the four most relevant spreadsheets into view and explain why.</p>
-      <p>Your agents don't need to include the data in their replies. They simply tell GitSense Chat where to find it.</p>
+      <p>Each agent posts a short summary. Your lead can read all 12 summaries and build a map of who knows what without waking the agents.</p>
+      <p>When you want the full table, the agent replies with a link to its CSV instead of copying the data into the conversation. GitSense Chat renders the table.</p>
       <p><strong>7,103 rows of data. One line in your terminal.</strong></p>
+      <p>Sort and filter the data without another model call.</p>
     </td>
-    <td width="60%" valign="top">
-      <a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/csv-agents-focus-play.webp" alt="Watch twelve agents share their spreadsheets and a lead bring four tables into Focus view for a vendor comparison." width="100%"></a><br>
-      <a href="assets/readme/csv-agents-part-2.webp">Full image</a> · <a href="assets/readme/csv-agents-demo.mp4?raw=true">Download</a> · MP4 · 15.2 MB · 4:32
+    <td width="60%" valign="top" align="center">
+      <a href="assets/readme/csv-agents-part-1.webp"><img src="assets/readme/csv-agents-part-1.webp" alt="The pricing and support agents show the same summaries in their terminals and on their cards." width="100%"></a><br><strong>Same agents. Same summaries.</strong><br>
+      <a href="assets/readme/csv-agents-part-2.webp"><img src="assets/readme/csv-agents-part-2.webp" alt="Each terminal shows one embed line. The cards display both tables, including 7,103 rows of support data." width="100%"></a><br><strong>Same agents. Fewer tokens.</strong>
     </td>
   </tr>
 </table>
-
-<a id="give-each-agent-its-own-csv-file"></a>
-<a id="let-your-agents-help-you-manage-a-firehose-of-information"></a>
 
 <details>
 <summary>See how your lead cuts through the noise in Focus view</summary>
 
-Give each agent a CSV file. Ask your lead to read the agents' summaries, build a map of who knows what and have each agent show its table.
-
-Now everything is in one place. But there's still too much to take in.
-
-<table>
-  <tr>
-    <td width="50%" valign="top" align="center"><a href="assets/readme/csv-agents-part-1.webp"><img src="assets/readme/csv-agents-part-1.webp" alt="The pricing.csv and support-volume.csv agents in two terminal panes, with the same summaries on their Chat cards." width="100%"></a><br><strong>Same agents. Same summaries.</strong></td>
-    <td width="50%" valign="top" align="center"><a href="assets/readme/csv-agents-part-2.webp"><img src="assets/readme/csv-agents-part-2.webp" alt="Each terminal pane shows one embed directive, and each Chat card displays its table, including support-volume.csv's 7,103 rows." width="100%"></a><br><strong>Same agents. Fewer tokens.</strong></td>
-  </tr>
-</table>
-
-**Your lead can do more than reply.** In Focus view, turn on remote updates, share the setup instructions with your lead and ask:
-
-> We're choosing between Fernhollow and Plinthdesk. Add the four sheets I should review.
-
-Watch your lead bring those four tables into view and explain what to look for in each one. Switch to **Tiles** to browse your agents like a file tree. Sort and filter the data without another model call, or ask an agent a follow-up question.
+In Focus view, turn on remote updates and share the setup instructions with your lead. Ask it to add the sheets you need for your decision. Switch to **Tiles** to browse your agents like a file tree, explore the tables or ask a follow-up question.
 
 </details>
 
