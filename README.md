@@ -4,7 +4,7 @@ GitSense Chat is a local, collaborative workspace for you and your terminal agen
 
 Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in iTerm2, Ghostty, Terminal.app or any other terminal. No proxy or wrapper required.
 
-GitSense Chat reads the sessions your agents already save on your machine. Add an agent to a Group, and its card shows its latest reply.
+GitSense Chat reads the sessions your agents already save on your machine. Add an agent to a Group, and its card shows its latest reply. Enable messaging, reply in GitSense Chat and watch your terminal scroll.
 
 **Stop using GitSense Chat and your agents keep working. Use it, and they get more ways to help you.**
 
