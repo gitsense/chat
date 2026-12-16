@@ -4,7 +4,7 @@ GitSense Chat is a local, collaborative workspace for you and your terminal agen
 
 Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in iTerm2, Ghostty, Terminal.app or any other terminal. No proxy or wrapper required.
 
-GitSense Chat reads the sessions your agents already save on your machine. Add an agent to a Group, and its card shows its latest reply. Enable messaging, reply in GitSense Chat and watch your terminal scroll.
+GitSense Chat reads the sessions your agents already save on your machine. Open the app to review their latest replies. Enable messaging, reply in GitSense Chat and watch your terminal scroll.
 
 **Stop using GitSense Chat and your agents keep working. Use it, and they get more ways to help you.**
 
@@ -13,9 +13,9 @@ GitSense Chat reads the sessions your agents already save on your machine. Add a
 
 Your agents keep running in their own terminals. When you start session sync, GitSense indexes the logs they already save on your machine. That's how `gsc -r` can find a conversation you started before installing GitSense Chat.
 
-When you add a session to a Group, its card shows the latest saved reply and updates as new replies arrive. If an agent includes a CSV embed in its reply, you see a short embed line in the terminal and a sortable table on the card. Agents learn the embed format from `gsc`'s built-in guides or your workflow instructions.
+When you add a session to a GitSense Chat Group, its card shows the latest saved reply and updates as new replies arrive. If an agent includes a CSV embed in its reply, you see a short embed line in the terminal and a sortable table on the card. Agents learn the embed format from `gsc`'s built-in guides or your workflow instructions.
 
-To coordinate, agents can run `gsc` the same way they run `git`. An agent can join a Group, post an update or message another agent with a registered inbox. Whether a message wakes the receiving agent depends on where it runs.
+To coordinate, agents can run `gsc` the same way they run `git`. They can join Groups, post updates and message each other directly. To receive messages, an agent needs a registered inbox. Depending on where it runs, GitSense can wake it when a message arrives, or the agent can check its inbox itself.
 
 [Runtime details](#runtime-details) · [Current support and boundaries](#current-support-and-boundaries)
 
