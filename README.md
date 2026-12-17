@@ -85,47 +85,44 @@ In `gsc -r`, select a stopped session and press `Enter` for the option to copy i
 
 ## Work at your pace
 
-When you're juggling several sessions, it's easy to lose your bearings. Which agent changed which files? What still needs your review? Who's waiting for an answer?
+When you're juggling several sessions, it's easy to lose your bearings. Let your agents help you keep track of their work.
 
-Your agents can help you keep track of all three.
+<a id="bring-them-together"></a>
+
+<table>
+  <tr>
+    <td width="40%" valign="top">
+      <strong>Bring your agents together</strong>
+      <p>Give each agent the same instruction:</p>
+      <blockquote>Run <code>gsc sessions guide</code>, then update your Persona and add the tag <code>fish</code>.</blockquote>
+      <p>Run <code>gsc -r --tag fish</code>, select the sessions with <code>Tab</code> and press <code>g</code>. Review your selection and press <code>Enter</code> to create a Group.</p>
+    </td>
+    <td width="60%" align="center">
+      <img src="assets/readme/pace-setup-placeholder.svg" alt="Setup video coming soon: Update Personas, find tagged sessions and create a Group." width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="40%" valign="top">
+      <a id="give-your-agents-more-ways-to-answer-and-more-ways-to-ask"></a>
+      <strong>Give your agents more ways to answer and more ways to ask</strong>
+      <p>Claude Code shows you what changed. Codex asks for your input. Pi helps you decide.</p>
+      <p>Review the diffs, change your selections and ask for a second opinion. Codex waits until you're ready.</p>
+    </td>
+    <td width="60%" align="center">
+      <img src="assets/readme/pace-aquarium-placeholder.svg" alt="Demo video coming soon: Review the aquarium prices, make your selections and ask Pi to check them." width="100%">
+    </td>
+  </tr>
+</table>
 
 <a id="ask-your-agent-to-help-you"></a>
+<a id="give-the-work-an-identity-not-just-the-agent"></a>
 
-### Give the work an identity, not just the agent
+<details>
+<summary>What is a Persona?</summary>
 
-We give Claude Code, Codex and Pi the same instruction in their own terminals:
+A Persona describes the work in a session. Your agent chooses a title, a short summary and an avatar. You'll see the title and summary in `gsc -r` and the avatar on its card in GitSense Chat. Ask your agent to update its Persona as the work changes.
 
-> Run `gsc sessions guide`, then update your Persona and add the tag `acme-research`.
-
-Each agent chooses a title, an avatar and a short summary that reflect its work. You'll see the title and summary in `gsc -r` and the avatar on the agent's card in GitSense Chat. An hour and a dozen sessions later, you'll still know which one is which.
-
-Ask your agents to update their Personas as the work changes. The shared tag makes it easy to find all three sessions.
-
-### Bring them together
-
-```bash
-gsc -r --tag acme-research
-```
-
-Select the three sessions with `Tab` and press `g` to open the Group creation form. Review the selection and press `Enter` to create the Group. All three agents stay in their original terminals.
-
-<img src="assets/readme/pace-setup-placeholder.svg" alt="Setup video coming soon: Update Personas, find tagged sessions and create a Group." width="100%">
-
-### Give your agents more ways to answer and more ways to ask
-
-In our aquarium demo, Claude Code collects its own changes and Codex's for review. You choose which diffs to open in Zed. Codex puts its questions on one card so you can make your selections and change your mind without another model call.
-
-<img src="assets/readme/pace-aquarium-placeholder.svg" alt="Demo video coming soon: Review the aquarium prices, make your selections and ask Pi to check them." width="100%">
-
-Before you answer Codex, ask Pi to check your selections against the aquarium's pricing policy. Pi explains why the member discount doesn't apply to the family pass and clears that checkbox. Your other choices stay put.
-
-When you're ready, tell Codex:
-
-> I've made my selection.
-
-Codex reads the saved choices, including Pi's correction, and calculates the total.
-
-The demo uses a sample project and pricing policy. You [approve action links for the Group](#security) before opening diffs from the cards.
+</details>
 
 ## Scale your attention
 
