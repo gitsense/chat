@@ -59,12 +59,14 @@ Open the table in your spreadsheet app and the order in your editor. We use Numb
 
 ### Now imagine 12 spreadsheets talking to each other
 
-Give each spreadsheet its own agent. Your pricing agent can ask your requirements agent, "Which vendors meet our requirements?" It can then compare prices for the vendors that qualify. You don't have to carry the answer from one sheet to the other.
+**Your agents have limited context. You have limited attention.**
+
+In our demo, we give each of the 12 spreadsheets its own agent, with a lead to coordinate them. The pricing agent can ask the requirements agent, "Which vendors meet our requirements?" and compare prices for the qualifying vendors without loading the entire requirements spreadsheet into its context. You don't have to carry the answer from one sheet to the other.
 
 <table>
   <tr>
     <td width="40%" valign="top">
-      <p>When it's your turn to decide, tell your lead what you're weighing:</p>
+      <p>When it's time to decide, we tell our lead what we're weighing:</p>
       <blockquote>We're choosing between Fernhollow and Plinthdesk. Add the four sheets I should review.</blockquote>
       <p>The lead adds four of twelve sheets to Focus view and explains what to look for in each.</p>
     </td>
@@ -78,6 +80,8 @@ Give each spreadsheet its own agent. Your pricing agent can ask your requirement
 **You could do this in 12 terminal panes. GitSense Chat scales your attention.**
 
 [See how your agents do more with fewer tokens.](#do-more-with-fewer-tokens)
+
+And your agents don't have to work on spreadsheets. Each one could focus on a component of a large codebase, a section of a legal document or a chapter of a book.
 
 ## Quick start
 
