@@ -99,8 +99,6 @@ Codex reads the saved choices, including Pi's correction, and calculates the tot
 
 The demo uses a sample project and pricing policy. You [approve action links for the Group](#security) before opening diffs from the cards.
 
-<a id="designed-for-humans-built-for-ai"></a>
-
 ## Scale your attention
 
 You could always give 12 agents one spreadsheet each. The hard part was keeping track of what each agent knew and figuring out which sheets you needed to see.
@@ -211,51 +209,67 @@ In `gsc -r`, select a stopped session and press `Enter` for the option to copy i
 
 **Using Rex or Herdr App?** [Set up terminal switching](#set-up-terminal-switching) and [agent-to-agent messaging](#set-up-agent-to-agent-messaging) without starting tmux.
 
-The same session can appear in **Active** with the work you're following and in **Billing** with every agent that worked on billing.
+<a id="designed-for-humans-built-for-ai"></a>
 
-Agents can also move their own cards between sections. [Watch Pi name its card Planner and move it to Approved](assets/follow-your-agents-work.mp4?raw=true) after you approve its plan. [Full image](assets/follow-your-agents-work.webp) · MP4 · 2:44
+### Follow your agents' work
 
-<a id="part-4-focus-on-what-matters"></a>
-<a id="what-if-the-spreadsheet-itself-was-an-agent"></a>
-<a id="what-if-your-agent-could-be-a-spreadsheet"></a>
-<a id="have-you-ever-seen-an-agent-become-a-spreadsheet"></a>
-<a id="your-agent-can-be-the-spreadsheet"></a>
-<a id="your-agent-can-be-a-spreadsheet"></a>
-
-### This spreadsheet is an agent
+The same session can appear in **Active** with the work you're following and in **Billing** with every agent that worked on billing. Within a Group, agents can move their own cards as the work progresses.
 
 <table>
   <tr>
     <td width="40%" valign="top">
-      <p>Our <a href="#share-the-controls-with-your-agents">pizza party planner</a> has an order for 12 and a table of 14 restaurants. We start the Restaurants agent and ask:</p>
-      <blockquote>Which three restaurants are closest to the office, and how much would our order cost at each?</blockquote>
-      <p>We stop the agent and sort its answer by cost without another model call.</p>
+      <strong>Watch the plan move to Approved</strong>
+      <p>Antigravity and Pi join the same Group. Pi names its card Planner and posts a plan for review.</p>
+      <p>Approve the plan on the card. Your reply appears in Pi's terminal, and Pi moves its card to <strong>Approved</strong>.</p>
     </td>
     <td width="60%" valign="top">
-      <a href="assets/readme/plan-a-pizza-party-part-4.mp4?raw=true"><img src="assets/readme/plan-a-pizza-party-part-4-play.webp" alt="The Restaurants agent returns a table of three restaurants, distances and estimated costs." width="100%"></a><br>
-      <a href="assets/readme/plan-a-pizza-party-part-4.mp4?raw=true">Download Part 4</a> · MP4 · 13.7 MB · 2:06
+      <a href="assets/follow-your-agents-work.mp4?raw=true"><img src="assets/follow-your-agents-work-play.webp" alt="Watch Pi move its Planner card to Approved after you reply in GitSense Chat." width="100%"></a><br>
+      <a href="assets/follow-your-agents-work.webp">Full image</a> · <a href="assets/follow-your-agents-work.mp4?raw=true">Download</a> · MP4 · 14.4 MB · 2:44
     </td>
   </tr>
 </table>
 
-The restaurants, distances and prices are demo data.
+<a id="build-hello-world-together"></a>
+<a id="let-one-agent-coordinate-the-others"></a>
+
+<table>
+  <tr>
+    <td width="40%" valign="top">
+      <strong>Let one agent coordinate the others</strong>
+      <p>You decide when to start each step. Check a box and Claude Code follows the demo script to send the next agent its instructions.</p>
+      <p>Pi writes Hello World. Codex changes "Hello" to "Hey". Antigravity reviews the change and signs off.</p>
+      <p>Open the source, the diff and the sign-off from the Artifacts card.</p>
+    </td>
+    <td width="60%" valign="top">
+      <a href="assets/readme/build-hello-world-together.mp4?raw=true"><img src="assets/readme/build-hello-world-together-play.webp" alt="Watch Claude Code coordinate the handoffs as Pi, Codex and Antigravity build and review Hello World." width="100%"></a><br>
+      <a href="assets/readme/hello-world-final-board.webp">Full image</a> · <a href="assets/readme/build-hello-world-together.mp4?raw=true">Download</a> · MP4 · 11.0 MB · 2:25
+    </td>
+  </tr>
+</table>
+
+<a id="your-tools-your-muscle-memory"></a>
+
+You can review the diff on Codex's card or open it in Zed. For the [pizza party](#part-4-focus-on-what-matters), you can open the restaurant prices in Numbers. Reopening these files doesn't require another model call.
 
 <a id="same-agents-same-replies-more-possibilities"></a>
 <a id="how-did-we-get-here"></a>
 <a id="how-did-we-build-the-pizza-party-planner"></a>
-<a id="plan-a-pizza-party"></a>
 <a id="your-agents-can-do-more-than-you-think"></a>
+<a id="share-the-controls-with-your-agents"></a>
 
-### Share the controls with your agents
+### Plan a pizza party
 
-Pick your toppings or ask Antigravity to pick them for you. Refine its choices, then ask Claude Code and Codex to review the order.
+You and your agents can use the same controls. In this demo, we're ordering pizza for 12. After adding the meat lovers pizza, we ask Antigravity to pick the next one:
+
+> Now choose the vegetarian one and tell me why. Set it on the board and wait for me to add it.
+
+Antigravity selects the toppings. We uncheck **Mushrooms** and click **Add to order**. Then we ask Pi to get Claude Code and Codex to review the order.
 
 <a href="assets/readme/plan-a-pizza-party.webp"><img src="assets/readme/plan-a-pizza-party.webp" alt="Pizza Party planner with agent reviewers, offline Pi cards for toppings and pizza sizes, an approved order for 12 guests and a sortable restaurant table." width="100%"></a>
 
 **Notice "offline" in the bottom-left corner of the Toppings card?** The little Pi badge on the mushroom tells you there's an agent behind it. You can change your selections without keeping that agent running or making a model call.
 
-<details>
-<summary>Watch Parts 1 to 3: how we built the pizza party planner</summary>
+**Start with [Part 3](assets/readme/pizza-party-part-3.mp4?raw=true) to see us change Antigravity's choices.** Parts 1 and 2 show how we set up the board and invited the agents.
 
 <table>
   <tr>
@@ -275,11 +289,34 @@ Pick your toppings or ask Antigravity to pick them for you. Refine its choices, 
   </tr>
 </table>
 
+<a id="part-4-focus-on-what-matters"></a>
+<a id="what-if-the-spreadsheet-itself-was-an-agent"></a>
+<a id="what-if-your-agent-could-be-a-spreadsheet"></a>
+<a id="have-you-ever-seen-an-agent-become-a-spreadsheet"></a>
+<a id="your-agent-can-be-the-spreadsheet"></a>
+<a id="your-agent-can-be-a-spreadsheet"></a>
+
+#### This spreadsheet is an agent
+
+<table>
+  <tr>
+    <td width="40%" valign="top">
+      <p>Once Pi approves the order, the Restaurants card shows prices and ratings for 14 restaurants. We start the agent behind the table and ask:</p>
+      <blockquote>Which three restaurants are closest to the office, and how much would our order cost at each?</blockquote>
+      <p>We stop the agent and sort its answer by cost without another model call.</p>
+    </td>
+    <td width="60%" valign="top">
+      <a href="assets/readme/plan-a-pizza-party-part-4.mp4?raw=true"><img src="assets/readme/plan-a-pizza-party-part-4-play.webp" alt="The Restaurants agent returns a table of three restaurants, distances and estimated costs." width="100%"></a><br>
+      <a href="assets/readme/plan-a-pizza-party-part-4.mp4?raw=true">Download Part 4</a> · MP4 · 13.7 MB · 2:06
+    </td>
+  </tr>
+</table>
+
+The restaurants, distances and prices are demo data.
+
 **Even the demo guide is an agent.** In these videos, I use the guide while it's offline. From its card, I check off steps, copy prompts and open callouts in TextEdit.
 
 I could also start the guide and ask, "Where did I leave off?" or "What's next?"
-
-</details>
 
 <a id="workflows"></a>
 <a id="more-than-skills"></a>
@@ -289,28 +326,6 @@ I could also start the guide and ask, "Where did I leave off?" or "What's next?"
 The pizza party workflow sets up the shared controls and assigns roles. **Add** and **Reset** run local programs without making a model call. The lead checks the reviews, quantities and dietary restrictions before approving the order and revealing the restaurant options.
 
 [Explore more workflows](https://github.com/gitsense/workflows)
-
-<a id="build-hello-world-together"></a>
-
-### Let one agent coordinate the others
-
-<table>
-  <tr>
-    <td width="40%" valign="top">
-      <p>You decide when to start each step. Check a box and Claude Code follows the demo script to send the next agent its instructions.</p>
-      <p>Pi writes Hello World. Codex changes "Hello" to "Hey". Antigravity reviews the change and signs off.</p>
-      <p>Open the source, the diff and the sign-off from the Artifacts card.</p>
-    </td>
-    <td width="60%" valign="top">
-      <a href="assets/readme/build-hello-world-together.mp4?raw=true"><img src="assets/readme/build-hello-world-together-play.webp" alt="Watch Claude Code coordinate the handoffs as Pi, Codex and Antigravity build and review Hello World." width="100%"></a><br>
-      <a href="assets/readme/hello-world-final-board.webp">Full image</a> · <a href="assets/readme/build-hello-world-together.mp4?raw=true">Download</a> · MP4 · 11.0 MB · 2:25
-    </td>
-  </tr>
-</table>
-
-<a id="your-tools-your-muscle-memory"></a>
-
-You can review the diff on Codex's card or open it in Zed. For the [pizza party](#part-4-focus-on-what-matters), you can open the restaurant prices in Numbers. Reopening these files doesn't require another model call.
 
 ## Do more with Pi
 
