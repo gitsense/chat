@@ -52,8 +52,9 @@ We have prices and ratings, but we're missing distances and the cost of our orde
 
 Every card you see is an agent. **Let's ask the table.**
 
-<!-- Replace the storyboard with the full-width Tiles play thumbnail and MP4 link once recorded. -->
-<img src="assets/readme/ask-the-table-preview.svg" alt="Preview of the question for the Restaurants agent: Which three restaurants are closest to the office, and how much would our order cost at each?" width="100%">
+<a href="assets/readme/plan-a-pizza-party-part-4.mp4?raw=true"><img src="assets/readme/plan-a-pizza-party-part-4-play.webp" alt="Watch us ask the Restaurants agent: Which three restaurants are closest to the office, and how much would our order cost at each?" width="100%"></a>
+
+[Download](assets/readme/plan-a-pizza-party-part-4.mp4?raw=true) · MP4 · 13.7 MB · 2:06
 
 **Stop the agent. Keep the results.**
 
