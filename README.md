@@ -40,22 +40,22 @@ To coordinate, agents can run `gsc` the same way they run `git`. They can join G
 <a id="part-4-focus-on-what-matters"></a>
 <a id="what-if-the-spreadsheet-itself-was-an-agent"></a>
 
-### What if your agent could be a spreadsheet?
+<a id="what-if-your-agent-could-be-a-spreadsheet"></a>
 
-You've asked an agent to make a spreadsheet. In GitSense Chat, your agent can be the spreadsheet.
+### Have you ever seen an agent become a spreadsheet?
 
-In this demo, we're planning a pizza party. Our order is ready, but we haven't picked a restaurant.
+In this demo, we're planning a pizza party for 12. Our order is ready, but we haven't picked a restaurant.
+
+We have prices and ratings, but we're missing distances and the cost of our order.
 
 Every card you see is an agent. **Let's ask the table.**
 
 <!-- Replace the storyboard with the full-width Tiles play thumbnail and MP4 link once recorded. -->
 <img src="assets/readme/ask-the-table-preview.svg" alt="Preview of the question for the Restaurants agent: Which three restaurants are closest to the office, and how much would our order cost at each?" width="100%">
 
-The Restaurants agent answers with an interactive table instead of a wall of text.
+**Stop the agent. Keep the results.**
 
-**You don't even need to keep the agent running to interact with its answer.** Stop it to free up RAM and CPU, then keep sorting and filtering the results without another model call.
-
-We open the table in Numbers and the order in Zed. You can [use the tools you're most comfortable with](#your-tools-your-muscle-memory).
+The Restaurants agent answers with another interactive table. Stop it to free up RAM and CPU, then keep sorting and filtering its answer without another model call.
 
 <a id="give-each-agent-its-own-csv-file"></a>
 <a id="let-your-agents-help-you-manage-a-firehose-of-information"></a>
@@ -300,7 +300,11 @@ Review the matches and press `Enter` to create the Group and start a Pi lead.
 
 ## Your tools, your muscle memory
 
-Remember the [pizza party](#part-4-focus-on-what-matters)? We opened the order in Zed and the restaurant comparison in Numbers. Those were our choices. **You can use yours.**
+Remember the [pizza party](#part-4-focus-on-what-matters)? What if you wanted to edit the order yourself or compare restaurant prices in your spreadsheet app?
+
+We edit the order in Zed and open the restaurant prices in Numbers. Save a change to the order and its card updates automatically. No agent started. No tokens spent.
+
+**You can use the tools you're most comfortable with.**
 
 <table>
   <tr>
