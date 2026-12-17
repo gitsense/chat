@@ -37,6 +37,10 @@ To coordinate, agents can run `gsc` the same way they run `git`. They can join G
 
 ## Same agents. Same tools. New ways to work together.
 
+Your agents can do more than you think. They can change how you interact with their answers, ask each other for information and help you decide what deserves your attention.
+
+Let's start with one of your agents.
+
 <a id="part-4-focus-on-what-matters"></a>
 <a id="what-if-the-spreadsheet-itself-was-an-agent"></a>
 <a id="what-if-your-agent-could-be-a-spreadsheet"></a>
@@ -52,9 +56,11 @@ We have prices and ratings, but we're missing distances and the cost of our orde
 
 Every card you see is an agent. **Let's ask the table.**
 
-<a href="assets/readme/plan-a-pizza-party-part-4.mp4?raw=true"><img src="assets/readme/plan-a-pizza-party-part-4-play.webp" alt="Watch us ask the Restaurants agent: Which three restaurants are closest to the office, and how much would our order cost at each?" width="100%"></a>
+<p align="center">
+  <a href="assets/readme/plan-a-pizza-party-part-4.mp4?raw=true">Download</a> · MP4 · 13.7 MB · 2:06
+</p>
 
-[Download](assets/readme/plan-a-pizza-party-part-4.mp4?raw=true) · MP4 · 13.7 MB · 2:06
+<a href="assets/readme/plan-a-pizza-party-part-4.mp4?raw=true"><img src="assets/readme/plan-a-pizza-party-part-4-play.webp" alt="Watch us ask the Restaurants agent: Which three restaurants are closest to the office, and how much would our order cost at each?" width="100%"></a>
 
 **Stop the agent. Keep the results.**
 
@@ -162,9 +168,9 @@ For this demo, we defined a [pizza party workflow](#more-than-skills) that deter
 **Notice "offline" in the bottom-left corner of the Toppings card?** The little Pi badge on the mushroom tells you there's an agent behind it. You can change your selections without keeping that agent running or making a model call.
 
 <a id="plan-a-pizza-party"></a>
-<a id="share-the-controls-with-your-agents"></a>
+<a id="your-agents-can-do-more-than-you-think"></a>
 
-### Your agents can do more than you think
+### Share the controls with your agents
 
 Pick your toppings or ask Antigravity to pick them for you. Refine its choices, then ask Claude Code and Codex to review the order.
 
