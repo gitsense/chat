@@ -37,16 +37,20 @@ To coordinate, agents can run `gsc` the same way they run `git`. They can join G
 
 ## Same agents. Same tools. New ways to work together.
 
-Your agents can do more than you think. They can change how you interact with their answers, ask each other for information and help you decide what deserves your attention.
+With GitSense Chat, your agents can do more than you think. You can interact with the same replies you see in your terminal in new ways.
 
-Let's start with one of your agents.
+Your agents can draw on each other's knowledge. Make one of them your lead to keep track of who knows what and help you manage the firehose of information by showing you what deserves your attention.
+
+**Here are just two examples. Let's start with one of your agents.**
 
 <a id="part-4-focus-on-what-matters"></a>
 <a id="what-if-the-spreadsheet-itself-was-an-agent"></a>
 <a id="what-if-your-agent-could-be-a-spreadsheet"></a>
 <a id="have-you-ever-seen-an-agent-become-a-spreadsheet"></a>
 
-### Your agent can be the spreadsheet
+<a id="your-agent-can-be-the-spreadsheet"></a>
+
+### Your agent can be a spreadsheet
 
 You've probably asked an agent to make a spreadsheet. In GitSense Chat, you can talk to the spreadsheet itself.
 
