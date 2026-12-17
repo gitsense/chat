@@ -8,7 +8,7 @@ Your agents need context, and so do you. You spend time helping your agents unde
 
 <a href="#work-at-your-pace"><img src="assets/readme/hero-video-placeholder.svg" alt="Work at your pace: see how we bring three agents together in GitSense Chat." width="100%"></a>
 
-<p align="center">Claude Code and Codex in Rex. Pi in Herdr App.</p>
+<p align="center">Claude Code and Codex in Rex. Pi in Herdr App. Together in GitSense Chat.</p>
 
 Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your preferred terminal. GitSense Chat reads the sessions they already save on your machine. No proxy or wrapper required.
 
