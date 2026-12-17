@@ -19,7 +19,7 @@ Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your preferred te
 
 ---
 
-[Quick start](#quick-start) · [Work at your pace](#work-at-your-pace) · [Scale your attention](#scale-your-attention) · [More possibilities](#same-agents-same-tools-more-possibilities) · [Do more with Pi](#do-more-with-pi) · [Runtime details](#runtime-details) · [Security](#security)
+[Quick start](#quick-start) · [Work at your pace](#work-at-your-pace) · [Scale your attention](#scale-your-attention) · [Follow your agents' work](#follow-your-agents-work) · [Shared controls](#rethink-how-you-interact-with-your-agents) · [Do more with Pi](#do-more-with-pi) · [Runtime details](#runtime-details) · [Security](#security)
 
 ## Quick start
 
@@ -55,6 +55,32 @@ gsc -r
 
 Give the first sync a few minutes. Select a session and press `Enter` to see how to resume it.
 
+<a id="resume-faster"></a>
+<a id="find-your-work-again"></a>
+<a id="start-in-your-terminal"></a>
+
+<details>
+<summary><strong>Resume a session or jump straight to a running agent</strong></summary>
+
+In `gsc -r`, select a stopped session and press `Enter` for the option to copy its resume command. In Rex or Herdr App, select a running session and press `Enter`, then `x` to jump to its pane.
+
+<table>
+  <tr>
+    <th width="33%">Any terminal</th>
+    <th width="33%">Claude Code in Rex</th>
+    <th width="33%">Codex in Herdr App</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="assets/readme/agent-sessions-tui-resume-full.webp"><img src="assets/readme/agent-sessions-tui-resume.webp" alt="The session finder offers to copy the resume command for an Antigravity session." width="100%"></a><br><a href="assets/readme/agent-sessions-tui-resume-full.webp">Copy a resume command</a> · Screenshot</td>
+    <td align="center"><a href="assets/readme/resume-faster-rex-tui.mp4?raw=true"><img src="assets/readme/resume-faster-rex-tui-play.webp" alt="Watch gsc -r switch to Claude Code's tab in Rex." width="100%"></a><br><a href="assets/readme/resume-faster-rex-tui.mp4?raw=true">Download</a> · MP4 · 766 KB · 0:16</td>
+    <td align="center"><a href="assets/readme/resume-faster-herdr-tui.mp4?raw=true"><img src="assets/readme/resume-faster-herdr-tui-play.webp" alt="Watch gsc -r switch to Codex's tab in Herdr App." width="100%"></a><br><a href="assets/readme/resume-faster-herdr-tui.mp4?raw=true">Download</a> · MP4 · 782 KB · 0:16</td>
+  </tr>
+</table>
+
+**Using Rex or Herdr App?** [Set up terminal switching](#set-up-terminal-switching) and [agent-to-agent messaging](#set-up-agent-to-agent-messaging) without starting tmux.
+
+</details>
+
 [How it works](#runtime-details) · [Current support](#current-support-and-boundaries)
 
 ## Work at your pace
@@ -71,7 +97,9 @@ We give Claude Code, Codex and Pi the same instruction in their own terminals:
 
 > Run `gsc sessions guide`, then update your Persona and add the tag `acme-research`.
 
-Each agent chooses a title, an avatar and a short summary that reflect its work. The shared tag makes it easy to find all three sessions.
+Each agent chooses a title, an avatar and a short summary that reflect its work. You'll see the title and summary in `gsc -r` and the avatar on the agent's card in GitSense Chat. An hour and a dozen sessions later, you'll still know which one is which.
+
+Ask your agents to update their Personas as the work changes. The shared tag makes it easy to find all three sessions.
 
 ### Bring them together
 
@@ -180,38 +208,10 @@ Review the matches and press `Enter` to create the Group and start a Pi lead.
 <a id="more-ways-to-collaborate"></a>
 <a id="same-agents-same-tools-new-ways-to-work-together"></a>
 
-## Same agents. Same tools. More possibilities.
-
-GitSense Chat is designed to help you get more out of the agents and tools you use today.
-
-<a id="resume-faster"></a>
-
-### Find your work again
-
-Ask your agent to [update its Persona](#ask-your-agent-to-help-you) as the work changes. You'll see the title and summary in `gsc -r` and the avatar on the agent's card in GitSense Chat. An hour and a dozen sessions later, you'll still know which one is which.
-
-<a id="start-in-your-terminal"></a>
-
-In `gsc -r`, select a stopped session and press `Enter` for the option to copy its resume command. In Rex or Herdr App, select a running session and press `Enter`, then `x` to jump to its pane.
-
-<table>
-  <tr>
-    <th width="33%">Any terminal</th>
-    <th width="33%">Claude Code in Rex</th>
-    <th width="33%">Codex in Herdr App</th>
-  </tr>
-  <tr>
-    <td align="center"><a href="assets/readme/agent-sessions-tui-resume-full.webp"><img src="assets/readme/agent-sessions-tui-resume.webp" alt="The session finder offers to copy the resume command for an Antigravity session." width="100%"></a><br><a href="assets/readme/agent-sessions-tui-resume-full.webp">Copy a resume command</a> · Screenshot</td>
-    <td align="center"><a href="assets/readme/resume-faster-rex-tui.mp4?raw=true"><img src="assets/readme/resume-faster-rex-tui-play.webp" alt="Watch gsc -r switch to Claude Code's tab in Rex." width="100%"></a><br><a href="assets/readme/resume-faster-rex-tui.mp4?raw=true">Download</a> · MP4 · 766 KB · 0:16</td>
-    <td align="center"><a href="assets/readme/resume-faster-herdr-tui.mp4?raw=true"><img src="assets/readme/resume-faster-herdr-tui-play.webp" alt="Watch gsc -r switch to Codex's tab in Herdr App." width="100%"></a><br><a href="assets/readme/resume-faster-herdr-tui.mp4?raw=true">Download</a> · MP4 · 782 KB · 0:16</td>
-  </tr>
-</table>
-
-**Using Rex or Herdr App?** [Set up terminal switching](#set-up-terminal-switching) and [agent-to-agent messaging](#set-up-agent-to-agent-messaging) without starting tmux.
-
+<a id="same-agents-same-tools-more-possibilities"></a>
 <a id="designed-for-humans-built-for-ai"></a>
 
-### Follow your agents' work
+## Follow your agents' work
 
 The same session can appear in **Active** with the work you're following and in **Billing** with every agent that worked on billing. Within a Group, agents can move their own cards as the work progresses.
 
@@ -257,7 +257,7 @@ You can review the diff on Codex's card or open it in Zed. For the [pizza party]
 <a id="your-agents-can-do-more-than-you-think"></a>
 <a id="share-the-controls-with-your-agents"></a>
 
-### Rethink how you interact with your agents
+## Rethink how you interact with your agents
 
 Sometimes it's easier to ask an agent to do something. Sometimes it's easier to do it yourself. With GitSense Chat, you and your agents can share the same controls.
 
@@ -302,7 +302,7 @@ Click **Add to order**, then ask Pi to have Claude Code and Codex review the ord
 <a id="your-agent-can-be-the-spreadsheet"></a>
 <a id="your-agent-can-be-a-spreadsheet"></a>
 
-#### This spreadsheet is an agent
+### This spreadsheet is an agent
 
 <table>
   <tr>
