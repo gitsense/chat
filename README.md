@@ -11,7 +11,7 @@ GitSense Chat reads the sessions your agents already save on your machine. Open 
 <details>
 <summary><strong>How does it work without a wrapper?</strong></summary>
 
-Your agents keep running in their own terminals. When you start session sync, GitSense indexes the logs they already save on your machine. That's how `gsc -r` can find a conversation you started before installing GitSense Chat.
+Your agents keep running in their own terminals. When you [start session sync](#quick-start), GitSense indexes the logs they already save on your machine. That's how `gsc -r` can find a conversation you started before installing GitSense Chat.
 
 When you add a session to a GitSense Chat Group, its card shows the latest saved reply and updates as new replies arrive. If an agent includes a CSV embed in its reply, you see a short embed line in the terminal and a sortable table on the card. Agents learn the embed format from `gsc`'s built-in guides or your workflow instructions.
 
