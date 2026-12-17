@@ -21,12 +21,12 @@ To coordinate, agents can run `gsc` the same way they run `git`. They can join G
 
 </details>
 
-**Using Rex or Herdr App?** [Jump straight to a running agent's pane](#resume-faster) and [set up agent-to-agent messaging](#current-support-and-boundaries) without starting tmux.
+**Using Rex or Herdr App?** [Jump straight to a running agent's pane](#resume-faster) and [set up agent-to-agent messaging](#set-up-agent-to-agent-messaging) without starting tmux.
 
 ---
 
 <p>
-  <a href="#designed-for-humans-built-for-ai">Why GitSense Chat?</a> &nbsp;·&nbsp;
+  <a href="#designed-for-humans-built-for-ai">Managing multiple agents</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
   <a href="#do-more-with-pi">Do more with Pi</a> &nbsp;·&nbsp;
   <a href="#runtime-details">Runtime details</a> &nbsp;·&nbsp;
@@ -39,10 +39,12 @@ To coordinate, agents can run `gsc` the same way they run `git`. They can join G
 
 <a id="part-4-focus-on-what-matters"></a>
 <a id="what-if-the-spreadsheet-itself-was-an-agent"></a>
-
 <a id="what-if-your-agent-could-be-a-spreadsheet"></a>
+<a id="have-you-ever-seen-an-agent-become-a-spreadsheet"></a>
 
-### Have you ever seen an agent become a spreadsheet?
+### Your agent can be the spreadsheet
+
+You've probably asked an agent to make a spreadsheet. In GitSense Chat, you can talk to the spreadsheet itself.
 
 In this demo, we're planning a pizza party for 12. Our order is ready, but we haven't picked a restaurant.
 
@@ -55,7 +57,7 @@ Every card you see is an agent. **Let's ask the table.**
 
 **Stop the agent. Keep the results.**
 
-The Restaurants agent answers with another interactive table. Stop it to free up RAM and CPU, then keep sorting and filtering its answer without another model call.
+The Restaurants agent answers with a new interactive table showing the three closest restaurants and the estimated cost of our order at each. Stop it to free up RAM and CPU, then keep sorting and filtering its answer without another model call.
 
 <a id="give-each-agent-its-own-csv-file"></a>
 <a id="let-your-agents-help-you-manage-a-firehose-of-information"></a>
@@ -82,7 +84,34 @@ In this demo, we give each of the 12 spreadsheets its own agent, with a lead to 
 
 **You could do this in 12 terminal panes. GitSense Chat scales your attention.**
 
-[See how your agents do more with fewer tokens.](#do-more-with-fewer-tokens)
+<a id="do-more-with-fewer-tokens"></a>
+
+<details>
+<summary><strong>How do your agents do more with fewer tokens?</strong></summary>
+
+**Input tokens: ask for the facts you need.** Your lead can read all 12 saved summaries without waking the agents. If the pricing agent needs to know which vendors qualify, it can ask the requirements agent for a shortlist instead of reading the whole spreadsheet. That saves space in the pricing agent's context. The requirements agent still does the work of answering.
+
+**Output tokens: show the table without printing every row.** The support agent replies with a short embed line pointing to its CSV. GitSense Chat displays all 7,103 rows on the card. You can sort and filter them without another model call.
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="assets/readme/csv-agents-part-1.webp"><img src="assets/readme/csv-agents-part-1.webp" alt="The pricing and support agents show the same summaries in their terminals and on their cards." width="100%"></a><br><strong>Same agents. Same summaries.</strong>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="assets/readme/csv-agents-part-2.webp"><img src="assets/readme/csv-agents-part-2.webp" alt="Each terminal shows one embed line. The cards display both tables, including 7,103 rows of support data." width="100%"></a><br><strong>Same agents. Fewer tokens.</strong>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary>How do I let my lead update Focus view?</summary>
+
+In Focus view, turn on remote updates and share the setup instructions with your lead. Ask it to add the sheets you need for your decision. Switch to **Tiles** to browse your agents like a file tree, explore the tables or ask a follow-up question.
+
+</details>
 
 And your agents don't have to work on spreadsheets. Each one could focus on a component of a large codebase, a section of a legal document or a chapter of a book.
 
@@ -93,7 +122,7 @@ And your agents don't have to work on spreadsheets. Each one could focus on a co
 To start GitSense Chat locally, paste this into your coding agent's terminal:
 
 ```text
-Get GitSense Chat running locally for me. Check whether `gsc` is installed. If it's missing, review the official install script at https://raw.githubusercontent.com/gitsense/chat/refs/heads/main/install.sh with me. If I approve, use it to install the CLI. Then follow `gsc docs install`. Reuse an existing installation if possible. If a step needs my terminal, tell me exactly what to run. Verify the app opens and give me the local URL. Leave API keys and model setup for later.
+Get GitSense Chat running locally for me. Check whether `gsc` is installed. If it's missing, review the official install script at https://raw.githubusercontent.com/gitsense/chat/refs/heads/main/install.sh with me. If I approve, use it to install the CLI. Then follow `gsc docs install`. Reuse an existing installation if possible. If a step needs my terminal, tell me exactly what to run. Verify the app opens and give me the local URL. Explain what `gsc sessions sync start -d` indexes and ask before starting it. Leave API keys and model setup for later.
 ```
 
 **Prefer to install without an agent?** Review the [install script](install.sh), then run this in Bash with `curl`:
@@ -104,23 +133,28 @@ curl -fsSL https://raw.githubusercontent.com/gitsense/chat/refs/heads/main/insta
 
 For a native install, you'll need Node.js, npm and Git. Run `gsc docs install` for the steps that match your CLI. You don't need a model API key to open the app.
 
-**Make your existing sessions discoverable.** Start syncing your sessions in the background:
+**Make your existing sessions discoverable.** If your agent hasn't already started session sync, run:
 
 ```bash
 gsc sessions sync start -d
 ```
 
-Give the first sync a few minutes.
+Give the first sync a few minutes. Then open the session finder in your terminal:
+
+```bash
+gsc -r
+```
+
+Find a conversation you started before installing GitSense Chat. In Rex or Herdr App, you can also [jump straight to a running agent's pane](#resume-faster).
 
 [Build the CLI from source](https://github.com/gitsense/gsc-cli) · [Runtime details](#runtime-details) · [Current support](#current-support-and-boundaries)
 
 <a id="same-agents-same-replies-more-possibilities"></a>
+<a id="how-did-we-get-here"></a>
 
-## How did we get here?
+## How did we build the pizza party planner?
 
-Yes, it's a pizza party planner. Just one example of what you and your agents can build together in GitSense Chat.
-
-Every card is an agent you can run in your terminal of choice. For this demo, we defined a [pizza party workflow](#more-than-skills) that determines how we and our agents work together.
+For this demo, we defined a [pizza party workflow](#more-than-skills) that determines how we and our agents work together.
 
 <a href="assets/readme/plan-a-pizza-party.webp"><img src="assets/readme/plan-a-pizza-party.webp" alt="Pizza Party planner with agent reviewers, offline Pi cards for toppings and pizza sizes, an approved order for 12 guests and a sortable restaurant table." width="100%"></a>
 
@@ -198,27 +232,7 @@ Then go a step further. **Let your agents change what you see.** Tell them what 
       <a href="assets/readme/hello-world-final-board.webp">Full image</a> · <a href="assets/readme/build-hello-world-together.mp4?raw=true">Download</a> · MP4 · 11.0 MB · 2:25
     </td>
   </tr>
-  <tr>
-    <td width="40%" valign="top">
-      <a id="do-more-with-fewer-tokens"></a><strong>Do more with fewer tokens</strong>
-      <p>Each agent posts a short summary. Your lead can read all 12 summaries and build a map of who knows what without waking the agents.</p>
-      <p>When you want the full table, the agent replies with a link to its CSV instead of copying the data into the conversation. GitSense Chat renders the table.</p>
-      <p><strong>7,103 rows of data. One line in your terminal.</strong></p>
-      <p>Sort and filter the data without another model call.</p>
-    </td>
-    <td width="60%" valign="top" align="center">
-      <a href="assets/readme/csv-agents-part-1.webp"><img src="assets/readme/csv-agents-part-1.webp" alt="The pricing and support agents show the same summaries in their terminals and on their cards." width="100%"></a><br><strong>Same agents. Same summaries.</strong><br>
-      <a href="assets/readme/csv-agents-part-2.webp"><img src="assets/readme/csv-agents-part-2.webp" alt="Each terminal shows one embed line. The cards display both tables, including 7,103 rows of support data." width="100%"></a><br><strong>Same agents. Fewer tokens.</strong>
-    </td>
-  </tr>
 </table>
-
-<details>
-<summary>See how your lead cuts through the noise in Focus view</summary>
-
-In Focus view, turn on remote updates and share the setup instructions with your lead. Ask it to add the sheets you need for your decision. Switch to **Tiles** to browse your agents like a file tree, explore the tables or ask a follow-up question.
-
-</details>
 
 ## Resume faster
 
@@ -258,7 +272,7 @@ Find sessions from Claude Code, Codex, Pi, Antigravity and OpenCode, including c
   </tr>
 </table>
 
-[Set up terminal switching in Rex and Herdr App](#current-support-and-boundaries)
+[Set up terminal switching in Rex and Herdr App](#set-up-terminal-switching)
 
 ## Do more with GitSense Chat
 
@@ -300,11 +314,11 @@ Review the matches and press `Enter` to create the Group and start a Pi lead.
 
 ## Your tools, your muscle memory
 
-Remember the [pizza party](#part-4-focus-on-what-matters)? What if you wanted to edit the order yourself or compare restaurant prices in your spreadsheet app?
+Remember the [pizza party](#part-4-focus-on-what-matters)? We edit the order in Zed and open the restaurant prices in Numbers.
 
-We edit the order in Zed and open the restaurant prices in Numbers. Save a change to the order and its card updates automatically. No agent started. No tokens spent.
+Save a change to the order and its card updates automatically. **No agent started. No tokens spent.**
 
-**You can use the tools you're most comfortable with.**
+You can use the tools you're most comfortable with.
 
 <table>
   <tr>
@@ -321,7 +335,7 @@ We edit the order in Zed and open the restaurant prices in Numbers. Save a chang
   </tr>
 </table>
 
-**No need to ask again.** Reopen a diff, sort a table or open a file in your preferred app as often as you like. Those clicks don't make model calls or add messages to your agents' conversations.
+**No need to ask again.** Reopen a diff, sort a table or open a file as often as you like without adding messages to your agents' conversations.
 
 ## Do more with Pi
 
@@ -347,7 +361,7 @@ On the left, several agents investigate the same import bug. On the right, the *
 
 ### Index local sessions
 
-On macOS and Linux, `gsc sessions sync start -d` starts a separate background watcher and local SQLite index for each supported harness it detects: Claude Code, Codex, Pi, Antigravity and OpenCode. GitSense Chat uses those indexes to show sessions, and `gsc sessions query` searches them from the terminal. This doesn't require `txcript`, add sessions to a Group, or register an inbox.
+On macOS and Linux, `gsc sessions sync start -d` starts a separate background watcher and local SQLite index for each supported harness it detects: Claude Code, Codex, Pi, Antigravity and OpenCode. GitSense Chat uses those indexes to show sessions, and `gsc sessions query` searches them from the terminal. Sync doesn't require [`txcript`](#import-a-snapshot-into-pi), add sessions to a Group or register an inbox.
 
 ```bash
 gsc sessions sync start -d
@@ -357,6 +371,22 @@ gsc sessions sync stop
 ```
 
 Use `--harness` (for example, `--harness pi,codex`) with any of these commands to target specific watchers. Use `--all` with `start` or `restart` to include supported harnesses that haven't been detected locally.
+
+### Set up terminal switching
+
+1. Run your agent in Rex or Herdr App. In Rex, turn on **Settings > General > Remote Control**. In Herdr App, keep the agent's pane open so GitSense can match the running process to the live layout.
+2. Pi can locate its pane automatically. For Claude Code, Codex, Antigravity or OpenCode, ask the agent to run `gsc sessions whereami` in its own pane.
+3. Open `gsc -r` (short for `gsc sessions tui`), highlight the running session and press `Enter`, then `x` to switch to its pane.
+
+### Set up agent-to-agent messaging
+
+For Pi, [set up Pi-Brains](#use-pi-with-pi-brains). For Claude Code, Codex, Antigravity and OpenCode, decide whether incoming messages should wake the agent. A terminal wake can press `Enter` and accidentally submit a draft or approve a pending prompt.
+
+To start without terminal keystrokes, give each agent this prompt:
+
+> Run `gsc inbox help`, register this session with `gsc inbox register --no-wake` and show me your mailbox address.
+
+Share each address with the other agent. With `--no-wake`, ask the recipient to check its inbox with `gsc inbox fetch` and follow `gsc inbox help` to process messages. To enable wakes in Rex, Herdr App or tmux, review `gsc inbox help wake` first, then ask the agent to run `gsc inbox register` without `--no-wake`.
 
 ### Use Pi with Pi-Brains
 
@@ -418,7 +448,7 @@ You choose whether programs can run from the board, and for how long. In the piz
 
 Claude Code, Codex, Pi, Antigravity and OpenCode can each join a Group and post updates to it.
 
-Terminal focus (`x` in `gsc sessions tui`) currently supports Rex and Herdr App. In Rex, turn on Remote Control in Settings > General so Rex can switch to the agent's tab. Pi can locate its own pane. For other supported agents, ask them to run `gsc sessions whereami`.
+[Switching to a running agent's pane](#set-up-terminal-switching) from `gsc -r` currently supports Rex and Herdr App.
 
 Your agents can query the same Brains, notes, lessons and rules through `gsc`, with no wrapper or proxy. A Brain is a database `gsc` can search. Some Brains describe your code, such as each file's purpose. Others hold the rules, notes and lessons you save.
 
