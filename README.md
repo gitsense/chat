@@ -144,7 +144,7 @@ We're choosing a new help desk provider. We've narrowed the choice to two vendor
 
 The lead adds four of twelve sheets to Focus view and explains what to look for in each. The other eight are still available if we want to check a detail.
 
-<a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/csv-agents-focus-play.webp" alt="Watch the lead add four of twelve spreadsheets to Focus view for a vendor comparison." width="100%"></a>
+<a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/csv-agents-lead-picks-play.webp" alt="Watch the lead pick four of twelve sheets for a vendor comparison and explain what to look for in each." width="100%"></a>
 
 <p align="center"><a href="assets/readme/csv-agents-demo.mp4?raw=true">Watch the lead pick four sheets</a> · MP4 · 15.2 MB · 4:32</p>
 
