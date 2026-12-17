@@ -257,13 +257,19 @@ You can review the diff on Codex's card or open it in Zed. For the [pizza party]
 <a id="your-agents-can-do-more-than-you-think"></a>
 <a id="share-the-controls-with-your-agents"></a>
 
-### Plan a pizza party
+### Rethink how you interact with your agents
 
-You and your agents can use the same controls. In this demo, we're ordering pizza for 12. After adding the meat lovers pizza, we ask Antigravity to pick the next one:
+Sometimes it's easier to ask an agent to do something. Sometimes it's easier to do it yourself. With GitSense Chat, you and your agents can share the same controls.
 
-> Now choose the vegetarian one and tell me why. Set it on the board and wait for me to add it.
+<a id="plan-a-pizza-party"></a>
 
-Antigravity selects the toppings. We uncheck **Mushrooms** and click **Add to order**. Then we ask Pi to get Claude Code and Codex to review the order.
+**Let's plan a pizza party.**
+
+We're ordering pizza for 12. Ask Antigravity to choose the toppings for a vegetarian pizza. It makes its selections on the board and explains why.
+
+Don't want mushrooms? Uncheck the box.
+
+Click **Add to order**, then ask Pi to have Claude Code and Codex review the order.
 
 <a href="assets/readme/plan-a-pizza-party.webp"><img src="assets/readme/plan-a-pizza-party.webp" alt="Pizza Party planner with agent reviewers, offline Pi cards for toppings and pizza sizes, an approved order for 12 guests and a sortable restaurant table." width="100%"></a>
 
