@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 236" role="img" aria-labelledby="title">
+  <title id="title">Setup video coming soon: Bring three agents together</title>
+  <rect width="960" height="236" rx="16" fill="#101a2b"/>
+  <g fill="none" stroke="#75e2c8" stroke-width="4" stroke-linecap="round">
+    <path d="M90 68h28l50 50h34M90 118h78M90 168h28l50-50"/>
+    <circle cx="76" cy="68" r="12"/><circle cx="76" cy="118" r="12"/><circle cx="76" cy="168" r="12"/>
+    <rect x="202" y="96" width="44" height="44" rx="9"/>
+  </g>
+  <g font-family="system-ui, sans-serif">
+    <text x="300" y="66" fill="#75e2c8" font-size="16" font-weight="600" letter-spacing="2">SETUP VIDEO COMING SOON</text>
+    <text x="300" y="130" fill="#f5f8fc" font-size="36" font-weight="700">Bring three agents together</text>
+    <text x="300" y="176" fill="#c1d1e5" font-size="21">Update Personas, find tagged sessions and create a Group.</text>
+  </g>
+</svg>

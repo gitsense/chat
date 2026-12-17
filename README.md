@@ -109,13 +109,13 @@ gsc -r --tag acme-research
 
 Select the three sessions with `Tab` and press `g` to open the Group creation form. Review the selection and press `Enter` to create the Group. All three agents stay in their original terminals.
 
-<!-- Setup video: show the Persona prompts, session selection and Group creation. -->
+<img src="assets/readme/pace-setup-placeholder.svg" alt="Setup video coming soon: Update Personas, find tagged sessions and create a Group." width="100%">
 
 ### Give your agents more ways to answer and more ways to ask
 
 In our aquarium demo, Claude Code collects its own changes and Codex's for review. You choose which diffs to open in Zed. Codex puts its questions on one card so you can make your selections and change your mind without another model call.
 
-<!-- Main video: show the diff links, questionnaire, Pi's correction and Codex's final quote. -->
+<img src="assets/readme/pace-aquarium-placeholder.svg" alt="Demo video coming soon: Review the aquarium prices, make your selections and ask Pi to check them." width="100%">
 
 Before you answer Codex, ask Pi to check your selections against the aquarium's pricing policy. Pi explains why the member discount doesn't apply to the family pass and clears that checkbox. Your other choices stay put.
 
