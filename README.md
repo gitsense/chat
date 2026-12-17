@@ -8,7 +8,7 @@ Ask your agent to update its [Persona](#ask-your-agent-to-help-you) so you can r
 
 Your agents can coordinate their work while you set the pace. Instead of switching tabs to see what all those spinners and beeps mean, follow their progress in one place. Reopen a file, inspect a diff or explore a spreadsheet without another model call.
 
-Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your preferred terminal. GitSense Chat reads the sessions they already save on your machine, including conversations from before you installed it. No proxy or wrapper required.
+Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your preferred terminal. GitSense Chat reads the sessions they already save on your machine. In most cases, your agents' replies appear in GitSense Chat within seconds. You can also find conversations from before you installed it. No proxy or wrapper required.
 
 **Stop using GitSense Chat and your agents keep working. Use it, and they get more ways to help you.**
 
