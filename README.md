@@ -144,15 +144,9 @@ We're choosing a new help desk provider. We've narrowed the choice to two vendor
 
 The lead adds four of twelve sheets to Focus view and explains what to look for in each. The other eight are still available if we want to check a detail.
 
-<a href="assets/readme/csv-agents-demo.mp4?raw=true">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/scale-attention-diagram-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="assets/readme/scale-attention-diagram.webp">
-    <img src="assets/readme/scale-attention-diagram.webp" alt="Twelve spreadsheet agents send summaries to a lead, which puts four sheets in Focus view and leaves the other eight available." width="100%">
-  </picture>
-</a>
+<a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/csv-agents-focus-play.webp" alt="Watch the lead add four of twelve spreadsheets to Focus view for a vendor comparison." width="100%"></a>
 
-<p align="center"><a href="assets/readme/csv-agents-demo.mp4?raw=true">Watch the demo</a> · MP4 · 15.2 MB · 4:32</p>
+<p align="center"><a href="assets/readme/csv-agents-demo.mp4?raw=true">Watch the lead pick four sheets</a> · MP4 · 15.2 MB · 4:32</p>
 
 The same approach works beyond spreadsheets. Each agent could focus on a component of a codebase, a section of a contract or a chapter of a book.
 
