@@ -52,7 +52,7 @@ The Restaurants agent answers with an interactive table instead of a wall of tex
 
 **You don't even need to keep the agent running to interact with its answer.** Stop it to free up RAM and CPU, then keep sorting and filtering the results without another model call.
 
-Open the table in your spreadsheet app and the order in your editor. We use Numbers and Zed.
+We open the table in Numbers and the order in Zed. You can [use the tools you're most comfortable with](#your-tools-your-muscle-memory).
 
 <a id="give-each-agent-its-own-csv-file"></a>
 <a id="let-your-agents-help-you-manage-a-firehose-of-information"></a>
