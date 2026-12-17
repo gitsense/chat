@@ -4,6 +4,8 @@ GitSense Chat is a local workspace for you and your terminal agents.
 
 Your agents need context, and so do you. You spend time helping your agents understand what you're working on. With GitSense Chat, they can return the favor.
 
+<img src="assets/readme/hero-video-placeholder.svg" alt="Video coming soon: Work at a human pace with Claude Code, Codex and Pi in GitSense Chat." width="100%">
+
 Ask your agent to update its [Persona](#ask-your-agent-to-help-you) so you can recognize its work at a glance, in your terminal and in GitSense Chat. An hour and a dozen sessions later, you'll still know which one is which.
 
 Your agents can coordinate their work while you set the pace. Instead of switching tabs to see what all those spinners and beeps mean, follow their progress in one place. Reopen a file, inspect a diff or explore a spreadsheet without another model call.
@@ -25,102 +27,11 @@ To coordinate, agents can run `gsc` the same way they run `git`. They can create
 
 </details>
 
-**Using Rex or Herdr App?** [Jump straight to a running agent's pane](#resume-faster) and [set up agent-to-agent messaging](#set-up-agent-to-agent-messaging) without starting tmux.
+**Using Rex or Herdr App?** [Jump straight to a running agent's pane](#find-your-work-again) and [set up agent-to-agent messaging](#set-up-agent-to-agent-messaging) without starting tmux.
 
 ---
 
-[Managing multiple agents](#designed-for-humans-built-for-ai) · [Quick start](#quick-start) · [Do more with Pi](#do-more-with-pi) · [Runtime details](#runtime-details) · [Security](#security)
-
-<a id="more-ways-to-collaborate"></a>
-
-## Same agents. Same tools. New ways to work together.
-
-With GitSense Chat, your agents can do more than you think. You can interact with the same replies you see in your terminal in new ways.
-
-Your agents can draw on each other's knowledge. Make one of them your lead to keep track of who knows what and help you manage the firehose of information by showing you where to focus your attention.
-
-**Here are just two examples. Let's start with one of your agents.**
-
-<a id="part-4-focus-on-what-matters"></a>
-<a id="what-if-the-spreadsheet-itself-was-an-agent"></a>
-<a id="what-if-your-agent-could-be-a-spreadsheet"></a>
-<a id="have-you-ever-seen-an-agent-become-a-spreadsheet"></a>
-
-<a id="your-agent-can-be-the-spreadsheet"></a>
-
-### Your agent can be a spreadsheet
-
-You've probably asked an agent to make a spreadsheet. **With GitSense Chat, you can turn that same agent into a spreadsheet you can talk to.**
-
-In this demo, we're planning a pizza party for 12. Our order is ready, but we haven't picked a restaurant.
-
-We have prices and ratings, but we're missing distances and the cost of our order. **Let's ask the Restaurants agent.**
-
-<p align="center">
-  <a href="assets/readme/plan-a-pizza-party-part-4.mp4?raw=true">Download</a> · MP4 · 13.7 MB · 2:06
-</p>
-
-<a href="assets/readme/plan-a-pizza-party-part-4.mp4?raw=true"><img src="assets/readme/plan-a-pizza-party-part-4-play.webp" alt="Watch us ask the Restaurants agent: Which three restaurants are closest to the office, and how much would our order cost at each?" width="100%"></a>
-
-**Stop the agent. Keep the results.**
-
-The Restaurants agent answers with a new interactive table showing the three closest restaurants and the estimated cost of our order at each. Stop it to free up RAM and CPU, then keep sorting and filtering its answer without another model call.
-
-<a id="give-each-agent-its-own-csv-file"></a>
-<a id="let-your-agents-help-you-manage-a-firehose-of-information"></a>
-
-### Now imagine 12 spreadsheets talking to each other
-
-**Your agents have limited context. You have limited attention.**
-
-In this demo, we give each of the 12 spreadsheets its own agent, with a lead to coordinate them. The pricing agent can ask the requirements agent, "Which vendors meet our requirements?" and compare prices for the qualifying vendors without loading the entire requirements spreadsheet into its context. You don't have to carry the answer from one sheet to the other.
-
-<table>
-  <tr>
-    <td width="40%" valign="top">
-      <strong>Ask your lead for help</strong>
-      <blockquote>We're choosing between Fernhollow and Plinthdesk. Add the four sheets I should review.</blockquote>
-      <p>The lead adds four of twelve sheets to Focus view and explains what to look for in each.</p>
-    </td>
-    <td width="60%" valign="top">
-      <a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/csv-agents-focus-play.webp" alt="Watch the lead add four of twelve spreadsheets to Focus view for a vendor comparison." width="100%"></a><br>
-      <a href="assets/readme/csv-agents-demo.mp4?raw=true">Download</a> · MP4 · 15.2 MB · 4:32
-    </td>
-  </tr>
-</table>
-
-**You could do this in 12 terminal panes. GitSense Chat scales your attention.**
-
-<a id="do-more-with-fewer-tokens"></a>
-
-<details>
-<summary><strong>How do your agents do more with fewer tokens?</strong></summary>
-
-**Input tokens: ask for the facts you need.** Your lead can read all 12 saved summaries without waking the agents. If the pricing agent needs to know which vendors qualify, it can ask the requirements agent for a shortlist instead of reading the whole spreadsheet. That saves space in the pricing agent's context. The requirements agent still does the work of answering.
-
-**Output tokens: show the table without printing every row.** The support agent replies with a short embed line pointing to its CSV. GitSense Chat displays all 7,103 rows on the card. You can sort and filter them without another model call.
-
-<table>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="assets/readme/csv-agents-part-1.webp"><img src="assets/readme/csv-agents-part-1.webp" alt="The pricing and support agents show the same summaries in their terminals and on their cards." width="100%"></a><br><strong>Same agents. Same summaries.</strong>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="assets/readme/csv-agents-part-2.webp"><img src="assets/readme/csv-agents-part-2.webp" alt="Each terminal shows one embed line. The cards display both tables, including 7,103 rows of support data." width="100%"></a><br><strong>Same agents. Fewer tokens.</strong>
-    </td>
-  </tr>
-</table>
-
-</details>
-
-<details>
-<summary>How do I let my lead update Focus view?</summary>
-
-In Focus view, turn on remote updates and share the setup instructions with your lead. Ask it to add the sheets you need for your decision. Switch to **Tiles** to browse your agents like a file tree, explore the tables or ask a follow-up question.
-
-</details>
-
-And your agents don't have to work on spreadsheets. Each one could focus on a component of a large codebase, a section of a legal document or a chapter of a book.
+[Quick start](#quick-start) · [Managing multiple agents](#scale-your-attention) · [More possibilities](#same-agents-same-tools-more-possibilities) · [Do more with Pi](#do-more-with-pi) · [Runtime details](#runtime-details) · [Security](#security)
 
 ## Quick start
 
@@ -152,27 +63,172 @@ Give the first sync a few minutes. Then open the session finder in your terminal
 gsc -r
 ```
 
-Find a conversation you started before installing GitSense Chat. In Rex or Herdr App, you can also [jump straight to a running agent's pane](#resume-faster).
+Find a conversation you started before installing GitSense Chat. Press `Enter` to see how to resume it. In Rex or Herdr App, you can also [jump straight to a running agent's pane](#find-your-work-again).
 
 [Build the CLI from source](https://github.com/gitsense/gsc-cli) · [Runtime details](#runtime-details) · [Current support](#current-support-and-boundaries)
 
+<a id="designed-for-humans-built-for-ai"></a>
+
+## Scale your attention
+
+You could always give 12 agents one spreadsheet each. The hard part was keeping track of what each agent knew and figuring out which sheets you needed to see.
+
+**Let your agents change what you see.** Tell one of them what you're deciding and ask it to put the relevant sheets on screen.
+
+<a id="give-each-agent-its-own-csv-file"></a>
+<a id="let-your-agents-help-you-manage-a-firehose-of-information"></a>
+<a id="now-imagine-12-spreadsheets-talking-to-each-other"></a>
+
+### Which four sheets should I review?
+
+We're choosing a new help desk provider. We've narrowed the choice to two vendors, but our research still fills 12 spreadsheets. We ask a lead agent to read each agent's summary and make a list of who knows what.
+
+<table>
+  <tr>
+    <td width="40%" valign="top">
+      <strong>Here's what we ask the lead</strong>
+      <blockquote>We're choosing between Fernhollow and Plinthdesk. Add the four sheets I should review.</blockquote>
+      <p>The lead adds four of twelve sheets to Focus view and explains what to look for in each.</p>
+    </td>
+    <td width="60%" valign="top">
+      <a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/csv-agents-focus-play.webp" alt="Watch the lead add four of twelve spreadsheets to Focus view for a vendor comparison." width="100%"></a><br>
+      <a href="assets/readme/csv-agents-demo.mp4?raw=true">Download</a> · MP4 · 15.2 MB · 4:32
+    </td>
+  </tr>
+</table>
+
+The other eight sheets are still available if we want to check a detail.
+
+The same approach works beyond spreadsheets. Each agent could focus on a component of a codebase, a section of a contract or a chapter of a book.
+
+<a id="do-more-with-fewer-tokens"></a>
+
+<details>
+<summary><strong>How does each agent keep its context small?</strong></summary>
+
+The lead reads 12 saved summaries without asking the agents to repeat themselves. It can find out who knows about pricing without reading every spreadsheet.
+
+When an agent needs more detail, it can ask a specific question. For example, the pricing agent could ask the requirements agent which vendors qualify. A shortlist takes up less space in the pricing agent's context than the whole requirements sheet. The requirements agent still spends tokens answering.
+
+**One line in the terminal, 7,103 rows in GitSense Chat.** The support agent uses fewer output tokens by pointing to its CSV instead of printing every row. You can sort and filter the full table on its card without another model call.
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="assets/readme/csv-agents-part-1.webp"><img src="assets/readme/csv-agents-part-1.webp" alt="The pricing and support agents show the same summaries in their terminals and on their cards." width="100%"></a><br><strong>Same agents. Same summaries.</strong>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="assets/readme/csv-agents-part-2.webp"><img src="assets/readme/csv-agents-part-2.webp" alt="Each terminal shows one embed line. The cards display both tables, including 7,103 rows of support data." width="100%"></a><br><strong>Same agents. Fewer tokens.</strong>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary>How do I let my lead update Focus view?</summary>
+
+In Focus view, turn on remote updates and share the setup instructions with your lead. Ask it to add the sheets you need for your decision. Switch to **Tiles** to browse your agents like a file tree, explore the tables or ask a follow-up question.
+
+</details>
+
+<a id="do-more-with-gitsense-chat"></a>
+
+<details>
+<summary>How do I start a Group with a lead?</summary>
+
+With [Pi and Pi-Brains](#use-pi-with-pi-brains) set up, ask the agents you want in the Group to add the tag `active` to their Personas. Then run:
+
+```bash
+gsc -r --tag active --group-with-lead
+```
+
+Review the matches and press `Enter` to create the Group and start a Pi lead.
+
+</details>
+
+<a id="more-ways-to-collaborate"></a>
+<a id="same-agents-same-tools-new-ways-to-work-together"></a>
+
+## Same agents. Same tools. More possibilities.
+
+GitSense Chat is designed to help you get more out of the agents and tools you use today.
+
+<a id="resume-faster"></a>
+<a id="ask-your-agent-to-help-you"></a>
+
+### Find your work again
+
+**Give the work an identity, not just the agent.** Try this in your agent's terminal:
+
+> Run `gsc sessions guide`, then update your Persona.
+
+Your agent chooses a title, a short summary and an avatar that reflect the work. Ask again as the work changes. You'll see the title and summary in `gsc -r` and the avatar on the agent's card in GitSense Chat.
+
+<a id="start-in-your-terminal"></a>
+
+In `gsc -r`, select a stopped session and press `Enter` for the option to copy its resume command. In Rex or Herdr App, select a running session and press `Enter`, then `x` to jump to its pane.
+
+<table>
+  <tr>
+    <th width="33%">Any terminal</th>
+    <th width="33%">Claude Code in Rex</th>
+    <th width="33%">Codex in Herdr App</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="assets/readme/agent-sessions-tui-resume-full.webp"><img src="assets/readme/agent-sessions-tui-resume.webp" alt="The session finder offers to copy the resume command for an Antigravity session." width="100%"></a><br><a href="assets/readme/agent-sessions-tui-resume-full.webp">Copy a resume command</a> · Screenshot</td>
+    <td align="center"><a href="assets/readme/resume-faster-rex-tui.mp4?raw=true"><img src="assets/readme/resume-faster-rex-tui-play.webp" alt="Watch gsc -r switch to Claude Code's tab in Rex." width="100%"></a><br><a href="assets/readme/resume-faster-rex-tui.mp4?raw=true">Download</a> · MP4 · 766 KB · 0:16</td>
+    <td align="center"><a href="assets/readme/resume-faster-herdr-tui.mp4?raw=true"><img src="assets/readme/resume-faster-herdr-tui-play.webp" alt="Watch gsc -r switch to Codex's tab in Herdr App." width="100%"></a><br><a href="assets/readme/resume-faster-herdr-tui.mp4?raw=true">Download</a> · MP4 · 782 KB · 0:16</td>
+  </tr>
+</table>
+
+[Set up terminal switching in Rex and Herdr App](#set-up-terminal-switching)
+
+Select sessions with `Tab` in `gsc -r` and press `g` to create a Group. Your agents stay in their terminals. The same session can appear in **Active** with the work you're following and in **Billing** with every agent that worked on billing.
+
+Agents can also move their own cards between sections. [Watch Pi name its card Planner and move it to Approved](assets/follow-your-agents-work.mp4?raw=true) after you approve its plan. [Full image](assets/follow-your-agents-work.webp) · MP4 · 2:44
+
+<a id="part-4-focus-on-what-matters"></a>
+<a id="what-if-the-spreadsheet-itself-was-an-agent"></a>
+<a id="what-if-your-agent-could-be-a-spreadsheet"></a>
+<a id="have-you-ever-seen-an-agent-become-a-spreadsheet"></a>
+<a id="your-agent-can-be-the-spreadsheet"></a>
+<a id="your-agent-can-be-a-spreadsheet"></a>
+
+### This spreadsheet is an agent
+
+<table>
+  <tr>
+    <td width="40%" valign="top">
+      <p>Our <a href="#share-the-controls-with-your-agents">pizza party planner</a> has an order for 12 and a table of 14 restaurants. We start the Restaurants agent and ask:</p>
+      <blockquote>Which three restaurants are closest to the office, and how much would our order cost at each?</blockquote>
+      <p>We stop the agent and sort its answer by cost without another model call.</p>
+    </td>
+    <td width="60%" valign="top">
+      <a href="assets/readme/plan-a-pizza-party-part-4.mp4?raw=true"><img src="assets/readme/plan-a-pizza-party-part-4-play.webp" alt="The Restaurants agent returns a table of three restaurants, distances and estimated costs." width="100%"></a><br>
+      <a href="assets/readme/plan-a-pizza-party-part-4.mp4?raw=true">Download Part 4</a> · MP4 · 13.7 MB · 2:06
+    </td>
+  </tr>
+</table>
+
+The restaurants, distances and prices are demo data.
+
 <a id="same-agents-same-replies-more-possibilities"></a>
 <a id="how-did-we-get-here"></a>
-
-## How did we build the pizza party planner?
-
-For this demo, we defined a [pizza party workflow](#more-than-skills) that determines how we and our agents work together.
-
-<a href="assets/readme/plan-a-pizza-party.webp"><img src="assets/readme/plan-a-pizza-party.webp" alt="Pizza Party planner with agent reviewers, offline Pi cards for toppings and pizza sizes, an approved order for 12 guests and a sortable restaurant table." width="100%"></a>
-
-**Notice "offline" in the bottom-left corner of the Toppings card?** The little Pi badge on the mushroom tells you there's an agent behind it. You can change your selections without keeping that agent running or making a model call.
-
+<a id="how-did-we-build-the-pizza-party-planner"></a>
 <a id="plan-a-pizza-party"></a>
 <a id="your-agents-can-do-more-than-you-think"></a>
 
 ### Share the controls with your agents
 
 Pick your toppings or ask Antigravity to pick them for you. Refine its choices, then ask Claude Code and Codex to review the order.
+
+<a href="assets/readme/plan-a-pizza-party.webp"><img src="assets/readme/plan-a-pizza-party.webp" alt="Pizza Party planner with agent reviewers, offline Pi cards for toppings and pizza sizes, an approved order for 12 guests and a sortable restaurant table." width="100%"></a>
+
+**Notice "offline" in the bottom-left corner of the Toppings card?** The little Pi badge on the mushroom tells you there's an agent behind it. You can change your selections without keeping that agent running or making a model call.
+
+<details>
+<summary>Watch Parts 1 to 3: how we built the pizza party planner</summary>
 
 <table>
   <tr>
@@ -196,43 +252,27 @@ Pick your toppings or ask Antigravity to pick them for you. Refine its choices, 
 
 I could also start the guide and ask, "Where did I leave off?" or "What's next?"
 
-<a id="workflows"></a>
+</details>
 
-### More than skills
+<a id="workflows"></a>
+<a id="more-than-skills"></a>
 
 **Skills teach an agent how to do a task. Workflows shape how people and agents work through it together.**
 
 The pizza party workflow sets up the shared controls and assigns roles. **Add** and **Reset** run local programs without making a model call. The lead checks the reviews, quantities and dietary restrictions before approving the order and revealing the restaurant options.
 
-**Need to review complex legal documents?** Define a workflow you and your agents agree to follow. Assign responsibilities, establish review criteria and decide where human approval is required.
-
 [Explore more workflows](https://github.com/gitsense/workflows)
 
-## Designed for humans. Built for AI.
+<a id="build-hello-world-together"></a>
 
-With a few agents, spinners and bells can help. With five, you're switching between tabs to see what all those spinners mean. With a dozen, you're managing the flow of information as much as the work itself.
-
-**Let your agents help you manage both.** Ask them to [make their work easier to recognize](#ask-your-agent-to-help-you), keep you up to date and coordinate handoffs.
-
-Then go a step further. **Let your agents change what you see.** Tell them what you're working on and have them bring the information that matters into focus.
+### Let one agent coordinate the others
 
 <table>
   <tr>
     <td width="40%" valign="top">
-      <strong>More than spinners and bells</strong>
-      <p>Each card represents an agent. Its avatar and title help you recognize the work at a glance.</p>
-      <p>Watch an agent name its card <strong>Planner</strong> and move it to <strong>Approved</strong> when you approve its plan.</p>
-    </td>
-    <td width="60%" valign="top">
-      <a href="assets/follow-your-agents-work.mp4?raw=true"><img src="assets/follow-your-agents-work-play.webp" alt="Watch the Planner move its card to Approved after you reply in Chat." width="100%"></a><br>
-      <a href="assets/follow-your-agents-work.webp">Full image</a> · <a href="assets/follow-your-agents-work.mp4?raw=true">Download</a> · MP4 · 14.4 MB · 2:44
-    </td>
-  </tr>
-  <tr>
-    <td width="40%" valign="top">
-      <a id="build-hello-world-together"></a><strong>You set the pace</strong>
-      <p>Watch Pi, Codex and Antigravity build Hello World together. You decide when to start each step. Claude Code coordinates the handoffs.</p>
-      <p><strong>Follow the progress. Review the results. All from the same board.</strong></p>
+      <p>You decide when to start each step. Check a box and Claude Code follows the demo script to send the next agent its instructions.</p>
+      <p>Pi writes Hello World. Codex changes "Hello" to "Hey". Antigravity reviews the change and signs off.</p>
+      <p>Open the source, the diff and the sign-off from the Artifacts card.</p>
     </td>
     <td width="60%" valign="top">
       <a href="assets/readme/build-hello-world-together.mp4?raw=true"><img src="assets/readme/build-hello-world-together-play.webp" alt="Watch Claude Code coordinate the handoffs as Pi, Codex and Antigravity build and review Hello World." width="100%"></a><br>
@@ -241,108 +281,9 @@ Then go a step further. **Let your agents change what you see.** Tell them what 
   </tr>
 </table>
 
-## Resume faster
+<a id="your-tools-your-muscle-memory"></a>
 
-**A session name isn't enough? Too many tabs? Don't want to scroll through a wall of text?**
-
-Run `gsc -r` to find your work across agents and terminals. If you're using Rex or Herdr App, highlight a running session and press `Enter`, then `x` to jump straight to its pane.
-
-### Ask your agent to help you
-
-One simple instruction makes it easier to recognize your work, whether you're in your terminal or GitSense Chat:
-
-> run `gsc sessions guide`, then update your persona
-
-**Give the work an identity, not just the agent.** Your agent updates its Persona with an avatar, a descriptive title and a summary of where things stand. Ask again as the work evolves.
-
-### Start in your terminal
-
-```bash
-gsc -r
-```
-
-Find sessions from Claude Code, Codex, Pi, Antigravity and OpenCode, including conversations from before you installed GitSense Chat. To resume a stopped session, highlight it and press `Enter` to see the option to copy its resume command.
-
-<p align="center"><strong>Watch the tabs change</strong> in Rex and Herdr App.<br>
-<strong>Pause either video</strong> to see how a Persona's title and description give you more to go on than a session name alone.</p>
-
-<table>
-  <tr>
-    <th width="33%">Any terminal</th>
-    <th width="33%">Claude Code in Rex</th>
-    <th width="33%">Codex in Herdr App</th>
-  </tr>
-  <tr>
-    <td align="center"><a href="assets/readme/agent-sessions-tui-resume-full.webp"><img src="assets/readme/agent-sessions-tui-resume.webp" alt="The session finder offers to copy the resume command for an Antigravity session." width="100%"></a><br><a href="assets/readme/agent-sessions-tui-resume-full.webp">Copy a resume command</a> · Screenshot</td>
-    <td align="center"><a href="assets/readme/resume-faster-rex-tui.mp4?raw=true"><img src="assets/readme/resume-faster-rex-tui-play.webp" alt="Watch gsc -r switch to Claude Code's tab in Rex." width="100%"></a><br><a href="assets/readme/resume-faster-rex-tui.mp4?raw=true">Download</a> · MP4 · 766 KB · 0:16</td>
-    <td align="center"><a href="assets/readme/resume-faster-herdr-tui.mp4?raw=true"><img src="assets/readme/resume-faster-herdr-tui-play.webp" alt="Watch gsc -r switch to Codex's tab in Herdr App." width="100%"></a><br><a href="assets/readme/resume-faster-herdr-tui.mp4?raw=true">Download</a> · MP4 · 782 KB · 0:16</td>
-  </tr>
-</table>
-
-[Set up terminal switching in Rex and Herdr App](#set-up-terminal-switching)
-
-## Do more with GitSense Chat
-
-Found the sessions you want to work with? Select them with `Tab` in `gsc -r` and press `g` to bring them together in a Group. Your agents stay in their terminals.
-
-**Want help coordinating the work?** Ask your agents to update their Personas and tag themselves `active`. Then bring them together and give them a lead with one command:
-
-```bash
-gsc -r --tag active --group-with-lead
-```
-
-Review the matches and press `Enter` to create the Group and start a Pi lead.
-
-<table>
-  <tr>
-    <th width="50%">1. Create a Group</th>
-    <th width="50%">2. Work with your lead</th>
-  </tr>
-  <tr>
-    <td valign="top">
-      <img src="assets/readme/resume-faster-create-preview.svg" alt="Storyboard: five sessions tagged active in the terminal become the Order Processing Group." width="100%">
-      <p><strong>Five agents. Two terminals. Together.</strong> We ask the lead to bring our demo guide into the new Group. The guide is an agent, too. It now appears in both Groups.</p>
-    </td>
-    <td valign="top">
-      <img src="assets/readme/resume-faster-lead-preview.svg" alt="Storyboard: the lead puts two reports side by side, changes below and the retry decision on the right." width="100%">
-      <p><strong>Describe how you want to work.</strong> We ask the lead to put the reports side by side. Then we drag the failure report next to the retry question and ask the lead to move it back.</p>
-    </td>
-  </tr>
-  <tr>
-    <th colspan="2">3. Work in GitSense Chat</th>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <img src="assets/readme/resume-faster-pi-preview.svg" alt="Storyboard: review Pi's documentation while it's stopped, start the same session in tmux and ask a follow-up from its card." width="100%">
-      <p><strong>Active doesn't mean running.</strong> Pi was stopped throughout the first two demos. We start it in tmux from its card, ask a follow-up question and stop it again. The links in its reply still open the changes in Zed.</p>
-    </td>
-  </tr>
-</table>
-
-## Your tools, your muscle memory
-
-Remember the [pizza party](#part-4-focus-on-what-matters)? We edit the order in Zed and open the restaurant prices in Numbers.
-
-Save a change to the order and its card updates automatically. **No agent started. No tokens spent.**
-
-You can use the tools you're most comfortable with.
-
-<table>
-  <tr>
-    <td width="40%" valign="top">
-      <strong>Choose your preferred tools.</strong> Use the dropdowns in GitSense Chat to choose an editor, a diff viewer and a spreadsheet app.
-    </td>
-    <td width="60%"><img src="assets/readme/tools-dropdowns-preview.svg" alt="Placeholder for the editor, diff viewer and spreadsheet app dropdowns." width="100%"></td>
-  </tr>
-  <tr>
-    <td width="40%" valign="top">
-      <strong>Don't see your favorite tool?</strong> Copy the setup instructions and give them to your agent. Here we're setting up a diff viewer.
-    </td>
-    <td width="60%"><img src="assets/readme/tools-diff-setup-preview.svg" alt="Placeholder for the Diff tool setup dialog with instructions and a copy button." width="100%"></td>
-  </tr>
-</table>
-
-**No need to ask again.** Reopen a diff, sort a table or open a file as often as you like without adding messages to your agents' conversations.
+You can review the diff on Codex's card or open it in Zed. For the [pizza party](#part-4-focus-on-what-matters), you can open the restaurant prices in Numbers. Reopening these files doesn't require another model call.
 
 ## Do more with Pi
 
