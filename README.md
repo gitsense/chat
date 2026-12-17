@@ -52,13 +52,11 @@ Your agents can draw on each other's knowledge. Make one of them your lead to ke
 
 ### Your agent can be a spreadsheet
 
-You've probably asked an agent to make a spreadsheet. In GitSense Chat, you can talk to the spreadsheet itself.
+You've probably asked an agent to make a spreadsheet. **With GitSense Chat, you can turn that same agent into a spreadsheet you can talk to.**
 
 In this demo, we're planning a pizza party for 12. Our order is ready, but we haven't picked a restaurant.
 
-We have prices and ratings, but we're missing distances and the cost of our order.
-
-Every card you see is an agent. **Let's ask the table.**
+We have prices and ratings, but we're missing distances and the cost of our order. **Let's ask the Restaurants agent.**
 
 <p align="center">
   <a href="assets/readme/plan-a-pizza-party-part-4.mp4?raw=true">Download</a> · MP4 · 13.7 MB · 2:06
