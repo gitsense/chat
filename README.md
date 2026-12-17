@@ -138,23 +138,21 @@ You could always give 12 agents one spreadsheet each. The hard part was keeping 
 
 ### Which four sheets should I review?
 
-We're choosing a new help desk provider. We've narrowed the choice to two vendors, but our research still fills 12 spreadsheets. We ask a lead agent to read each agent's summary and make a list of who knows what.
+We're choosing a new help desk provider. We've narrowed the choice to two vendors, but our research still fills 12 spreadsheets. We ask a lead agent to read each agent's summary and make a list of who knows what. Then we ask:
 
-<table>
-  <tr>
-    <td width="40%" valign="top">
-      <strong>Here's what we ask the lead</strong>
-      <blockquote>We're choosing between Fernhollow and Plinthdesk. Add the four sheets I should review.</blockquote>
-      <p>The lead adds four of twelve sheets to Focus view and explains what to look for in each.</p>
-    </td>
-    <td width="60%" valign="top">
-      <a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/csv-agents-focus-play.webp" alt="Watch the lead add four of twelve spreadsheets to Focus view for a vendor comparison." width="100%"></a><br>
-      <a href="assets/readme/csv-agents-demo.mp4?raw=true">Download</a> · MP4 · 15.2 MB · 4:32
-    </td>
-  </tr>
-</table>
+> We're choosing between Fernhollow and Plinthdesk. Add the four sheets I should review.
 
-The other eight sheets are still available if we want to check a detail.
+The lead adds four of twelve sheets to Focus view and explains what to look for in each. The other eight are still available if we want to check a detail.
+
+<a href="assets/readme/csv-agents-demo.mp4?raw=true">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/scale-attention-diagram-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/scale-attention-diagram.webp">
+    <img src="assets/readme/scale-attention-diagram.webp" alt="Twelve spreadsheet agents send summaries to a lead, which puts four sheets in Focus view and leaves the other eight available." width="100%">
+  </picture>
+</a>
+
+<p align="center"><a href="assets/readme/csv-agents-demo.mp4?raw=true">Watch the demo</a> · MP4 · 15.2 MB · 4:32</p>
 
 The same approach works beyond spreadsheets. Each agent could focus on a component of a codebase, a section of a contract or a chapter of a book.
 
