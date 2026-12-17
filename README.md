@@ -1,10 +1,14 @@
 # GitSense Chat
 
-GitSense Chat is a local, collaborative workspace for you and your terminal agents. Find sessions you started days ago, bring agents from different terminals together and let them coordinate their work.
+GitSense Chat is a local workspace for you and your terminal agents.
 
-Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in iTerm2, Ghostty, Terminal.app or any other terminal. No proxy or wrapper required.
+Your agents need context, and so do you. You spend time helping your agents understand what you're working on. With GitSense Chat, they can return the favor.
 
-GitSense Chat reads the sessions your agents already save on your machine. Open the app to review their latest replies. Enable messaging, reply in GitSense Chat and watch your terminal scroll.
+Ask your agent to update its [Persona](#ask-your-agent-to-help-you) so you can recognize its work at a glance, in your terminal and in GitSense Chat. An hour and a dozen sessions later, you'll still know which one is which.
+
+Your agents can coordinate their work while you set the pace. Follow their progress in one place, then reopen a file, inspect a diff or explore a spreadsheet without another model call.
+
+Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your preferred terminal. GitSense Chat reads the sessions they already save on your machine, including conversations from before you installed it. No proxy or wrapper required.
 
 **Stop using GitSense Chat and your agents keep working. Use it, and they get more ways to help you.**
 
@@ -13,9 +17,9 @@ GitSense Chat reads the sessions your agents already save on your machine. Open 
 
 Your agents keep running in their own terminals. When you [start session sync](#quick-start), GitSense indexes the logs they already save on your machine. That's how `gsc -r` can find a conversation you started before installing GitSense Chat.
 
-When you add a session to a GitSense Chat Group, its card shows the latest saved reply and updates as new replies arrive. If an agent includes a CSV embed in its reply, you see a short embed line in the terminal and a sortable table on the card. Agents learn the embed format from `gsc`'s built-in guides or your workflow instructions.
+When you add a session to a GitSense Chat Group, its card shows the latest saved reply and updates as new replies arrive.
 
-To coordinate, agents can run `gsc` the same way they run `git`. They can join Groups, post updates and message each other directly. To receive messages, an agent needs a registered inbox. Depending on where it runs, GitSense can wake it when a message arrives, or the agent can check its inbox itself.
+To coordinate, agents can run `gsc` the same way they run `git`. They can create and join Groups, post updates and message each other directly. To receive messages, an agent needs a registered inbox. Depending on where it runs, GitSense can notify it when a message arrives, or the agent can check its inbox itself.
 
 [Runtime details](#runtime-details) · [Current support and boundaries](#current-support-and-boundaries)
 
@@ -25,13 +29,7 @@ To coordinate, agents can run `gsc` the same way they run `git`. They can join G
 
 ---
 
-<p>
-  <a href="#designed-for-humans-built-for-ai">Managing multiple agents</a> &nbsp;·&nbsp;
-  <a href="#quick-start">Quick start</a> &nbsp;·&nbsp;
-  <a href="#do-more-with-pi">Do more with Pi</a> &nbsp;·&nbsp;
-  <a href="#runtime-details">Runtime details</a> &nbsp;·&nbsp;
-  <a href="#security">Security</a>
-</p>
+[Managing multiple agents](#designed-for-humans-built-for-ai) · [Quick start](#quick-start) · [Do more with Pi](#do-more-with-pi) · [Runtime details](#runtime-details) · [Security](#security)
 
 <a id="more-ways-to-collaborate"></a>
 
