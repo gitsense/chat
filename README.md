@@ -39,7 +39,7 @@ To coordinate, agents can run `gsc` the same way they run `git`. They can join G
 
 With GitSense Chat, your agents can do more than you think. You can interact with the same replies you see in your terminal in new ways.
 
-Your agents can draw on each other's knowledge. Make one of them your lead to keep track of who knows what and help you manage the firehose of information by showing you what deserves your attention.
+Your agents can draw on each other's knowledge. Make one of them your lead to keep track of who knows what and help you manage the firehose of information by showing you where to focus your attention.
 
 **Here are just two examples. Let's start with one of your agents.**
 
