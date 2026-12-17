@@ -66,7 +66,7 @@ In our demo, we give each of the 12 spreadsheets its own agent, with a lead to c
 <table>
   <tr>
     <td width="40%" valign="top">
-      <p>When it's time to decide, we tell our lead what we're weighing:</p>
+      <strong>Ask your lead for help</strong>
       <blockquote>We're choosing between Fernhollow and Plinthdesk. Add the four sheets I should review.</blockquote>
       <p>The lead adds four of twelve sheets to Focus view and explains what to look for in each.</p>
     </td>
