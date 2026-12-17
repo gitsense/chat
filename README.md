@@ -6,7 +6,7 @@ Your agents need context, and so do you. You spend time helping your agents unde
 
 <p align="center"><strong>Three agents. Two terminals. One Group.</strong></p>
 
-<a href="#work-at-your-pace"><img src="assets/readme/hero-video-placeholder.svg" alt="Work at your pace: see how we bring three agents together in GitSense Chat." width="100%"></a>
+<a href="#give-your-agents-more-ways-to-help"><img src="assets/readme/hero-video-placeholder.svg" alt="Work at your pace: see how we bring three agents together in GitSense Chat." width="100%"></a>
 
 <p align="center">Claude Code and Codex in Rex. Pi in Herdr App. Together in GitSense Chat.</p>
 
@@ -15,11 +15,11 @@ Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your preferred te
 **Stop using GitSense Chat and your agents keep working. Use it, and they get more ways to help you.**
 
 <!-- Link directly to the hero video once published. -->
-<p align="center"><a href="#work-at-your-pace">See how the three agents help you review the work.</a></p>
+<p align="center"><a href="#give-your-agents-more-ways-to-help">See how the three agents help you review the work.</a></p>
 
 ---
 
-[Quick start](#quick-start) · [Work at your pace](#work-at-your-pace) · [Scale your attention](#scale-your-attention) · [Follow your agents' work](#follow-your-agents-work) · [Shared controls](#rethink-how-you-interact-with-your-agents) · [Do more with Pi](#do-more-with-pi) · [Runtime details](#runtime-details) · [Security](#security)
+[Quick start](#quick-start) · [Give your agents more ways to help](#give-your-agents-more-ways-to-help) · [Scale your attention](#scale-your-attention) · [Follow your agents' work](#follow-your-agents-work) · [Shared controls](#rethink-how-you-interact-with-your-agents) · [Do more with Pi](#do-more-with-pi) · [Runtime details](#runtime-details) · [Security](#security)
 
 ## Quick start
 
@@ -83,7 +83,9 @@ In `gsc -r`, select a stopped session and press `Enter` for the option to copy i
 
 [How it works](#runtime-details) · [Current support](#current-support-and-boundaries)
 
-## Work at your pace
+<a id="work-at-your-pace"></a>
+
+## Give your agents more ways to help
 
 When you're juggling several sessions, it's easy to lose your bearings. Let your agents help you keep track of their work.
 
@@ -95,7 +97,7 @@ When you're juggling several sessions, it's easy to lose your bearings. Let your
       <strong>Bring your agents together</strong>
       <p>Give each agent the same instruction:</p>
       <blockquote>Run <code>gsc sessions guide</code>, then update your Persona and add the tag <code>fish</code>.</blockquote>
-      <p>Run <code>gsc -r --tag fish</code>, select the sessions with <code>Tab</code> and press <code>g</code>. Review your selection and press <code>Enter</code> to create a Group.</p>
+      <p>Run <code>gsc -r --tag fish --group</code>, review the matching sessions and press <code>Enter</code> to create a Group.</p>
     </td>
     <td width="60%" align="center">
       <img src="assets/readme/pace-setup-placeholder.svg" alt="Setup video coming soon: Update Personas, find tagged sessions and create a Group." width="100%">
@@ -104,7 +106,7 @@ When you're juggling several sessions, it's easy to lose your bearings. Let your
   <tr>
     <td width="40%" valign="top">
       <a id="give-your-agents-more-ways-to-answer-and-more-ways-to-ask"></a>
-      <strong>Give your agents more ways to answer and more ways to ask</strong>
+      <strong>Review and decide at your own pace</strong>
       <p>Claude Code shows you what changed. Codex asks for your input. Pi helps you decide.</p>
       <p>Review the diffs, change your selections and ask for a second opinion. Codex waits until you're ready.</p>
     </td>
