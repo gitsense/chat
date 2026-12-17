@@ -23,28 +23,18 @@ Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your preferred te
 
 ## Quick start
 
-**Try GitSense Chat without changing how you work.** You don't need to restart your agents, configure a model proxy or set up an API gateway.
+**Try GitSense Chat without changing how you work.** You don't need to restart your agents, move them into another application or configure a model proxy.
 
-<details>
-<summary><strong>How does it work without a wrapper?</strong></summary>
-
-Your agents keep running in their own terminals. When you start session sync, GitSense indexes the logs they already save on your machine. That's how `gsc -r` can find a conversation you started before installing GitSense Chat.
-
-When you add a session to a GitSense Chat Group, its card shows the latest saved reply and updates as new replies arrive.
-
-To coordinate, agents can run `gsc` the same way they run `git`. They can create and join Groups, post updates and message each other directly. To receive messages, an agent needs a registered inbox. Depending on where it runs, GitSense can notify it when a message arrives, or the agent can check its inbox itself.
-
-[Runtime details](#runtime-details) · [Current support and boundaries](#current-support-and-boundaries)
-
-</details>
-
-To start GitSense Chat locally, paste this into your coding agent's terminal:
+Copy this prompt into your coding agent's terminal:
 
 ```text
 Get GitSense Chat running locally for me. Check whether `gsc` is installed. If it's missing, review the official install script at https://raw.githubusercontent.com/gitsense/chat/refs/heads/main/install.sh with me. If I approve, use it to install the CLI. Then follow `gsc docs install`. Reuse an existing installation if possible. If a step needs my terminal, tell me exactly what to run. Verify the app opens and give me the local URL. Explain what `gsc sessions sync start -d` indexes and ask before starting it. Leave API keys and model setup for later.
 ```
 
-**Prefer to install without an agent?** Review the [install script](install.sh), then run this in Bash with `curl`:
+<details>
+<summary><strong>Prefer to install without an agent?</strong></summary>
+
+Review the [install script](install.sh), then run this in Bash with `curl`:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/gitsense/chat/refs/heads/main/install.sh | bash
@@ -52,23 +42,20 @@ curl -fsSL https://raw.githubusercontent.com/gitsense/chat/refs/heads/main/insta
 
 For a native install, you'll need Node.js, npm and Git. Run `gsc docs install` for the steps that match your CLI. You don't need a model API key to open the app.
 
-**Make your existing sessions discoverable.** If your agent hasn't already started session sync, run:
+[Build the CLI from source](https://github.com/gitsense/gsc-cli)
+
+</details>
+
+**Find a conversation you started before installing GitSense Chat.**
 
 ```bash
-gsc sessions sync start -d
-```
-
-Give the first sync a few minutes. Then open the session finder in your terminal:
-
-```bash
+gsc sessions sync start -d   # Skip if your agent already started it
 gsc -r
 ```
 
-Find a conversation you started before installing GitSense Chat. Press `Enter` to see how to resume it.
+Give the first sync a few minutes. Select a session and press `Enter` to see how to resume it.
 
-**Using Rex or Herdr App?** [Jump straight to a running agent's pane](#find-your-work-again) and [set up agent-to-agent messaging](#set-up-agent-to-agent-messaging) without starting tmux.
-
-[Build the CLI from source](https://github.com/gitsense/gsc-cli) · [Runtime details](#runtime-details) · [Current support](#current-support-and-boundaries)
+[How it works](#runtime-details) · [Current support](#current-support-and-boundaries)
 
 ## Work at your pace
 
@@ -222,7 +209,7 @@ In `gsc -r`, select a stopped session and press `Enter` for the option to copy i
   </tr>
 </table>
 
-[Set up terminal switching in Rex and Herdr App](#set-up-terminal-switching)
+**Using Rex or Herdr App?** [Set up terminal switching](#set-up-terminal-switching) and [agent-to-agent messaging](#set-up-agent-to-agent-messaging) without starting tmux.
 
 The same session can appear in **Active** with the work you're following and in **Billing** with every agent that worked on billing.
 
