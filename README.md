@@ -4,13 +4,14 @@ GitSense Chat is a local workspace for you and your terminal agents.
 
 Your agents need context, and so do you. You spend time helping your agents understand what you're working on. With GitSense Chat, they can return the favor.
 
-<img src="assets/readme/hero-video-placeholder.svg" alt="Video coming soon: Work at a human pace with Claude Code, Codex and Pi in GitSense Chat." width="100%">
+<p align="center"><strong>Three agents. Two terminals. One Group.</strong></p>
 
-Ask your agent to update its [Persona](#ask-your-agent-to-help-you) so you can recognize its work at a glance, in your terminal and in GitSense Chat. An hour and a dozen sessions later, you'll still know which one is which.
+<a href="#work-at-your-pace"><img src="assets/readme/hero-video-placeholder.svg" alt="Work at your pace: see how we bring three agents together in GitSense Chat." width="100%"></a>
 
-Your agents can coordinate their work while you set the pace. Instead of switching tabs to see what all those spinners and beeps mean, follow their progress in one place. Reopen a file, inspect a diff or explore a spreadsheet without another model call.
+<p align="center">Claude Code and Codex in Rex. Pi in Herdr App.<br>
+<a href="#work-at-your-pace">See how they help you review the work.</a></p>
 
-Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your preferred terminal. GitSense Chat reads the sessions they already save on your machine. In most cases, your agents' replies appear in GitSense Chat within seconds. You can also find conversations from before you installed it. No proxy or wrapper required.
+Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your preferred terminal. GitSense Chat reads the sessions they already save on your machine. No proxy or wrapper required.
 
 **Stop using GitSense Chat and your agents keep working. Use it, and they get more ways to help you.**
 
@@ -31,7 +32,7 @@ To coordinate, agents can run `gsc` the same way they run `git`. They can create
 
 ---
 
-[Quick start](#quick-start) · [Managing multiple agents](#scale-your-attention) · [More possibilities](#same-agents-same-tools-more-possibilities) · [Do more with Pi](#do-more-with-pi) · [Runtime details](#runtime-details) · [Security](#security)
+[Quick start](#quick-start) · [Work at your pace](#work-at-your-pace) · [Scale your attention](#scale-your-attention) · [More possibilities](#same-agents-same-tools-more-possibilities) · [Do more with Pi](#do-more-with-pi) · [Runtime details](#runtime-details) · [Security](#security)
 
 ## Quick start
 
@@ -66,6 +67,48 @@ gsc -r
 Find a conversation you started before installing GitSense Chat. Press `Enter` to see how to resume it. In Rex or Herdr App, you can also [jump straight to a running agent's pane](#find-your-work-again).
 
 [Build the CLI from source](https://github.com/gitsense/gsc-cli) · [Runtime details](#runtime-details) · [Current support](#current-support-and-boundaries)
+
+## Work at your pace
+
+When you're juggling several sessions, it's easy to lose your bearings. Which agent changed which files? What still needs your review? Who's waiting for an answer?
+
+Your agents can help you keep track of all three.
+
+<a id="ask-your-agent-to-help-you"></a>
+
+### Give the work an identity, not just the agent
+
+We give Claude Code, Codex and Pi the same instruction in their own terminals:
+
+> Run `gsc sessions guide`, then update your Persona and add the tag `acme-research`.
+
+Each agent chooses a title, an avatar and a short summary that reflect its work. The shared tag makes it easy to find all three sessions.
+
+### Bring them together
+
+```bash
+gsc -r --tag acme-research
+```
+
+Select the three sessions with `Tab` and press `g` to open the Group creation form. Review the selection and press `Enter` to create the Group. All three agents stay in their original terminals.
+
+<!-- Setup video: show the Persona prompts, session selection and Group creation. -->
+
+### Give your agents more ways to answer and more ways to ask
+
+In our aquarium demo, Claude Code collects its own changes and Codex's for review. You choose which diffs to open in Zed. Codex puts its questions on one card so you can make your selections and change your mind without another model call.
+
+<!-- Main video: show the diff links, questionnaire, Pi's correction and Codex's final quote. -->
+
+Before you answer Codex, ask Pi to check your selections against the aquarium's pricing policy. Pi explains why the member discount doesn't apply to the family pass and clears that checkbox. Your other choices stay put.
+
+When you're ready, tell Codex:
+
+> I've made my selection.
+
+Codex reads the saved choices, including Pi's correction, and calculates the total.
+
+The demo uses a sample project and pricing policy. You [approve action links for the Group](#security) before opening diffs from the cards.
 
 <a id="designed-for-humans-built-for-ai"></a>
 
@@ -155,15 +198,10 @@ Review the matches and press `Enter` to create the Group and start a Pi lead.
 GitSense Chat is designed to help you get more out of the agents and tools you use today.
 
 <a id="resume-faster"></a>
-<a id="ask-your-agent-to-help-you"></a>
 
 ### Find your work again
 
-**Give the work an identity, not just the agent.** Try this in your agent's terminal:
-
-> Run `gsc sessions guide`, then update your Persona.
-
-Your agent chooses a title, a short summary and an avatar that reflect the work. Ask again as the work changes. You'll see the title and summary in `gsc -r` and the avatar on the agent's card in GitSense Chat.
+Ask your agent to [update its Persona](#ask-your-agent-to-help-you) as the work changes. You'll see the title and summary in `gsc -r` and the avatar on the agent's card in GitSense Chat. An hour and a dozen sessions later, you'll still know which one is which.
 
 <a id="start-in-your-terminal"></a>
 
@@ -184,7 +222,7 @@ In `gsc -r`, select a stopped session and press `Enter` for the option to copy i
 
 [Set up terminal switching in Rex and Herdr App](#set-up-terminal-switching)
 
-Select sessions with `Tab` in `gsc -r` and press `g` to create a Group. Your agents stay in their terminals. The same session can appear in **Active** with the work you're following and in **Billing** with every agent that worked on billing.
+The same session can appear in **Active** with the work you're following and in **Billing** with every agent that worked on billing.
 
 Agents can also move their own cards between sections. [Watch Pi name its card Planner and move it to Approved](assets/follow-your-agents-work.mp4?raw=true) after you approve its plan. [Full image](assets/follow-your-agents-work.webp) · MP4 · 2:44
 

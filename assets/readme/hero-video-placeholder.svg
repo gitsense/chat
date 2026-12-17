@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 236" role="img" aria-labelledby="title desc">
-  <title id="title">Work at a human pace</title>
+  <title id="title">Work at your pace</title>
   <desc id="desc">Video coming soon. Claude Code, Codex and Pi in GitSense Chat.</desc>
   <rect width="960" height="236" rx="16" fill="#101a2b"/>
   <g fill="none" stroke="#294560" stroke-width="2">
@@ -8,7 +8,7 @@
   </g>
   <g text-anchor="middle" font-family="system-ui, sans-serif">
     <text x="480" y="64" fill="#75e2c8" font-size="16" font-weight="600" letter-spacing="2">VIDEO COMING SOON</text>
-    <text x="480" y="131" fill="#f5f8fc" font-size="40" font-weight="700">Work at a human pace</text>
+    <text x="480" y="131" fill="#f5f8fc" font-size="40" font-weight="700">Work at your pace</text>
     <text x="480" y="178" fill="#c1d1e5" font-size="21">Claude Code, Codex and Pi in GitSense Chat</text>
   </g>
 </svg>
