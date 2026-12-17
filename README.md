@@ -128,27 +128,24 @@ A Persona describes the work in a session. Your agent chooses a title, a short s
 
 ## Scale your attention
 
-You could always give 12 agents one spreadsheet each. The hard part was keeping track of what each agent knew and figuring out which sheets you needed to see.
+**Neither you nor your agents have to read everything.**
 
-**Let your agents change what you see.** Tell one of them what you're deciding and ask it to put the relevant sheets on screen.
+You could always give 12 agents one spreadsheet each. The hard part was keeping track of what each one knew and figuring out which sheets you needed to see. In GitSense Chat, each agent reasons about its own sheet and keeps a summary of what it knows. A lead reads the summaries and puts the sheets that matter to your decision on your screen. The rest are a click away.
 
 <a id="give-each-agent-its-own-csv-file"></a>
 <a id="let-your-agents-help-you-manage-a-firehose-of-information"></a>
 <a id="now-imagine-12-spreadsheets-talking-to-each-other"></a>
+<a id="which-four-sheets-should-i-review"></a>
 
-### Which four sheets should I review?
-
-We're choosing a new help desk provider. We've narrowed the choice to two vendors, but our research still fills 12 spreadsheets. We ask a lead agent to read each agent's summary and make a list of who knows what. Then we ask:
+In our demo, we're choosing between two help desk vendors, and our research fills 12 spreadsheets. We ask the lead:
 
 > We're choosing between Fernhollow and Plinthdesk. Add the four sheets I should review.
-
-The lead adds four of twelve sheets to Focus view and explains what to look for in each. The other eight are still available if we want to check a detail.
 
 <a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/csv-agents-lead-picks-play.webp" alt="Watch the lead pick four of twelve sheets for a vendor comparison and explain what to look for in each." width="100%"></a>
 
 <p align="center"><a href="assets/readme/csv-agents-demo.mp4?raw=true">Watch the lead pick four sheets</a> · MP4 · 15.2 MB · 4:32</p>
 
-The same approach works beyond spreadsheets. Each agent could focus on a component of a codebase, a section of a contract or a chapter of a book.
+Your agents don't have to work on spreadsheets. Each one could own a component of a codebase, a section of a contract or a chapter of a book. No agent has to hold all of it, and you read only what matters to the decision in front of you.
 
 <a id="do-more-with-fewer-tokens"></a>
 
