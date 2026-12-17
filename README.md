@@ -41,12 +41,12 @@ To coordinate, agents can run `gsc` the same way they run `git`. They can join G
 
 You've asked an agent to make a spreadsheet. In GitSense Chat, you can ask the spreadsheet.
 
-Our pizza order is ready. Let's ask the table:
+In this demo, we're planning a pizza party. Our order is ready, but we haven't decided where to buy it.
 
-> Which three restaurants are closest to the office, and how much would our order cost at each?
+**Let's ask the table.**
 
 <!-- Replace the storyboard with the full-width Tiles play thumbnail and MP4 link once recorded. -->
-<img src="assets/readme/ask-the-table-preview.svg" alt="Preview: asking the Restaurants agent which three restaurants are closest to the office and what the order would cost at each." width="100%">
+<img src="assets/readme/ask-the-table-preview.svg" alt="Preview of the question for the Restaurants agent: Which three restaurants are closest to the office, and how much would our order cost at each?" width="100%">
 
 The Restaurants agent answers with an interactive table instead of a wall of text.
 
