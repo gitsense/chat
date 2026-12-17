@@ -8,27 +8,14 @@ Your agents need context, and so do you. You spend time helping your agents unde
 
 <a href="#work-at-your-pace"><img src="assets/readme/hero-video-placeholder.svg" alt="Work at your pace: see how we bring three agents together in GitSense Chat." width="100%"></a>
 
-<p align="center">Claude Code and Codex in Rex. Pi in Herdr App.<br>
-<a href="#work-at-your-pace">See how they help you review the work.</a></p>
+<p align="center">Claude Code and Codex in Rex. Pi in Herdr App.</p>
 
 Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your preferred terminal. GitSense Chat reads the sessions they already save on your machine. No proxy or wrapper required.
 
 **Stop using GitSense Chat and your agents keep working. Use it, and they get more ways to help you.**
 
-<details>
-<summary><strong>How does it work without a wrapper?</strong></summary>
-
-Your agents keep running in their own terminals. When you [start session sync](#quick-start), GitSense indexes the logs they already save on your machine. That's how `gsc -r` can find a conversation you started before installing GitSense Chat.
-
-When you add a session to a GitSense Chat Group, its card shows the latest saved reply and updates as new replies arrive.
-
-To coordinate, agents can run `gsc` the same way they run `git`. They can create and join Groups, post updates and message each other directly. To receive messages, an agent needs a registered inbox. Depending on where it runs, GitSense can notify it when a message arrives, or the agent can check its inbox itself.
-
-[Runtime details](#runtime-details) · [Current support and boundaries](#current-support-and-boundaries)
-
-</details>
-
-**Using Rex or Herdr App?** [Jump straight to a running agent's pane](#find-your-work-again) and [set up agent-to-agent messaging](#set-up-agent-to-agent-messaging) without starting tmux.
+<!-- Link directly to the hero video once published. -->
+<p align="center"><a href="#work-at-your-pace">See how the three agents help you review the work.</a></p>
 
 ---
 
@@ -37,6 +24,19 @@ To coordinate, agents can run `gsc` the same way they run `git`. They can create
 ## Quick start
 
 **Try GitSense Chat without changing how you work.** You don't need to restart your agents, configure a model proxy or set up an API gateway.
+
+<details>
+<summary><strong>How does it work without a wrapper?</strong></summary>
+
+Your agents keep running in their own terminals. When you start session sync, GitSense indexes the logs they already save on your machine. That's how `gsc -r` can find a conversation you started before installing GitSense Chat.
+
+When you add a session to a GitSense Chat Group, its card shows the latest saved reply and updates as new replies arrive.
+
+To coordinate, agents can run `gsc` the same way they run `git`. They can create and join Groups, post updates and message each other directly. To receive messages, an agent needs a registered inbox. Depending on where it runs, GitSense can notify it when a message arrives, or the agent can check its inbox itself.
+
+[Runtime details](#runtime-details) · [Current support and boundaries](#current-support-and-boundaries)
+
+</details>
 
 To start GitSense Chat locally, paste this into your coding agent's terminal:
 
@@ -64,7 +64,9 @@ Give the first sync a few minutes. Then open the session finder in your terminal
 gsc -r
 ```
 
-Find a conversation you started before installing GitSense Chat. Press `Enter` to see how to resume it. In Rex or Herdr App, you can also [jump straight to a running agent's pane](#find-your-work-again).
+Find a conversation you started before installing GitSense Chat. Press `Enter` to see how to resume it.
+
+**Using Rex or Herdr App?** [Jump straight to a running agent's pane](#find-your-work-again) and [set up agent-to-agent messaging](#set-up-agent-to-agent-messaging) without starting tmux.
 
 [Build the CLI from source](https://github.com/gitsense/gsc-cli) · [Runtime details](#runtime-details) · [Current support](#current-support-and-boundaries)
 
