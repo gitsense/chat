@@ -33,15 +33,18 @@ To coordinate, agents can run `gsc` the same way they run `git`. They can join G
   <a href="#security">Security</a>
 </p>
 
-## More ways to collaborate
+<a id="more-ways-to-collaborate"></a>
+
+## Same agents. Same tools. New ways to work together.
 
 <a id="part-4-focus-on-what-matters"></a>
+<a id="what-if-the-spreadsheet-itself-was-an-agent"></a>
 
-### What if the spreadsheet itself was an agent?
+### What if your agent could be a spreadsheet?
 
-You've asked an agent to make a spreadsheet. In GitSense Chat, you can ask the spreadsheet.
+You've asked an agent to make a spreadsheet. In GitSense Chat, your agent can be the spreadsheet.
 
-In this demo, we're planning a pizza party. Our order is ready, but we haven't decided where to buy it.
+In this demo, we're planning a pizza party. Our order is ready, but we haven't picked a restaurant.
 
 Every card you see is an agent. **Let's ask the table.**
 
@@ -61,7 +64,7 @@ We open the table in Numbers and the order in Zed. You can [use the tools you're
 
 **Your agents have limited context. You have limited attention.**
 
-In our demo, we give each of the 12 spreadsheets its own agent, with a lead to coordinate them. The pricing agent can ask the requirements agent, "Which vendors meet our requirements?" and compare prices for the qualifying vendors without loading the entire requirements spreadsheet into its context. You don't have to carry the answer from one sheet to the other.
+In this demo, we give each of the 12 spreadsheets its own agent, with a lead to coordinate them. The pricing agent can ask the requirements agent, "Which vendors meet our requirements?" and compare prices for the qualifying vendors without loading the entire requirements spreadsheet into its context. You don't have to carry the answer from one sheet to the other.
 
 <table>
   <tr>
