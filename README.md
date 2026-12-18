@@ -66,11 +66,18 @@ Give the first sync a few minutes. Then:
 2. Select them with `Tab` and press `g`.
 3. Review the Group form and press `Enter` to create it.
 
-Open the Group in GitSense Chat to see the agents' replies together. Connected sessions show new replies as the agents save them. Your agents stay in their terminals; creating a Group doesn't restart them or send them instructions.
+Open the Group in GitSense Chat to see your agents' replies together. New replies appear as the agents save them.
 
-You don't need Rex or Herdr App to create a Group. Those integrations let you jump from the session finder to a running agent's terminal pane.
+<details>
+<summary>Terminal support and session navigation</summary>
 
-For session search and resume commands, see the [CLI session finder guide](https://github.com/gitsense/gsc-cli#find-this-session-again).
+Your agents stay in their terminals. Creating a Group doesn't restart them or send them instructions.
+
+Any terminal works. Rex and Herdr App also support jumping from the session finder to a running agent's pane.
+
+For search and resume commands, see the [CLI session finder guide](https://github.com/gitsense/gsc-cli#find-this-session-again).
+
+</details>
 
 [How it works](#runtime-details) · [Current support](#current-support-and-boundaries)
 
