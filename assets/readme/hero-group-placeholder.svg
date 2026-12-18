@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" role="img" aria-label="1. Group form screenshot coming soon">
+  <rect width="400" height="225" rx="12" fill="#f6f5ef"/>
+  <g fill="none" stroke="#202124" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="153" y="30" width="94" height="76" rx="7"/><path d="M154 48h92M191 63h39m-39 14h39m-39 14h39"/>
+    <path stroke="#306ac6" d="m167 61 4 4 8-9m-12 19 4 4 8-9m-12 19 4 4 8-9"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial,sans-serif"><text x="200" y="153" font-size="27" font-weight="700" fill="#202124">1. Group form</text><text x="200" y="187" font-size="20" fill="#505864">Screenshot coming soon</text></g>
+</svg>

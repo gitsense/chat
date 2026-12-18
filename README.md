@@ -6,7 +6,15 @@ Your agents need context, and so do you. You spend time helping your agents unde
 
 <p align="center"><strong>Three agents. Two terminals. One Group.</strong></p>
 
-<a href="#give-your-agents-more-ways-to-help"><img src="assets/readme/hero-video-placeholder.svg" alt="Hero video coming soon: Claude Code and Codex in Rex join Pi in Herdr App in one GitSense Chat Group." width="100%"></a>
+<a href="assets/readme/hero-acme-aquarium.webp"><img src="assets/readme/hero-acme-aquarium.webp" alt="Claude Code and Codex in Rex and Pi in Herdr App tag themselves fish. One search brings them into the Acme Aquarium Group, where GitSense Chat shows their terminal replies as links, ticket choices and Pi's offer to review them." width="100%"></a>
+
+<table>
+  <tr>
+    <td width="33%"><img src="assets/readme/hero-group-placeholder.svg" alt="1. Acme Aquarium Group form screenshot coming soon." width="100%"></td>
+    <td width="33%"><img src="assets/readme/hero-terminals-placeholder.svg" alt="2. Rex and Herdr App terminal replies screenshot coming soon." width="100%"></td>
+    <td width="33%"><img src="assets/readme/hero-chat-placeholder.svg" alt="3. GitSense Chat Group screenshot coming soon." width="100%"></td>
+  </tr>
+</table>
 
 <p align="center"><strong>Claude Code shows you what changed. Codex asks for your input. Pi helps you decide.</strong></p>
 

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" role="img" aria-label="3. GitSense Chat screenshot coming soon">
+  <rect width="400" height="225" rx="12" fill="#f6f5ef"/>
+  <g fill="none" stroke="#202124" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="138" y="30" width="124" height="76" rx="7"/><path d="M139 48h122M179 49v56m42-56v56m-73-41h19m64 0h20m-20 13h20m-20 13h14"/>
+    <path stroke="#306ac6" d="M148 77h19m-19 13h13m30-26 6 6 12-13m-18 28 6 6 12-13"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial,sans-serif"><text x="200" y="153" font-size="27" font-weight="700" fill="#202124">3. GitSense Chat</text><text x="200" y="187" font-size="20" fill="#505864">Screenshot coming soon</text></g>
+</svg>

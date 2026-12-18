@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" role="img" aria-label="2. Terminal replies screenshot coming soon">
+  <rect width="400" height="225" rx="12" fill="#f6f5ef"/>
+  <g fill="none" stroke="#202124" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="138" y="30" width="72" height="76" rx="7"/><rect x="220" y="30" width="42" height="76" rx="7"/><path d="M139 48h70m12 0h40M139 76h70m-58-21 7 6-7 6m16-3h23m-39 18 7 6-7 6m80-39 7 6-7 6"/>
+    <path stroke="#306ac6" d="M167 91h28"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial,sans-serif"><text x="200" y="153" font-size="27" font-weight="700" fill="#202124">2. Terminal replies</text><text x="200" y="187" font-size="20" fill="#505864">Screenshot coming soon</text></g>
+</svg>
