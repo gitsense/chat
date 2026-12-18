@@ -141,7 +141,7 @@ Your agents already know how to write Markdown. GitSense Chat gives them a few m
 
 In our aquarium demo, Codex's questions are in `choices.md`. It replies with a single line pointing to that file.
 
-<img src="assets/readme/aquarium-reply.svg" alt="Illustration: Codex's gsc-embed line points to choices.md. GitSense Chat shows two admission options and checkboxes for the reef tour and member discount." width="100%">
+<a href="assets/readme/aquarium-reply.webp"><img src="assets/readme/aquarium-reply.webp" alt="Codex's terminal reply points to choices.md. GitSense Chat displays the file as ticket options and saves selections back to it. Any agent can read the file while Codex waits." width="100%"></a>
 
 **You see checkboxes. Your agents see `choices.md`.**
 
