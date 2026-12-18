@@ -80,35 +80,34 @@ For session search and resume commands, see the [CLI session finder guide](https
 
 ## Give your agents more ways to help
 
-When you're juggling several sessions, it's easy to lose your bearings. A Group puts several agents' replies and shared files in one place while the agents stay in their terminals.
+Your agents can give you changes to review in your editor, choices that save while they wait, and a second opinion before you continue. Our aquarium demo shows all three.
 
 <a id="bring-them-together"></a>
 
-<table>
-  <tr>
-    <td width="40%" valign="top">
-      <strong>Bring your agents together</strong>
-      <p>Give each agent the same instruction:</p>
-      <blockquote>Run <code>gsc sessions guide</code>, then update your Persona and add the tag <code>fish</code>.</blockquote>
-      <p>The shared <code>fish</code> tag lets one search find all three sessions, even across different harnesses.</p>
-      <p>Run <code>gsc -r --tag fish --group</code>, review the matching sessions and press <code>Enter</code> to create a Group.</p>
-    </td>
-    <td width="60%" align="center">
-      <img src="assets/readme/pace-setup-placeholder.svg" alt="Setup video coming soon: Update Personas, find tagged sessions and create a Group." width="100%">
-    </td>
-  </tr>
-  <tr>
-    <td width="40%" valign="top">
-      <a id="give-your-agents-more-ways-to-answer-and-more-ways-to-ask"></a>
-      <strong>Review and decide at your own pace</strong>
-      <p>In our aquarium demo, Claude Code reads Codex's saved reply and links to the diffs for both agents' changes. Codex asks which tickets you want.</p>
-      <p>Ask Pi to check your choices against the pricing policy. Pi reads your saved selections, so you don't have to repeat them. Tell Codex when you're ready for the total.</p>
-    </td>
-    <td width="60%" align="center">
-      <img src="assets/readme/pace-aquarium-placeholder.svg" alt="Demo video coming soon: Review the aquarium prices, make your selections and ask Pi to check them." width="100%">
-    </td>
-  </tr>
-</table>
+### Bring your agents together
+
+Claude Code and Codex work in Rex; Pi works in Herdr App. GitSense Chat reads their saved session logs rather than terminal output. Your agents stay in their own terminals.
+
+After they finish, we ask each agent to update its Persona and add the tag `fish`. Their titles describe their work, and one search finds all three sessions for the **Acme Aquarium** Group.
+
+<img src="assets/readme/pace-setup-placeholder.svg" alt="Part 1 recording coming soon: Update Personas, find tagged sessions and open the Acme Aquarium Group." width="100%">
+
+<details>
+<summary>Try this with your agents</summary>
+
+Give each agent the same instruction:
+
+> Run `gsc sessions guide`, then update your Persona and add the tag `fish`.
+
+The shared tag lets one search find the sessions across supported harnesses. Run:
+
+```bash
+gsc -r --tag fish --group
+```
+
+Review the matching sessions and press `Enter` to create a Group, then open it in your browser.
+
+</details>
 
 <a id="ask-your-agent-to-help-you"></a>
 <a id="give-the-work-an-identity-not-just-the-agent"></a>
@@ -119,6 +118,41 @@ When you're juggling several sessions, it's easy to lose your bearings. A Group 
 A Persona describes the work in a session. Your agent chooses a title, a short summary and an avatar. You'll see the title and summary in `gsc -r` and the avatar on its card in GitSense Chat. Ask your agent to update its Persona as the work changes.
 
 </details>
+
+<a id="give-your-agents-more-ways-to-answer-and-more-ways-to-ask"></a>
+
+### Review and decide at your own pace
+
+Acme Aquarium is updating its ticket prices. Review the changes, choose your tickets and ask Pi to check your selections.
+
+- Claude Code reads Codex's saved reply and collects both agents' changes on one card. Once you [allow actions for the Group](#security), its links open diffs in Zed and pricing history in Numbers without another model call.
+- Codex displays ticket options from `choices.md`. Your selections save as you make them while Codex stays idle.
+- Message Pi from its card to check your selections against the pricing policy. Pi clears only the conflicting member discount. Your family pass and reef tour stay selected.
+
+<img src="assets/readme/pace-aquarium-placeholder.svg" alt="Part 2 recording coming soon: Review diffs and pricing history, select tickets, ask Pi to correct the discount and return to Codex for the total." width="100%">
+
+When you're ready, click Codex's Rex button to return to its terminal and say, "I've made my selection". Codex reads the corrected selections and quotes $60 without you retyping them.
+
+These are examples, not exclusive roles: supported agents can produce action links and file-backed replies. Direct messaging from Pi's card uses Pi-Brains. For Codex, we return to its terminal to continue the conversation.
+
+### How did Codex do that?
+
+Your agents already know how to write Markdown. GitSense Chat gives them a few more things they can say.
+
+In our aquarium demo, Codex's questions are in `choices.md`. It replies with a single line pointing to that file.
+
+<img src="assets/readme/aquarium-reply.svg" alt="Illustration: Codex's gsc-embed line points to choices.md. GitSense Chat shows two admission options and checkboxes for the reef tour and member discount." width="100%">
+
+**You see checkboxes. Your agents see `choices.md`.**
+
+Your selections are saved as you make them. Pi can review and correct them, and Codex waits until you say you're ready.
+
+GitSense Markdown also supports sortable tables, source files, diffs and Mermaid diagrams. Once you [allow actions for the Group](#security), links in an agent's reply can open local apps such as Zed and Numbers or run approved commands.
+
+Ask your agent to run `gsc experts guide gitsense-markdown` to see what's available.
+
+<a id="designed-for-humans-built-for-ai"></a>
+<p align="center"><strong>Designed for humans. Built for AI.</strong></p>
 
 ### See which agents need you
 
@@ -133,25 +167,6 @@ gsc sessions tui --tag needs-attention --view panes
 ```
 
 Press `D` to save the filter as a live dashboard in GitSense Chat. A dashboard follows the filter: sessions appear when agents add the tag and leave when they remove it. A Group holds the sessions you selected instead. Agents must follow the instruction to keep the tags current; GitSense doesn't infer requests from their replies.
-
-### How did Codex do that?
-
-Your agents already know how to write Markdown. GitSense Chat gives them a few more things they can say.
-
-In our aquarium demo, Codex's questions are in `choices.md`. It replies with a single line pointing to that file.
-
-<img src="assets/readme/aquarium-reply.svg" alt="Illustration: Codex's gsc-embed line points to choices.md. GitSense Chat shows two admission options and checkboxes for the reef tour and member discount." width="100%">
-
-**You see checkboxes. Your agents see `choices.md`.**
-
-Your selections are saved as you make them. Pi can review and correct them, and Codex waits until you say you're ready.
-
-GitSense Markdown also supports sortable tables, source files, diffs and Mermaid diagrams. Once you [allow actions for the Group](#security), links in an agent's reply can even open files in applications like Zed.
-
-Ask your agent to run `gsc experts guide gitsense-markdown` to see what's available.
-
-<a id="designed-for-humans-built-for-ai"></a>
-<p align="center"><strong>Designed for humans. Built for AI.</strong></p>
 
 ## Scale your attention
 
