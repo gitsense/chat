@@ -148,7 +148,7 @@ In our demo, we're choosing between two help desk vendors, and our research fill
 
 > We're choosing between Fernhollow and Plinthdesk. Add the four sheets I should review.
 
-<a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/csv-agents-lead-picks-play.webp" alt="Watch the lead pick four of twelve sheets for a vendor comparison and explain what to look for in each." width="100%"></a>
+<a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/scale-your-attention-play.webp" alt="Watch the demo: a lead agent reads twelve summaries and brings four spreadsheets into Focus view for you to review." width="100%"></a>
 
 <p align="center"><a href="assets/readme/csv-agents-demo.mp4?raw=true">Watch the lead pick four sheets</a> · MP4 · 15.2 MB · 4:32</p>
 
