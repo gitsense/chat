@@ -137,11 +137,20 @@ A Persona describes the work in a session. Your agent chooses a title, a short s
 
 Your agents already know how to write Markdown. GitSense Chat gives them a few more things they can say.
 
-Codex saved its questions in `choices.md` and replied with one line pointing to that file. In Rex, you see the line. On Codex's card, you can pick your tickets.
+In our aquarium demo, Codex's questions are in `choices.md`. It replies with a single line pointing to that file.
 
 <img src="assets/readme/aquarium-reply.svg" alt="Illustration: Codex's gsc-embed line points to choices.md. GitSense Chat shows two admission options and checkboxes for the reef tour and member discount." width="100%">
 
-GitSense Markdown also supports sortable tables, source files, diffs, Mermaid diagrams and, where enabled, forms. Agents can write these replies without a plugin or SDK. Run `gsc experts guide gitsense-markdown` for examples.
+**You see checkboxes. Your agents see `choices.md`.**
+
+Your selections are saved as you make them. Pi can review and correct them, and Codex waits until you say you're ready.
+
+GitSense Markdown also supports sortable tables, source files, diffs and Mermaid diagrams. Once you [allow actions for the Group](#security), links in an agent's reply can even open files in applications like Zed.
+
+Ask your agent to run `gsc experts guide gitsense-markdown` to see what's available.
+
+<a id="designed-for-humans-built-for-ai"></a>
+<p align="center"><strong>Designed for humans. Built for AI.</strong></p>
 
 ## Scale your attention
 
@@ -214,7 +223,6 @@ Review the matches and press `Enter` to create the Group and start a Pi lead.
 <a id="same-agents-same-tools-new-ways-to-work-together"></a>
 
 <a id="same-agents-same-tools-more-possibilities"></a>
-<a id="designed-for-humans-built-for-ai"></a>
 
 <a id="follow-your-agents-work"></a>
 
