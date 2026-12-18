@@ -78,7 +78,15 @@ For session search and resume commands, see the [CLI session finder guide](https
 
 ## Give your agents more ways to help
 
-Your agents can give you changes to review in your editor, choices that save while they wait, and a second opinion before you continue. Our aquarium demo shows all three.
+You don't have to write code to see how GitSense Chat can help. Start with the guide we use to present this demo.
+
+### Meet the demo guide
+
+A presentation can mean keeping track of steps, prompts and documents while an audience waits. Our guide starts with a welcome message. We tell it, "We are ready," and it replaces that message with the demo checklist.
+
+Then we stop the Pi session. The checklist stays usable: check off steps, copy prompts and open callouts without another model call. Resume the agent when you need to ask a question.
+
+You can use the same approach to keep supporting documents a click away during a presentation.
 
 <a id="bring-them-together"></a>
 
@@ -88,7 +96,7 @@ Claude Code and Codex work in Rex; Pi works in Herdr App. GitSense Chat reads th
 
 After they finish, we ask each agent to update its Persona and add the tag `fish`. Their titles describe their work, and one search finds all three sessions for the **Acme Aquarium** Group.
 
-<img src="assets/readme/pace-setup-placeholder.svg" alt="Part 1 recording coming soon: Update Personas, find tagged sessions and open the Acme Aquarium Group." width="100%">
+<img src="assets/readme/pace-setup-placeholder.svg" alt="Part 1 recording coming soon: Tell the demo guide we are ready, use its checklist after stopping the Pi session, then bring the aquarium agents into one Group." width="100%">
 
 <details>
 <summary>Try this with your agents</summary>
