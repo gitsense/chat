@@ -53,40 +53,26 @@ You'll need Node.js, npm and Git. Run `gsc docs install` for the steps that matc
 
 </details>
 
-**Find a conversation you started before installing GitSense Chat.**
+### Create your first Group
+
+**Start with sessions you already have—even ones from before you installed GitSense Chat.**
 
 ```bash
 gsc sessions sync start -d   # Skip if your agent already started it
 gsc -r
 ```
 
-Give the first sync a few minutes. Select a session and press `Enter` to see how to resume it.
+Give the first sync a few minutes. Then:
 
-<a id="resume-faster"></a>
-<a id="find-your-work-again"></a>
-<a id="start-in-your-terminal"></a>
+1. Find sessions you want to review together. Press `/` to search their titles.
+2. Select them with `Tab` and press `g`.
+3. Review the Group form and press `Enter` to create it.
 
-<details>
-<summary><strong>Resume a session or jump straight to a running agent</strong></summary>
+Open the Group in GitSense Chat to see the agents' replies together. Connected sessions show new replies as the agents save them. Your agents stay in their terminals; creating a Group doesn't restart them or send them instructions.
 
-In `gsc -r`, select a stopped session and press `Enter` for the option to copy its resume command. In Rex or Herdr App, select a running session and press `Enter`, then `x` to jump to its pane.
+You don't need Rex or Herdr App to create a Group. Those integrations let you jump from the session finder to a running agent's terminal pane.
 
-<table>
-  <tr>
-    <th width="33%">Any terminal</th>
-    <th width="33%">Claude Code in Rex</th>
-    <th width="33%">Codex in Herdr App</th>
-  </tr>
-  <tr>
-    <td align="center"><a href="assets/readme/agent-sessions-tui-resume-full.webp"><img src="assets/readme/agent-sessions-tui-resume.webp" alt="The session finder offers to copy the resume command for an Antigravity session." width="100%"></a><br><a href="assets/readme/agent-sessions-tui-resume-full.webp">Copy a resume command</a> · Screenshot</td>
-    <td align="center"><a href="assets/readme/resume-faster-rex-tui.mp4?raw=true"><img src="assets/readme/resume-faster-rex-tui-play.webp" alt="Watch gsc -r switch to Claude Code's tab in Rex." width="100%"></a><br><a href="assets/readme/resume-faster-rex-tui.mp4?raw=true">Download</a> · MP4 · 766 KB · 0:16</td>
-    <td align="center"><a href="assets/readme/resume-faster-herdr-tui.mp4?raw=true"><img src="assets/readme/resume-faster-herdr-tui-play.webp" alt="Watch gsc -r switch to Codex's tab in Herdr App." width="100%"></a><br><a href="assets/readme/resume-faster-herdr-tui.mp4?raw=true">Download</a> · MP4 · 782 KB · 0:16</td>
-  </tr>
-</table>
-
-**Using Rex or Herdr App?** [Set up terminal switching](#set-up-terminal-switching) and [agent-to-agent messaging](#set-up-agent-to-agent-messaging).
-
-</details>
+For session search and resume commands, see the [CLI session finder guide](https://github.com/gitsense/gsc-cli#find-this-session-again).
 
 [How it works](#runtime-details) · [Current support](#current-support-and-boundaries)
 
@@ -133,6 +119,20 @@ When you're juggling several sessions, it's easy to lose your bearings. A Group 
 A Persona describes the work in a session. Your agent chooses a title, a short summary and an avatar. You'll see the title and summary in `gsc -r` and the avatar on its card in GitSense Chat. Ask your agent to update its Persona as the work changes.
 
 </details>
+
+### See which agents need you
+
+You don't have to check every terminal to find out who needs a decision. Ask your agents to flag requests:
+
+> Run `gsc sessions guide attention`. Whenever you need a decision from me, flag it. Clear the tag once nothing is waiting on me.
+
+Open a board of those sessions:
+
+```bash
+gsc sessions tui --tag needs-attention --view panes
+```
+
+Press `D` to save the filter as a live dashboard in GitSense Chat. A dashboard follows the filter: sessions appear when agents add the tag and leave when they remove it. A Group holds the sessions you selected instead. Agents must follow the instruction to keep the tags current; GitSense doesn't infer requests from their replies.
 
 ### How did Codex do that?
 
@@ -372,6 +372,12 @@ The pizza party workflow sets up the shared controls and assigns roles. **Add** 
 
 [Explore more workflows](https://github.com/gitsense/workflows)
 
+### Let your agents consult past work
+
+You don't have to find an old conversation and copy it into a new one. Through `gsc`, your agents can search indexed sessions across the five supported harnesses, including sessions that have stopped. Ask an agent to check what was already tried before starting another investigation.
+
+Saved notes and checkpoints can also carry findings, decisions and next steps into later sessions. These capabilities work from the terminal without Chat. See [Build on what earlier sessions learned](https://github.com/gitsense/gsc-cli#build-on-what-earlier-sessions-learned).
+
 ## Do more with Pi
 
 You can see what Pi did without asking it to retrace its steps.
@@ -436,6 +442,23 @@ gsc sessions sync stop
 ```
 
 Use `--harness` (for example, `--harness pi,codex`) with any of these commands to target specific watchers. Use `--all` with `start` or `restart` to include supported harnesses that haven't been detected locally.
+
+<a id="resume-faster"></a>
+<a id="find-your-work-again"></a>
+<a id="start-in-your-terminal"></a>
+
+### Resume a session
+
+In `gsc -r`, select a stopped session and press `Enter` for the option to copy its resume command. Paste it into your terminal to continue the work.
+
+<details>
+<summary>See session navigation examples</summary>
+
+- [Copy a resume command](assets/readme/agent-sessions-tui-resume-full.webp) · Screenshot
+- [Switch to Claude Code in Rex](assets/readme/resume-faster-rex-tui.mp4?raw=true) · MP4 · 0:16
+- [Switch to Codex in Herdr App](assets/readme/resume-faster-herdr-tui.mp4?raw=true) · MP4 · 0:16
+
+</details>
 
 ### Set up terminal switching
 
