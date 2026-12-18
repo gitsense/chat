@@ -135,7 +135,10 @@ When you're ready, click Codex's Rex button to return to its terminal and say, "
 
 These are examples, not exclusive roles: supported agents can produce action links and file-backed replies. Direct messaging from Pi's card uses Pi-Brains. For Codex, we return to its terminal to continue the conversation.
 
-### How did Codex do that?
+<a id="how-did-codex-do-that"></a>
+<a id="designed-for-humans-built-for-ai"></a>
+
+### Designed for humans. Built for AI.
 
 Your agents already know how to write Markdown. GitSense Chat gives them a few more things they can say.
 
@@ -150,9 +153,6 @@ Your selections are saved as you make them. Pi can review and correct them, and 
 GitSense Markdown also supports sortable tables, source files, diffs and Mermaid diagrams. Once you [allow actions for the Group](#security), links in an agent's reply can open local apps such as Zed and Numbers or run approved commands.
 
 Ask your agent to run `gsc experts guide gitsense-markdown` to see what's available.
-
-<a id="designed-for-humans-built-for-ai"></a>
-<p align="center"><strong>Designed for humans. Built for AI.</strong></p>
 
 ### See which agents need you
 
