@@ -16,7 +16,7 @@ Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your preferred te
 
 ---
 
-[Quick start](#quick-start) · [Give your agents more ways to help](#give-your-agents-more-ways-to-help) · [Scale your attention](#scale-your-attention) · [Bring the work to you](#let-your-agents-bring-their-work-to-you) · [Shared controls](#rethink-how-you-interact-with-your-agents) · [Do more with Pi](#do-more-with-pi) · [Current support](#current-support-and-boundaries) · [Runtime details](#runtime-details) · [Security](#security)
+<p align="center"><a href="#quick-start">Quick start</a> · <a href="#give-your-agents-more-ways-to-help">See it in action</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">How it works</a> · <a href="#security">Security</a></p>
 
 ## Quick start
 
