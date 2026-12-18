@@ -1,6 +1,6 @@
 # GitSense Chat
 
-GitSense Chat is a local workspace for you and your terminal agents. You can start using it with work already underway.
+GitSense Chat is a local workspace for you and your terminal agents. Use it when you need it, whether your agents are still working or stopped weeks ago.
 
 Your agents need context, and so do you. You spend time helping your agents understand what you're working on. With GitSense Chat, they can return the favor.
 
