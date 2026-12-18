@@ -2,9 +2,9 @@
 
 **Your agents need context, and so do you.**
 
-You spend time helping your agents understand your work. GitSense Chat gives them more ways to help you understand it too: bring related work together, put the files that matter in front of you, and help you review changes and make decisions.
+You spend time helping your agents understand your work. GitSense Chat lets them show you changes to review, tables to explore and choices to make. Your selections are saved as you make them, so another agent can review them without you repeating yourself.
 
-It's a local workspace for you and your terminal agents. Use it when you need it, whether your agents are still working or stopped weeks ago.
+It's a local browser workspace for you and your terminal agents. Use it when you need it, whether your agents are still working or stopped weeks ago.
 
 <p align="center"><strong>Three agents. Two terminals. One Group.</strong></p>
 
@@ -47,7 +47,7 @@ Review the [install script](install.sh), then run this in Bash with `curl`:
 curl -fsSL https://raw.githubusercontent.com/gitsense/chat/refs/heads/main/install.sh | bash
 ```
 
-For a native install, you'll need Node.js, npm and Git. Run `gsc docs install` for the steps that match your CLI. You don't need a model API key to open the app.
+You'll need Node.js, npm and Git. Run `gsc docs install` for the steps that match your CLI. You don't need a model API key to open the app.
 
 [Build the CLI from source](https://github.com/gitsense/gsc-cli)
 
@@ -84,7 +84,7 @@ In `gsc -r`, select a stopped session and press `Enter` for the option to copy i
   </tr>
 </table>
 
-**Using Rex or Herdr App?** [Set up terminal switching](#set-up-terminal-switching) and [agent-to-agent messaging](#set-up-agent-to-agent-messaging) without starting tmux.
+**Using Rex or Herdr App?** [Set up terminal switching](#set-up-terminal-switching) and [agent-to-agent messaging](#set-up-agent-to-agent-messaging).
 
 </details>
 
@@ -94,7 +94,7 @@ In `gsc -r`, select a stopped session and press `Enter` for the option to copy i
 
 ## Give your agents more ways to help
 
-When you're juggling several sessions, it's easy to lose your bearings. Let your agents help you keep track of their work.
+When you're juggling several sessions, it's easy to lose your bearings. A Group puts several agents' replies and shared files in one place while the agents stay in their terminals.
 
 <a id="bring-them-together"></a>
 
@@ -104,6 +104,7 @@ When you're juggling several sessions, it's easy to lose your bearings. Let your
       <strong>Bring your agents together</strong>
       <p>Give each agent the same instruction:</p>
       <blockquote>Run <code>gsc sessions guide</code>, then update your Persona and add the tag <code>fish</code>.</blockquote>
+      <p>The shared <code>fish</code> tag lets one search find all three sessions, even across different harnesses.</p>
       <p>Run <code>gsc -r --tag fish --group</code>, review the matching sessions and press <code>Enter</code> to create a Group.</p>
     </td>
     <td width="60%" align="center">
@@ -114,8 +115,8 @@ When you're juggling several sessions, it's easy to lose your bearings. Let your
     <td width="40%" valign="top">
       <a id="give-your-agents-more-ways-to-answer-and-more-ways-to-ask"></a>
       <strong>Review and decide at your own pace</strong>
-      <p>In our aquarium demo, Claude Code links to the diffs for its changes and Codex's. Codex asks which tickets you want.</p>
-      <p>Ask Pi to check your choices against the pricing policy. You don't have to repeat them. Tell Codex when you're ready for the total.</p>
+      <p>In our aquarium demo, Claude Code reads Codex's saved reply and links to the diffs for both agents' changes. Codex asks which tickets you want.</p>
+      <p>Ask Pi to check your choices against the pricing policy. Pi reads your saved selections, so you don't have to repeat them. Tell Codex when you're ready for the total.</p>
     </td>
     <td width="60%" align="center">
       <img src="assets/readme/pace-aquarium-placeholder.svg" alt="Demo video coming soon: Review the aquarium prices, make your selections and ask Pi to check them." width="100%">
@@ -156,7 +157,7 @@ Ask your agent to run `gsc experts guide gitsense-markdown` to see what's availa
 
 **Neither you nor your agents have to read everything.**
 
-You could always give 12 agents one spreadsheet each to spread context across each of them. The hard part was keeping track of what each one knew and figuring out which sheets you needed to see. In GitSense Chat, each agent reasons about its own sheet and keeps a summary of what it knows. A lead reads the summaries and puts the sheets that matter to your decision on your screen. The rest are a click away.
+Giving each agent one spreadsheet lets it focus on that sheet without loading all twelve. But you still need to know what each agent knows and which sheets matter to your decision. In GitSense Chat, each agent reasons about its own sheet and keeps a summary of what it knows. A lead reads the summaries and puts the sheets that matter to your decision on your screen. The rest are a click away.
 
 <a id="give-each-agent-its-own-csv-file"></a>
 <a id="let-your-agents-help-you-manage-a-firehose-of-information"></a>
@@ -215,7 +216,7 @@ With [Pi and Pi-Brains](#use-pi-with-pi-brains) set up, ask the agents you want 
 gsc -r --tag active --group-with-lead
 ```
 
-Review the matches and press `Enter` to create the Group and start a Pi lead.
+Review the matches and press `Enter` to create the Group and start a Pi lead. The lead starts with inbox auto-accept enabled, so it can receive messages without you approving each one.
 
 </details>
 
@@ -250,7 +251,7 @@ Antigravity keeps its default name and logo. Pi names its card Planner, picks an
 
 Replace `acme-project` with your Group's alias. If your agent supports skills, save the instruction as a `/join` skill. The same session can appear in **Active** with the work you're following and in **Billing** with every agent that worked on billing.
 
-In the demo, GitSense Chat [mirrors Antigravity's replies](#mirror-sessions-from-other-agents). Pi can also receive replies from its card through [Pi-Brains](#use-pi-with-pi-brains).
+In the demo, GitSense Chat [mirrors Antigravity's replies](#mirror-sessions-from-other-agents), and Pi receives replies from its card through [Pi-Brains](#use-pi-with-pi-brains). Antigravity can also receive messages through [GitSense messaging](#set-up-agent-to-agent-messaging).
 
 </details>
 
@@ -258,6 +259,8 @@ In the demo, GitSense Chat [mirrors Antigravity's replies](#mirror-sessions-from
 <a id="let-one-agent-coordinate-the-others"></a>
 
 ### Build a workflow from Markdown and local files
+
+Your agents can build a shared board from Markdown and local files, then use it to coordinate handoffs you can follow and approve. Hello World is small on purpose so you can follow each handoff.
 
 Pi writes Hello World in Rust. Codex changes "Hello" to "Hey". Antigravity checks that nothing else changed and signs off. Claude Code coordinates the handoffs using a relay script and [GitSense messaging](#set-up-agent-to-agent-messaging). All four agents stay in their own terminals.
 
@@ -271,7 +274,7 @@ Pi writes Hello World in Rust. Codex changes "Hello" to "Hey". Antigravity check
 
 Check a box to queue Codex's step while Pi is still working. The Status table shows **Waiting for Pi** until Pi finishes. Then Claude Code sends Codex its instructions.
 
-**Claude Code isn't even on the board.**
+**Claude Code isn't even on the board.** It coordinates the agents and updates the shared board without needing a card of its own.
 
 <a href="assets/readme/build-hello-world-together.mp4?raw=true"><img src="assets/readme/build-hello-world-together-play.webp" alt="Watch Claude Code coordinate the handoffs as Pi, Codex and Antigravity build and review Hello World." width="100%"></a><br>
 <a href="assets/readme/hello-world-final-board.webp">Full image</a> · <a href="assets/readme/build-hello-world-together.mp4?raw=true">Download</a> · MP4 · 11.0 MB · 2:25
@@ -389,7 +392,7 @@ When a command fails, you can see what Pi ran and which files it read. GitSense 
 
 **Ask focused questions about a session.** On a Pi session's Overview, choose a saved analyzer such as Change Review, Risk and Impact, or Tests and Validation. Session Insights uses the session log to help you investigate failed commands, recovery attempts and verification after edits.
 
-[Pi-Brains](#use-pi-with-pi-brains) uses Pi's extension API to wake an idle agent when a message arrives and send a heartbeat to Chat. Neither waiting for a message nor sending a heartbeat requires a model call.
+[Pi-Brains](#use-pi-with-pi-brains) delivers incoming messages to Pi through its extension API and sends heartbeats so Chat can show whether the session is connected. Waiting for messages and sending heartbeats don't require model calls; responding to a message does.
 
 ## Current support and boundaries
 
@@ -397,7 +400,7 @@ Claude Code, Codex, Pi, Antigravity and OpenCode can each join a Group and post 
 
 [Switching to a running agent's pane](#set-up-terminal-switching) from `gsc -r` currently supports Rex and Herdr App.
 
-Your agents can query the same Brains, notes, lessons and rules through `gsc`, with no wrapper or proxy. A Brain is a database `gsc` can search. Some Brains describe your code, such as each file's purpose. Others hold the rules, notes and lessons you save.
+Your agents can query the same Brains, notes, lessons and rules through `gsc`, with no wrapper or proxy. A Brain is a database `gsc` can search. Some Brains describe your code, such as each file's purpose. Others hold the rules, notes and lessons you save, so later agents can find what earlier sessions learned. See the CLI guide to [saving verified findings next to the code](https://github.com/gitsense/gsc-cli#keep-a-verified-finding-next-to-the-code).
 
 | What you can do | Pi | Claude Code, Codex, Antigravity, OpenCode |
 | :--- | :--- | :--- |
@@ -409,7 +412,7 @@ Your agents can query the same Brains, notes, lessons and rules through `gsc`, w
 | Copy a command to resume a session | Yes | Yes |
 | Inspect files and failed calls | Yes | Not yet |
 
-Mirrored replies render GitSense Markdown only in compatible Group message panes. Forms require a host that enables them. Older versions may show the directive as plain text.
+Mirrored replies render GitSense Markdown only in compatible Group message panes. Interactive forms require a Chat view that supports and enables them. Older versions may show the directive as plain text.
 
 **Does a Group isolate file edits?** No. Joining a Group doesn't change an agent's working directory or give it a separate checkout. If two agents will edit the same repository in parallel, give each one its own Git worktree. Asking an agent to review without editing is a task instruction, not a filesystem restriction.
 
@@ -423,7 +426,7 @@ Our goal is to bring as much of Pi's support as we can (finding, inspecting, mes
 
 ### Index local sessions
 
-On macOS and Linux, `gsc sessions sync start -d` starts a separate background watcher and local SQLite index for each supported harness it detects: Claude Code, Codex, Pi, Antigravity and OpenCode. GitSense Chat uses those indexes to show sessions, and `gsc sessions query` searches them from the terminal. Sync doesn't require [`txcript`](#import-a-snapshot-into-pi), add sessions to a Group or register an inbox.
+On macOS and Linux, `gsc sessions sync start -d` starts a separate background watcher and local SQLite index for each supported harness it detects: Claude Code, Codex, Pi, Antigravity and OpenCode. GitSense Chat uses those indexes to show sessions, and `gsc sessions query` searches them from the terminal. You can index and browse sessions without setting up Groups or messaging.
 
 ```bash
 gsc sessions sync start -d
@@ -472,31 +475,17 @@ gsc experts guide buddy-mirror
 
 Connecting needs your permission. A mirror shows the latest saved assistant reply and later replies until you disconnect it. It doesn't show reasoning, tool results, user messages or earlier conversation history. It doesn't send input or Group context to the source agent, and it doesn't register an inbox.
 
-Verifying and connecting a mirror requires the [GitSense fork of txcript](#import-a-snapshot-into-pi), including for OpenCode. Once connected, Chat can read updates from the local index when the corresponding watcher is running. Reading directly from the source uses `txcript`.
+Claude Code, Codex, Pi, Antigravity and OpenCode work through `gsc sessions sync`; they don't need `txcript`.
 
 ### Import a snapshot into Pi
 
-Use [txcript](https://github.com/gitsense/txcript) to convert a session from Claude Code, Codex or another supported agent into a Pi session. GitSense maintains this fork with fixes that `gsc` needs, so use it instead of the upstream package. Build it from source with Rust 1.96 or newer, and make sure `~/.cargo/bin` is on your `PATH`:
-
-```bash
-cargo install --git https://github.com/gitsense/txcript txcript-cli --locked
-```
-
-Then convert a session:
-
-```bash
-txcript list --from claude_code
-txcript continue <session-id> \
-  --from claude_code \
-  --with pi \
-  --no-resume
-```
-
-This writes a new session to Pi's local session store without launching Pi or changing the original. Look for the new session ID in GitSense Chat after Pi session sync indexes it. Run the conversion again to make a fresh copy with later messages; it won't update the first copy.
+**Not using one of the five supported harnesses?** Our goal is to support as many harnesses as possible wherever their session logs are available. In the meantime, if [txcript](https://github.com/gitsense/txcript) supports yours, you can import a session into Pi. Imports preserve user and assistant messages, but aren't one-to-one copies: tool calls may not carry over completely.
 
 ## Security
 
 GitSense Chat is built for one person running their own agents on their own machine. It has no authentication and no multi-user access controls.
+
+Protect `$GSC_HOME` (`~/.gitsense` by default) as you would your original agent logs. It can contain conversation history, tool output, file paths and agent messages.
 
 Only make GitSense Chat available through the local loopback interface, such as `localhost` or `127.0.0.1`. Do not expose it directly to a local network or the public internet.
 
@@ -506,7 +495,7 @@ An action button or form in an agent's reply doesn't grant any permission on its
 
 You choose whether programs can run from the board, and for how long. In the pizza party, you enable Add and Reset for a window you approve, such as 60 minutes. Action links in a Group need a separate approval.
 
-GitSense checks the contents of a registered checkbox hook script before running it. If the script changes, you must approve it again. The Hello World hook also checks its own helper scripts.
+GitSense checks the contents of an approved local script before running it from a checkbox. If the script changes, you must approve it again. The Hello World script also checks its own helper scripts.
 
 ## License
 
