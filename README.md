@@ -53,14 +53,19 @@ You'll need Node.js, npm and Git. Run `gsc docs install` for the steps that matc
 
 ### Create your first Group
 
-**Start with sessions you already have—even ones from before you installed GitSense Chat.**
+**Start with sessions you already have, including ones from before you installed GitSense Chat.**
 
 ```bash
 gsc sessions sync start -d   # Skip if your agent already started it
+```
+
+Wait a few minutes for the first sync to index your sessions. Then open the session finder:
+
+```bash
 gsc -r
 ```
 
-Give the first sync a few minutes. Then:
+In the session finder:
 
 1. Find sessions you want to review together. Press `/` to search their titles.
 2. Select them with `Tab` and press `g`.
