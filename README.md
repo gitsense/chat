@@ -6,6 +6,10 @@ You spend time helping your agents understand your work. GitSense Chat lets them
 
 It's a local browser workspace for you and your terminal agents. Use it when you need it, whether your agents are still working or stopped weeks ago.
 
+Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your preferred terminal. GitSense Chat reads the sessions they already save on your machine. No proxy or wrapper required.
+
+**Stop using GitSense Chat and your agents keep working. Use it, and they get more ways to help you.**
+
 <p align="center"><strong>Three agents. Two terminals. One Group.</strong></p>
 
 <a href="assets/readme/hero-acme-aquarium.webp"><img src="assets/readme/hero-acme-aquarium.webp" alt="Claude Code and Codex in Rex and Pi in Herdr App tag themselves fish. One search brings them into the Acme Aquarium Group, where GitSense Chat shows their terminal replies as links, ticket choices and Pi's offer to review them." width="100%"></a>
@@ -19,10 +23,6 @@ It's a local browser workspace for you and your terminal agents. Use it when you
 </table>
 
 <p align="center"><strong>Claude Code shows you what changed. Codex asks for your input. Pi helps you decide.</strong></p>
-
-Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your preferred terminal. GitSense Chat reads the sessions they already save on your machine. No proxy or wrapper required.
-
-**Stop using GitSense Chat and your agents keep working. Use it, and they get more ways to help you.**
 
 ---
 
