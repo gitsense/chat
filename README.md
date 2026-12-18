@@ -2,13 +2,11 @@
 
 **Your agents need context, and so do you.**
 
-You spend time helping your agents understand your work. GitSense Chat lets them show you changes to review, tables to explore and choices to make. Your selections are saved as you make them, so another agent can review them without you repeating yourself.
+GitSense Chat gives your agents more ways to help you follow their work and decide what happens next.
 
-It's a local browser workspace for you and your terminal agents. Use it when you need it, whether your agents are still working or stopped weeks ago.
+It's a local browser workspace for Claude Code, Codex, Pi, Antigravity and OpenCode. Keep using your preferred terminal. GitSense Chat reads the sessions your agents already save on your machine. No proxy or wrapper required.
 
-Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your preferred terminal. GitSense Chat reads the sessions they already save on your machine. No proxy or wrapper required.
-
-**Stop using GitSense Chat and your agents keep working. Use it, and they get more ways to help you.**
+Use it when you need it, whether your agents are still working or stopped weeks ago. Stop using it and your agents keep working.
 
 <p align="center"><strong>Three agents. Two terminals. One Group.</strong></p>
 
