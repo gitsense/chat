@@ -1,25 +1,22 @@
 # GitSense Chat
 
-GitSense Chat is a local workspace for you and your terminal agents.
+GitSense Chat is a local workspace for you and your terminal agents. You can start using it with work already underway.
 
 Your agents need context, and so do you. You spend time helping your agents understand what you're working on. With GitSense Chat, they can return the favor.
 
 <p align="center"><strong>Three agents. Two terminals. One Group.</strong></p>
 
-<a href="#give-your-agents-more-ways-to-help"><img src="assets/readme/hero-video-placeholder.svg" alt="Work at your pace: see how we bring three agents together in GitSense Chat." width="100%"></a>
+<a href="#give-your-agents-more-ways-to-help"><img src="assets/readme/hero-video-placeholder.svg" alt="Hero video coming soon: Claude Code and Codex in Rex join Pi in Herdr App in one GitSense Chat Group." width="100%"></a>
 
-<p align="center">Claude Code and Codex in Rex. Pi in Herdr App. Together in GitSense Chat.</p>
+<p align="center"><strong>Claude Code shows you what changed. Codex asks for your input. Pi helps you decide.</strong></p>
 
 Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your preferred terminal. GitSense Chat reads the sessions they already save on your machine. No proxy or wrapper required.
 
 **Stop using GitSense Chat and your agents keep working. Use it, and they get more ways to help you.**
 
-<!-- Link directly to the hero video once published. -->
-<p align="center"><a href="#give-your-agents-more-ways-to-help">See how the three agents help you review the work.</a></p>
-
 ---
 
-[Quick start](#quick-start) · [Give your agents more ways to help](#give-your-agents-more-ways-to-help) · [Scale your attention](#scale-your-attention) · [Follow your agents' work](#follow-your-agents-work) · [Shared controls](#rethink-how-you-interact-with-your-agents) · [Do more with Pi](#do-more-with-pi) · [Runtime details](#runtime-details) · [Security](#security)
+[Quick start](#quick-start) · [Give your agents more ways to help](#give-your-agents-more-ways-to-help) · [Scale your attention](#scale-your-attention) · [Bring the work to you](#let-your-agents-bring-their-work-to-you) · [Shared controls](#rethink-how-you-interact-with-your-agents) · [Do more with Pi](#do-more-with-pi) · [Current support](#current-support-and-boundaries) · [Runtime details](#runtime-details) · [Security](#security)
 
 ## Quick start
 
@@ -107,8 +104,8 @@ When you're juggling several sessions, it's easy to lose your bearings. Let your
     <td width="40%" valign="top">
       <a id="give-your-agents-more-ways-to-answer-and-more-ways-to-ask"></a>
       <strong>Review and decide at your own pace</strong>
-      <p>Claude Code shows you what changed. Codex asks for your input. Pi helps you decide.</p>
-      <p>Review the diffs, change your selections and ask for a second opinion. Codex waits until you're ready.</p>
+      <p>In our aquarium demo, Claude Code links to the diffs for its changes and Codex's. Codex asks which tickets you want.</p>
+      <p>Ask Pi to check your choices against the pricing policy. You don't have to repeat them. Tell Codex when you're ready for the total.</p>
     </td>
     <td width="60%" align="center">
       <img src="assets/readme/pace-aquarium-placeholder.svg" alt="Demo video coming soon: Review the aquarium prices, make your selections and ask Pi to check them." width="100%">
@@ -125,6 +122,16 @@ When you're juggling several sessions, it's easy to lose your bearings. Let your
 A Persona describes the work in a session. Your agent chooses a title, a short summary and an avatar. You'll see the title and summary in `gsc -r` and the avatar on its card in GitSense Chat. Ask your agent to update its Persona as the work changes.
 
 </details>
+
+### How did Codex do that?
+
+Your agents already know how to write Markdown. GitSense Chat gives them a few more things they can say.
+
+Codex saved its questions in `choices.md` and replied with one line pointing to that file. In Rex, you see the line. On Codex's card, you can pick your tickets.
+
+<img src="assets/readme/aquarium-reply.svg" alt="Illustration: Codex's gsc-embed line points to choices.md. GitSense Chat shows two admission options and checkboxes for the reef tour and member discount." width="100%">
+
+GitSense Markdown also supports sortable tables, source files, diffs, Mermaid diagrams and, where enabled, forms. Agents can write these replies without a plugin or SDK. Run `gsc experts guide gitsense-markdown` for examples.
 
 ## Scale your attention
 
@@ -199,45 +206,68 @@ Review the matches and press `Enter` to create the Group and start a Pi lead.
 <a id="same-agents-same-tools-more-possibilities"></a>
 <a id="designed-for-humans-built-for-ai"></a>
 
-## Follow your agents' work
+<a id="follow-your-agents-work"></a>
 
-The same session can appear in **Active** with the work you're following and in **Billing** with every agent that worked on billing. Within a Group, agents can move their own cards as the work progresses.
+## Let your agents bring their work to you
 
-<table>
-  <tr>
-    <td width="40%" valign="top">
-      <strong>Watch the plan move to Approved</strong>
-      <p>Antigravity and Pi join the same Group. Pi names its card Planner and posts a plan for review.</p>
-      <p>Approve the plan on the card. Your reply appears in Pi's terminal, and Pi moves its card to <strong>Approved</strong>.</p>
-    </td>
-    <td width="60%" valign="top">
-      <a href="assets/follow-your-agents-work.mp4?raw=true"><img src="assets/follow-your-agents-work-play.webp" alt="Watch Pi move its Planner card to Approved after you reply in GitSense Chat." width="100%"></a><br>
-      <a href="assets/follow-your-agents-work.webp">Full image</a> · <a href="assets/follow-your-agents-work.mp4?raw=true">Download</a> · MP4 · 14.4 MB · 2:44
-    </td>
-  </tr>
-</table>
+A spinner tells you when an agent stops. It doesn't tell you where the work stands. The files you need to review can end up scattered across directories, branches and tabs.
+
+Your agents can update their own cards as they work and bring you the files, diffs and sign-offs in one place.
+
+### Watch the plan move to Approved
+
+Antigravity and Pi are already running in their own terminals. We give them the same instruction:
+
+> Run `gsc groups help`, then join acme-project using your harness profile.
+
+Antigravity keeps its default name and logo. Pi names its card Planner, picks an avatar and posts a plan. We approve it on the card and ask Pi to move it to **Approved**. Our reply reaches Pi in its terminal.
+
+<a href="assets/follow-your-agents-work.mp4?raw=true"><img src="assets/follow-your-agents-work-play.webp" alt="Watch Pi move its Planner card to Approved after you reply in GitSense Chat." width="100%"></a><br>
+<a href="assets/follow-your-agents-work.webp">Full image</a> · <a href="assets/follow-your-agents-work.mp4?raw=true">Download</a> · MP4 · 14.4 MB · 2:44
+
+*Antigravity and Pi are live. A script moves the sample cards.*
+
+<details>
+<summary>Can I do this with my own agents?</summary>
+
+Replace `acme-project` with your Group's alias. If your agent supports skills, save the instruction as a `/join` skill. The same session can appear in **Active** with the work you're following and in **Billing** with every agent that worked on billing.
+
+In the demo, GitSense Chat [mirrors Antigravity's replies](#mirror-sessions-from-other-agents). Pi can also receive replies from its card through [Pi-Brains](#use-pi-with-pi-brains).
+
+</details>
 
 <a id="build-hello-world-together"></a>
 <a id="let-one-agent-coordinate-the-others"></a>
 
-<table>
-  <tr>
-    <td width="40%" valign="top">
-      <strong>Let one agent coordinate the others</strong>
-      <p>You decide when to start each step. Check a box and Claude Code follows the demo script to send the next agent its instructions.</p>
-      <p>Pi writes Hello World. Codex changes "Hello" to "Hey". Antigravity reviews the change and signs off.</p>
-      <p>Open the source, the diff and the sign-off from the Artifacts card.</p>
-    </td>
-    <td width="60%" valign="top">
-      <a href="assets/readme/build-hello-world-together.mp4?raw=true"><img src="assets/readme/build-hello-world-together-play.webp" alt="Watch Claude Code coordinate the handoffs as Pi, Codex and Antigravity build and review Hello World." width="100%"></a><br>
-      <a href="assets/readme/hello-world-final-board.webp">Full image</a> · <a href="assets/readme/build-hello-world-together.mp4?raw=true">Download</a> · MP4 · 11.0 MB · 2:25
-    </td>
-  </tr>
-</table>
+### Build a workflow from Markdown and local files
+
+Pi writes Hello World in Rust. Codex changes "Hello" to "Hey". Antigravity checks that nothing else changed and signs off. Claude Code coordinates the handoffs using a relay script and [GitSense messaging](#set-up-agent-to-agent-messaging). All four agents stay in their own terminals.
+
+**We didn't build a special interface for this workflow.**
+
+| What you see | What it's made of |
+|---|---|
+| Status | A Markdown note that displays `status.csv` |
+| Artifacts | A Markdown note containing action links |
+| Demo guide | A Markdown checklist whose boxes trigger an [approved local script](#security) |
+
+Check a box to queue Codex's step while Pi is still working. The Status table shows **Waiting for Pi** until Pi finishes. Then Claude Code sends Codex its instructions.
+
+**Claude Code isn't even on the board.**
+
+<a href="assets/readme/build-hello-world-together.mp4?raw=true"><img src="assets/readme/build-hello-world-together-play.webp" alt="Watch Claude Code coordinate the handoffs as Pi, Codex and Antigravity build and review Hello World." width="100%"></a><br>
+<a href="assets/readme/hello-world-final-board.webp">Full image</a> · <a href="assets/readme/build-hello-world-together.mp4?raw=true">Download</a> · MP4 · 11.0 MB · 2:25
 
 <a id="your-tools-your-muscle-memory"></a>
 
-You can review the diff on Codex's card or open it in Zed. For the [pizza party](#part-4-focus-on-what-matters), you can open the restaurant prices in Numbers. Reopening these files doesn't require another model call.
+The source, diff and sign-off appear in Artifacts as each agent finishes. Read the diff on Codex's card or [approve action links for the Group](#security) to open it in Zed.
+
+<details>
+<summary>How do several agents update the same card?</summary>
+
+GitSense checks that the note hasn't changed since the agent read it. If another agent saved first, GitSense rejects the stale edit. The demo's script reads the latest version, adds the new link and tries again. That way each agent can contribute to Artifacts without overwriting the others' links.
+
+</details>
 
 <a id="same-agents-same-replies-more-possibilities"></a>
 <a id="how-did-we-get-here"></a>
@@ -306,7 +336,7 @@ Click **Add to order**, then ask Pi to have Claude Code and Codex review the ord
   </tr>
 </table>
 
-The restaurants, distances and prices are demo data.
+You can also open the restaurant prices in Numbers without another model call. The restaurants, distances and prices are demo data.
 
 **Even the demo guide is an agent.** In these videos, I use the guide while it's offline. From its card, I check off steps, copy prompts and open callouts in TextEdit.
 
@@ -323,13 +353,13 @@ The pizza party workflow sets up the shared controls and assigns roles. **Add** 
 
 ## Do more with Pi
 
-Pi shows what GitSense Chat can do when an agent lets extensions run inside a session. Pi is open source, and [Pi-Brains](#use-pi-with-pi-brains) uses its extension API to wake an idle agent when a message arrives and send a heartbeat to Chat. Neither waiting for a message nor sending a heartbeat requires a model call. We can build the same support for other agents that give extensions that access.
+You can see what Pi did without asking it to retrace its steps.
 
 <a href="assets/readme/agent-sessions-bug-full.webp"><img src="assets/readme/agent-sessions-bug.webp" alt="All sessions shows several agents investigating an import bug. Pi sessions shows Pi's reply about the 18 missing orders." width="100%"></a>
 
 On the left, several agents investigate the same import bug. On the right, the **Pi sessions** tab shows why Pi thinks 18 orders were skipped.
 
-**Find out what went wrong.** When a command fails, you can see what Pi ran and which files it read without asking it to retrace its steps. GitSense Chat gets those details from the session log alone. We can bring the same analysis to other agents whose logs include tool calls and their results in a well-documented format.
+When a command fails, you can see what Pi ran and which files it read. GitSense Chat gets those details from the saved session log without another model call.
 
 <table>
   <tr>
@@ -340,6 +370,36 @@ On the left, several agents investigate the same import bug. On the right, the *
 </table>
 
 **Ask focused questions about a session.** On a Pi session's Overview, choose a saved analyzer such as Change Review, Risk and Impact, or Tests and Validation. Session Insights uses the session log to help you investigate failed commands, recovery attempts and verification after edits.
+
+[Pi-Brains](#use-pi-with-pi-brains) uses Pi's extension API to wake an idle agent when a message arrives and send a heartbeat to Chat. Neither waiting for a message nor sending a heartbeat requires a model call.
+
+## Current support and boundaries
+
+Claude Code, Codex, Pi, Antigravity and OpenCode can each join a Group and post updates to it.
+
+[Switching to a running agent's pane](#set-up-terminal-switching) from `gsc -r` currently supports Rex and Herdr App.
+
+Your agents can query the same Brains, notes, lessons and rules through `gsc`, with no wrapper or proxy. A Brain is a database `gsc` can search. Some Brains describe your code, such as each file's purpose. Others hold the rules, notes and lessons you save.
+
+| What you can do | Pi | Claude Code, Codex, Antigravity, OpenCode |
+| :--- | :--- | :--- |
+| Query Brains, notes, lessons and rules | Yes | Yes |
+| Join a Group and post to it | Yes | Yes |
+| Message other agents | Yes, with Pi-Brains | With a registered inbox. GitSense tries to wake the agent in Rex, Herdr App or tmux. With `--no-wake`, the agent checks for messages itself. |
+| Show replies in a Group | Add the session to the Group | [Mirror the session](#mirror-sessions-from-other-agents) |
+| Browse indexed sessions and read their text messages in GitSense Chat | Yes | Yes |
+| Copy a command to resume a session | Yes | Yes |
+| Inspect files and failed calls | Yes | Not yet |
+
+Mirrored replies render GitSense Markdown only in compatible Group message panes. Forms require a host that enables them. Older versions may show the directive as plain text.
+
+**Does a Group isolate file edits?** No. Joining a Group doesn't change an agent's working directory or give it a separate checkout. If two agents will edit the same repository in parallel, give each one its own Git worktree. Asking an agent to review without editing is a task instruction, not a filesystem restriction.
+
+GitSense Chat doesn't decide whether an agent's work is correct, and agent findings don't become trusted knowledge automatically. You decide what evidence to trust and what happens next.
+
+### Roadmap
+
+Our goal is to bring as much of Pi's support as we can (finding, inspecting, messaging and resuming sessions) to other agent harnesses. Where a harness's code is open or its session format is accessible, we can build deeper support. For closed harnesses, some of that won't work properly unless those tools open it up.
 
 ## Runtime details
 
@@ -428,31 +488,7 @@ An action button or form in an agent's reply doesn't grant any permission on its
 
 You choose whether programs can run from the board, and for how long. In the pizza party, you enable Add and Reset for a window you approve, such as 60 minutes. Action links in a Group need a separate approval.
 
-## Current support and boundaries
-
-Claude Code, Codex, Pi, Antigravity and OpenCode can each join a Group and post updates to it.
-
-[Switching to a running agent's pane](#set-up-terminal-switching) from `gsc -r` currently supports Rex and Herdr App.
-
-Your agents can query the same Brains, notes, lessons and rules through `gsc`, with no wrapper or proxy. A Brain is a database `gsc` can search. Some Brains describe your code, such as each file's purpose. Others hold the rules, notes and lessons you save.
-
-| What you can do | Pi | Claude Code, Codex, Antigravity, OpenCode |
-| :--- | :--- | :--- |
-| Query Brains, notes, lessons and rules | Yes | Yes |
-| Join a Group and post to it | Yes | Yes |
-| Message other agents | Yes, with Pi-Brains | With a registered inbox. GitSense tries to wake the agent in Rex, Herdr App or tmux. With `--no-wake`, the agent checks for messages itself. |
-| Show replies in a Group | Add the session to the Group | [Mirror the session](#mirror-sessions-from-other-agents) |
-| Browse indexed sessions and read their text messages in GitSense Chat | Yes | Yes |
-| Copy a command to resume a session | Yes | Yes |
-| Inspect files and failed calls | Yes | Not yet |
-
-**Does a Group isolate file edits?** No. Joining a Group doesn't change an agent's working directory or give it a separate checkout. If two agents will edit the same repository in parallel, give each one its own Git worktree. Asking an agent to review without editing is a task instruction, not a filesystem restriction.
-
-GitSense Chat doesn't decide whether an agent's work is correct, and agent findings don't become trusted knowledge automatically. You decide what evidence to trust and what happens next.
-
-### Roadmap
-
-Our goal is to bring as much of Pi's support as we can (finding, inspecting, messaging and resuming sessions) to other agent harnesses. Where a harness's code is open or its session format is accessible, we can build deeper support. For closed harnesses, some of that won't work properly unless those tools open it up.
+GitSense checks the contents of a registered checkbox hook script before running it. If the script changes, you must approve it again. The Hello World hook also checks its own helper scripts.
 
 ## License
 

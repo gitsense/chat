@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 324" role="img" aria-labelledby="title desc">
+  <title id="title">One Codex reply in Rex and GitSense Chat</title>
+  <desc id="desc">Illustration with a shortened demo path. The terminal wraps one gsc-embed directive. The card shows admission choices and checkboxes for a reef tour and member discount.</desc>
+  <rect width="1040" height="324" rx="16" fill="#101a2b"/>
+  <rect x="531" y="14" width="495" height="296" rx="11" fill="#f3f7fc"/>
+  <g font-family="system-ui, sans-serif" font-size="20">
+    <g font-size="16" font-weight="700" letter-spacing="1.6">
+      <text x="28" y="48" fill="#75e2c8">CODEX IN REX</text>
+      <text x="559" y="48" fill="#096656">CODEX IN GITSENSE CHAT</text>
+    </g>
+    <g font-family="monospace" font-size="19" fill="#e2ecff">
+      <text x="28" y="107" fill="#75e2c8">:::gsc-embed {"src":</text>
+      <text x="28" y="136">"/--/share/aquarium-hero-…/choices.md",</text>
+      <text x="28" y="165">"type":"text/markdown","mode":"notes",</text>
+      <text x="28" y="194">"cache":false}:::</text>
+    </g>
+    <text x="28" y="279" font-size="16" fill="#b9cbe2">Illustration · One line, wrapped. Path shortened.</text>
+    <g fill="#162740">
+      <text x="559" y="87" font-weight="700">Which tickets would you like?</text>
+      <text x="594" y="121">Two adults · $40</text>
+      <text x="594" y="154">Family pass · $52</text>
+      <text x="559" y="200" font-weight="700">What should I include?</text>
+      <text x="594" y="236">Reef tour · +$8</text>
+      <text x="594" y="270">Member discount · −$5</text>
+    </g>
+    <g stroke="#395975" stroke-width="2" fill="white">
+      <circle cx="570" cy="114" r="10"/><circle cx="570" cy="147" r="10"/>
+      <rect x="560" y="219" width="20" height="20" rx="4"/><rect x="560" y="253" width="20" height="20" rx="4"/>
+    </g>
+  </g>
+</svg>
