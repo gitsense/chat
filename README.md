@@ -2,9 +2,9 @@
 
 **Your agents need context, and so do you.**
 
-You spend time helping your agents get up to speed. Now they can return the favor.
+You spend time helping your agents understand your work. GitSense Chat gives them more ways to help you understand it too: bring related work together, put the files that matter in front of you, and help you review changes and make decisions.
 
-GitSense Chat is a local workspace for you and your terminal agents. Use it when you need it, whether your agents are still working or stopped weeks ago.
+It's a local workspace for you and your terminal agents. Use it when you need it, whether your agents are still working or stopped weeks ago.
 
 <p align="center"><strong>Three agents. Two terminals. One Group.</strong></p>
 
@@ -156,7 +156,7 @@ Ask your agent to run `gsc experts guide gitsense-markdown` to see what's availa
 
 **Neither you nor your agents have to read everything.**
 
-You could always give 12 agents one spreadsheet each. The hard part was keeping track of what each one knew and figuring out which sheets you needed to see. In GitSense Chat, each agent reasons about its own sheet and keeps a summary of what it knows. A lead reads the summaries and puts the sheets that matter to your decision on your screen. The rest are a click away.
+You could always give 12 agents one spreadsheet each to spread context across each of them. The hard part was keeping track of what each one knew and figuring out which sheets you needed to see. In GitSense Chat, each agent reasons about its own sheet and keeps a summary of what it knows. A lead reads the summaries and puts the sheets that matter to your decision on your screen. The rest are a click away.
 
 <a id="give-each-agent-its-own-csv-file"></a>
 <a id="let-your-agents-help-you-manage-a-firehose-of-information"></a>
