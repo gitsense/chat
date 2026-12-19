@@ -89,15 +89,41 @@ For search and resume commands, see the [CLI session finder guide](https://githu
 
 Keep working with your agents in your favorite terminals. The more work you give them, the more you'll need to review.
 
-GitSense Chat reads your agents' saved sessions and displays their replies as cards that update as they work.
+GitSense Chat reads and indexes your agents' saved sessions. You see their replies on cards that update as they work. Your agents can read each other's saved replies, even after a session has stopped.
 
-Bring related sessions together in a Group so you can follow their progress without switching tabs. The same session can belong to several Groups. An agent working on billing, for example, could appear in both **Billing** and **Release review**.
+Bring related sessions together in a Group so you can follow their progress without switching tabs. The same session can belong to several Groups.
 
-One of your agents can take the lead, summarize what the others have reported and help you see what needs your attention.
+You can refer to agents by their number in the Group, their Persona title or the section they're in. Ask your lead, "What did the agents in **Ready for review** find?" It can read their replies and summarize what needs your attention.
 
 Today, you can [start a Group with a Pi lead](#do-more-with-gitsense-chat). We also want your lead to be able to [brief a colleague's lead](#your-colleagues-need-context-too).
 
 <a href="assets/readme/groups-and-leads.webp"><img src="assets/readme/groups-and-leads.webp" alt="A developer switches terminal tabs to check on Claude Code. In a Group, they can see that the tests passed and the lead is waiting on Pi's security review. Planned: the developer reviews a Group snapshot before sharing it with a colleague's lead." width="100%"></a>
+
+<details>
+<summary>How does one agent read another agent's reply?</summary>
+
+If you ask your lead to compare **Agent #2** and **Agent #4**, it can look up those numbers in the Group. If you ask about **Ready for review**, it can check which agents are in that section.
+
+```bash
+gsc groups show <group-id> --format json
+```
+
+With a native session ID, an agent can read the latest saved text reply:
+
+```bash
+gsc sessions messages <session-id> --role assistant --last 1
+```
+
+To review the whole Group, your lead can read the latest recorded reply from each Pi member and fetch the latest replies from mirrored agents using their card IDs:
+
+```bash
+gsc groups messages <group-id> --roles assistant --last 1 --format json
+gsc buddy mirror project --session-ids <card-id>,<card-id>
+```
+
+The other agents don't need to run or repeat themselves. Your lead uses tokens to review their replies. For the full instructions, ask your agent to run `gsc experts guide group-collaboration`.
+
+</details>
 
 You don't have to write code to see how GitSense Chat can help. Start with the guide we use to present this demo.
 
