@@ -87,7 +87,7 @@ For search and resume commands, see the [CLI session finder guide](https://githu
 
 ## How GitSense Chat works
 
-Keep working with your agents in your favorite terminals. The more work you give them, the more you'll need to review.
+**Keep working with your agents in your favorite terminals.** The more work you give them, the more you'll need to review.
 
 GitSense Chat reads and indexes your agents' saved sessions. You see their replies on cards that update as they work. Your agents can read each other's saved replies, even after a session has stopped.
 
@@ -528,7 +528,7 @@ We also want you to be able to message an idle agent from its card and have it r
 
 Your lead could help you decide whether to share a snapshot of your current Group or put together a new Group for a colleague.
 
-Before sharing, you'd see the replies and files the snapshot would include. If an agent used `gsc-embed` to show a spreadsheet, for example, you could review the file and decide whether to include it.
+Before sharing, you'd see the replies and files the snapshot would include. If an agent used the `gsc-embed` Markdown directive to show a spreadsheet, for example, you could review the file and decide whether to include it.
 
 Your colleague's lead could compare the snapshot you approved with the work in their own Group. If your team changed an API, their lead could point out which parts of their integration might need to change.
 
