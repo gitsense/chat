@@ -424,13 +424,15 @@ Saved notes and checkpoints can also carry findings, decisions and next steps in
 
 ## Do more with Pi
 
-You can see what Pi did without asking it to retrace its steps.
+Pi is open source, and its extension API let us build [Pi-Brains](https://github.com/gitsense/pi-brains). With Pi-Brains, you can message Pi directly from its card in GitSense Chat.
+
+You don't need the extension to see what Pi did. GitSense Chat reads Pi's saved session log, so you can review its work without asking it to retrace its steps.
 
 <a href="assets/readme/agent-sessions-bug-full.webp"><img src="assets/readme/agent-sessions-bug.webp" alt="All sessions shows several agents investigating an import bug. Pi sessions shows Pi's reply about the 18 missing orders." width="100%"></a>
 
 On the left, several agents investigate the same import bug. On the right, the **Pi sessions** tab shows why Pi thinks 18 orders were skipped.
 
-When a command fails, you can see what Pi ran and which files it read. GitSense Chat gets those details from the saved session log without another model call.
+When a command fails, you can see what Pi ran and which files it read without another model call.
 
 <table>
   <tr>
@@ -443,6 +445,12 @@ When a command fails, you can see what Pi ran and which files it read. GitSense 
 **Ask focused questions about a session.** On a Pi session's Overview, choose a saved analyzer such as Change Review, Risk and Impact, or Tests and Validation. Session Insights uses the session log to help you investigate failed commands, recovery attempts and verification after edits.
 
 [Pi-Brains](#use-pi-with-pi-brains) delivers incoming messages to Pi through its extension API and sends heartbeats so Chat can show whether the session is connected. Waiting for messages and sending heartbeats don't require model calls; responding to a message does.
+
+### What about your other agents?
+
+`gsc sessions sync` translates session data from Claude Code, Codex, Antigravity and OpenCode into a format compatible with Pi's session logs. Some details don't carry over, so the original session is still the source of truth.
+
+That common format gives us a starting point for bringing [Pi's session analysis to other agents](#roadmap).
 
 ## Current support and boundaries
 
@@ -470,7 +478,9 @@ GitSense Chat doesn't decide whether an agent's work is correct, and agent findi
 
 ### Roadmap
 
-Our goal is to bring as much of Pi's support as we can (finding, inspecting, messaging and resuming sessions) to other agent harnesses. Where a harness's code is open or its session format is accessible, we can build deeper support. For closed harnesses, some of that won't work properly unless those tools open it up.
+Where we understand how an agent records its sessions, we want you to be able to ask the same questions you can ask about Pi's work: Which command failed? What did the agent change afterward? Did it rerun the tests?
+
+We also want you to be able to message an idle agent from its card and have it respond in its terminal. Even when we can't reliably wake an agent, we still want you to be able to analyze its saved log and understand what happened without reading through a wall of tool calls.
 
 ## Runtime details
 
