@@ -87,6 +87,14 @@ For search and resume commands, see the [CLI session finder guide](https://githu
 
 ## How GitSense Chat works
 
+Keep working with your agents in your favorite terminals. The more work you give them, the more you'll need to review.
+
+A Group lets you follow their work in one place. A lead is one of your agents. It can summarize the others' findings, coordinate their work and help you see what needs your attention.
+
+Today, you can [start a Group with a Pi lead](#do-more-with-gitsense-chat). We also want your lead to be able to [brief a colleague's lead](#your-colleagues-need-context-too).
+
+<a href="assets/readme/groups-and-leads.webp"><img src="assets/readme/groups-and-leads.webp" alt="A developer switches terminal tabs to check on Claude Code. In a Group, they can see that the tests passed and the lead is waiting on Pi's security review. Planned: the developer reviews a Group snapshot before sharing it with a colleague's lead." width="100%"></a>
+
 You don't have to write code to see how GitSense Chat can help. Start with the guide we use to present this demo.
 
 ### Meet the demo guide
@@ -476,11 +484,25 @@ Mirrored replies render GitSense Markdown only in compatible Group message panes
 
 GitSense Chat doesn't decide whether an agent's work is correct, and agent findings don't become trusted knowledge automatically. You decide what evidence to trust and what happens next.
 
-### Roadmap
+## Roadmap
+
+### Bring Pi's session analysis to other agents
 
 Where we understand how an agent records its sessions, we want you to be able to ask the same questions you can ask about Pi's work: Which command failed? What did the agent change afterward? Did it rerun the tests?
 
 We also want you to be able to message an idle agent from its card and have it respond in its terminal. Even when we can't reliably wake an agent, we still want you to be able to analyze its saved log and understand what happened without reading through a wall of tool calls.
+
+### Your colleagues need context, too
+
+**A Group is how you manage your agents while you work. When you're ready, we want it to be how you share your work with your colleagues.**
+
+Your lead could help you decide whether to share a snapshot of your current Group or put together a new Group for a colleague.
+
+Before sharing, you'd see the replies and files the snapshot would include. If an agent used `gsc-embed` to show a spreadsheet, for example, you could review the file and decide whether to include it.
+
+Your colleague's lead could compare the snapshot you approved with the work in their own Group. If your team changed an API, their lead could point out which parts of their integration might need to change.
+
+Neither of you would need access to the other's GitSense Chat instance.
 
 ## Runtime details
 
@@ -560,7 +582,7 @@ Claude Code, Codex, Pi, Antigravity and OpenCode work through `gsc sessions sync
 
 ## Security
 
-GitSense Chat is built for one person running their own agents on their own machine. It has no authentication and no multi-user access controls.
+The current release of GitSense Chat is designed for one person running their own agents on their own machine. It has no authentication or multi-user access controls. See our [plans for team sharing](#your-colleagues-need-context-too).
 
 Protect `$GSC_HOME` (`~/.gitsense` by default) as you would your original agent logs. It can contain conversation history, tool output, file paths and agent messages.
 
