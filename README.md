@@ -340,9 +340,17 @@ In the demo, GitSense Chat [mirrors Antigravity's replies](#mirror-sessions-from
 <a id="build-hello-world-together"></a>
 <a id="let-one-agent-coordinate-the-others"></a>
 
-### Build a workflow from Markdown and local files
+<a id="build-a-workflow-from-markdown-and-local-files"></a>
 
-Your agents can build a shared board from Markdown and local files, then use it to coordinate handoffs you can follow and approve. Hello World is small on purpose so you can follow each handoff.
+### Work with your agents on a plan you can follow together
+
+You and your agents can agree on a plan, including where you want to be involved. GitSense Chat gives you a place to track that plan together.
+
+Your agents can update their progress, bring you the files you need to review and wait for you at agreed checkpoints. You decide when to continue.
+
+<a href="assets/readme/hello-world-handoffs.webp"><img src="assets/readme/hello-world-handoffs.webp" alt="Four agents. Only three are on the board. Claude Code coordinates Pi, Codex and Antigravity from its terminal. The developer leaves for lunch knowing the diff will be on the board when they return. The review waits until they request it." width="100%"></a>
+
+In this demo, the agents use Markdown and local files to build a shared board. We chose Hello World so you can follow each handoff.
 
 Pi writes Hello World in Rust. Codex changes "Hello" to "Hey". Antigravity checks that nothing else changed and signs off. Claude Code coordinates the handoffs using a relay script and [GitSense messaging](#set-up-agent-to-agent-messaging). All four agents stay in their own terminals.
 
