@@ -89,7 +89,11 @@ For search and resume commands, see the [CLI session finder guide](https://githu
 
 Keep working with your agents in your favorite terminals. The more work you give them, the more you'll need to review.
 
-A Group lets you follow their work in one place. A lead is one of your agents. It can summarize the others' findings, coordinate their work and help you see what needs your attention.
+GitSense Chat reads your agents' saved sessions and displays their replies as cards that update as they work.
+
+Bring related sessions together in a Group so you can follow their progress without switching tabs. The same session can belong to several Groups. An agent working on billing, for example, could appear in both **Billing** and **Release review**.
+
+One of your agents can take the lead, summarize what the others have reported and help you see what needs your attention.
 
 Today, you can [start a Group with a Pi lead](#do-more-with-gitsense-chat). We also want your lead to be able to [brief a colleague's lead](#your-colleagues-need-context-too).
 
