@@ -8,23 +8,19 @@ It's a local browser workspace for Claude Code, Codex, Pi, Antigravity and OpenC
 
 Use it when you need it, whether your agents are still working or stopped weeks ago. Stop using it and your agents keep working.
 
-<p align="center"><strong>Three agents. Two terminals. One Group.</strong></p>
+<h3 align="center">Give your agents more ways to help you</h3>
 
-<a href="assets/readme/hero-acme-aquarium.webp"><img src="assets/readme/hero-acme-aquarium.webp" alt="Claude Code and Codex in Rex and Pi in Herdr App tag themselves fish. One search brings them into the Acme Aquarium Group, where GitSense Chat shows their terminal replies as links, ticket choices and Pi's offer to review them." width="100%"></a>
+<p align="center">We asked six agents across two terminals to tag themselves <code>weather</code>, then ran one command to bring them together.</p>
 
-<table>
-  <tr>
-    <td width="33%"><img src="assets/readme/hero-group-placeholder.svg" alt="1. Acme Aquarium Group form screenshot coming soon." width="100%"></td>
-    <td width="33%"><img src="assets/readme/hero-terminals-placeholder.svg" alt="2. Rex and Herdr App terminal replies screenshot coming soon." width="100%"></td>
-    <td width="33%"><img src="assets/readme/hero-chat-placeholder.svg" alt="3. GitSense Chat Group screenshot coming soon." width="100%"></td>
-  </tr>
-</table>
+<p align="center"><code>gsc -r --tag weather --group</code></p>
 
-<p align="center"><strong>Claude Code shows you what changed. Codex asks for your input. Pi helps you decide.</strong></p>
+<img src="assets/readme/hero-daily-lead-placeholder.svg" alt="Demo coming soon: Six agents in Rex and Herdr App switch from showing the weather to helping you plan your day in GitSense Chat." width="100%">
+
+<p align="center">You can start with just <code>gsc -r</code> and <a href="#create-your-first-group">choose which agents to bring together</a>.</p>
 
 ---
 
-<p align="center"><a href="#quick-start">Quick start</a> · <a href="#give-your-agents-more-ways-to-help">See it in action</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">How it works</a> · <a href="#security">Security</a></p>
+<p align="center"><a href="#quick-start">Quick start</a> · <a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
 
 ## Quick start
 
@@ -84,11 +80,12 @@ For search and resume commands, see the [CLI session finder guide](https://githu
 
 </details>
 
-[How it works](#runtime-details) · [Current support](#current-support-and-boundaries)
+[Runtime details](#runtime-details) · [Current support](#current-support-and-boundaries)
 
 <a id="work-at-your-pace"></a>
+<a id="give-your-agents-more-ways-to-help"></a>
 
-## Give your agents more ways to help
+## How GitSense Chat works
 
 You don't have to write code to see how GitSense Chat can help. Start with the guide we use to present this demo.
 
@@ -107,6 +104,20 @@ You can use the same approach to keep supporting documents a click away during a
 Claude Code and Codex work in Rex; Pi works in Herdr App. GitSense Chat reads their saved session logs rather than terminal output. Your agents stay in their own terminals.
 
 After they finish, we ask each agent to update its Persona and add the tag `fish`. Their titles describe their work, and one search finds all three sessions for the **Acme Aquarium** Group.
+
+<p align="center"><strong>Three agents. Two terminals. One Group.</strong></p>
+
+<a href="assets/readme/hero-acme-aquarium.webp"><img src="assets/readme/hero-acme-aquarium.webp" alt="Claude Code and Codex in Rex and Pi in Herdr App tag themselves fish. One search brings them into the Acme Aquarium Group, where GitSense Chat shows their terminal replies as links, ticket choices and Pi's offer to review them." width="100%"></a>
+
+<table>
+  <tr>
+    <td width="33%"><img src="assets/readme/hero-group-placeholder.svg" alt="1. Acme Aquarium Group form screenshot coming soon." width="100%"></td>
+    <td width="33%"><img src="assets/readme/hero-terminals-placeholder.svg" alt="2. Rex and Herdr App terminal replies screenshot coming soon." width="100%"></td>
+    <td width="33%"><img src="assets/readme/hero-chat-placeholder.svg" alt="3. GitSense Chat Group screenshot coming soon." width="100%"></td>
+  </tr>
+</table>
+
+<p align="center"><strong>Claude Code shows you what changed. Codex asks for your input. Pi helps you decide.</strong></p>
 
 <img src="assets/readme/pace-setup-placeholder.svg" alt="Part 1 recording coming soon: Tell the demo guide we are ready, use its checklist after stopping the Pi session, then bring the aquarium agents into one Group." width="100%">
 

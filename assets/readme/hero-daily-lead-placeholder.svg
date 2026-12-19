@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 456" role="img" aria-labelledby="title desc">
+  <title id="title">Every card here is an agent.</title>
+  <desc id="desc">Demo coming soon. Six agents running in Rex and Herdr App switch from weather reports to helping you plan your day.</desc>
+  <rect width="1080" height="456" rx="20" fill="#101a2b"/>
+  <g font-family="system-ui, sans-serif">
+    <g text-anchor="middle">
+      <text x="540" y="43" font-size="16" letter-spacing="2" font-weight="600" fill="#75e2c8">DEMO COMING SOON</text>
+      <text x="540" y="97" font-size="42" font-weight="700" fill="#f5f8fc">Every card here is an agent.</text>
+      <text x="540" y="137" font-size="23" fill="#c1d1e5">Watch the same agents go from showing the weather to helping you plan your day.</text>
+    </g>
+    <g fill="#0b1220" stroke="#39516e" stroke-width="2">
+      <rect x="40" y="180" width="330" height="104" rx="12"/>
+      <rect x="40" y="300" width="330" height="104" rx="12"/>
+    </g>
+    <g font-size="20" font-weight="600" fill="#f5f8fc">
+      <text x="64" y="218">Rex</text>
+      <text x="64" y="338">Herdr App</text>
+    </g>
+    <path d="M65 240l10 8-10 8m16 0h12m-28 104 10 8-10 8m16 0h12" fill="none" stroke="#75e2c8" stroke-width="3" stroke-linecap="round"/>
+    <path d="M110 249h133m-133 120h185M370 232h26q12 0 12 12v96q0 12-12 12h-26m38-60h38" fill="none" stroke="#536f8e" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="408" cy="292" r="6" fill="#75e2c8"/>
+    <rect x="446" y="180" width="594" height="224" rx="12" fill="#e9eff6"/>
+    <g fill="#fff">
+      <rect x="458" y="192" width="280" height="60" rx="8" fill="#b3f1e1"/>
+      <rect x="748" y="192" width="280" height="60" rx="8"/>
+      <rect x="458" y="262" width="280" height="60" rx="8"/>
+      <rect x="748" y="262" width="280" height="60" rx="8"/>
+      <rect x="458" y="332" width="280" height="60" rx="8"/>
+      <rect x="748" y="332" width="280" height="60" rx="8"/>
+    </g>
+    <g fill="#182d43" font-size="21" font-weight="600" text-anchor="middle">
+      <text x="598" y="230">Daily lead</text><text x="888" y="230">Weather</text>
+      <text x="598" y="300">Next meeting</text><text x="888" y="300">Commute</text>
+      <text x="598" y="370">Reminders</text><text x="888" y="370">Today's tasks</text>
+    </g>
+  </g>
+</svg>
