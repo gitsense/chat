@@ -124,11 +124,7 @@ The other agents don't need to run or repeat themselves. Your lead uses tokens t
 
 ### Meet the demo guide
 
-A presentation can mean keeping track of steps, prompts and documents while an audience waits. Our guide starts with a welcome message. We tell it, "We are ready," and it replaces that message with the demo checklist.
-
-Then we stop the Pi session. The checklist stays usable: check off steps, copy prompts and open callouts without another model call. Resume the agent when you need to ask a question.
-
-You can use the same approach to keep supporting documents a click away during a presentation.
+A simple way to understand how GitSense Chat works is to meet the guide we use to present our demos. It's an agent, too.
 
 <a id="bring-them-together"></a>
 
