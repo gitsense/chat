@@ -10,6 +10,8 @@ Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your own terminal
 
 **No proxy or wrapper required.**
 
+---
+
 <a id="weather-demo"></a>
 <h3 align="center">Four agents. Two terminals. One place.</h3>
 
@@ -104,7 +106,7 @@ Select **Click to see how we work together** on Pi's card. Pi gives you two choi
 1. **Ask Codex to switch Antigravity to Tokyo.** Pi passes your request to Codex, who asks Antigravity to switch cities. Antigravity's card changes from London to Tokyo, and Pi confirms the change.
 2. **Ask Claude Code for 7 days of weather in Paris.** Claude Code replaces the current temperature with a sortable table and sends Pi the week's high and low.
 
-After both requests, we quit Pi. Its last reply stays on the card. With [Group actions approved](#security), we can still open the demo code or ask Claude Code to show today's weather. That link sends the request directly to Claude Code, which uses a model call to answer. Pi stays offline.
+After both requests, we quit Pi. Its last reply stays on the card. With [Group actions approved](#security), we can still review a diff in Zed and open the demo notes in TextEdit without another model call. The weather link sends a request directly to Claude Code, which uses a model call to show today's weather. Pi stays offline.
 
 </details>
 
