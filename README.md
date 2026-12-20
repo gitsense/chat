@@ -217,9 +217,7 @@ Press `D` to save the filter as a live dashboard in GitSense Chat. A dashboard f
 
 **Your agents have limited context. You have limited attention.**
 
-One of our spreadsheets contains 7,103 rows. Only one agent needs to work through it. The others can ask that agent for what they need.
-
-But when 12 agents each know something different, how do you know which ones need your attention?
+One of our spreadsheets contains 7,103 rows. Only one agent needs to work through it. The others can ask that agent for what they need. But when 12 agents each know something different, how do you know which ones need your attention?
 
 <a id="give-each-agent-its-own-csv-file"></a>
 <a id="let-your-agents-help-you-manage-a-firehose-of-information"></a>
