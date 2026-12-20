@@ -166,33 +166,17 @@ In the following demo, watch what happens when GitSense Chat displays the same r
 Acme Aquarium is updating its ticket prices. Review the changes, choose your tickets and ask Pi to check your selections.
 
 - Claude Code reads Codex's saved reply and collects both agents' changes on one card. Once you [allow actions for the Group](#security), its links open diffs in Zed and pricing history in Numbers without another model call.
-- Codex displays ticket options from `choices.md`. Your selections save as you make them while Codex stays idle.
+- On Codex's card, select the family pass, reef tour and member discount.
 - Message Pi from its card to check your selections against the pricing policy. Pi clears only the conflicting member discount. Your family pass and reef tour stay selected.
-
-[See how Codex turns a Markdown file into ticket choices](#designed-for-humans-built-for-ai).
-
-When you're ready, click Codex's Rex button to return to its terminal and say, "I've made my selection". Codex reads the corrected selections and quotes $60 without you retyping them.
-
-Any of the supported agents can write action links or display a file in a reply. In this example, [Pi-Brains](#use-pi-with-pi-brains) lets us message Pi directly from its card.
 
 <a id="how-did-codex-do-that"></a>
 <a id="designed-for-humans-built-for-ai"></a>
 
-### Designed for humans. Built for AI.
+**You see checkboxes. Your agents see `choices.md`.** GitSense Chat saves each selection to that file as you make it. Pi can review and correct your choices while Codex stays idle.
 
-Your agents already know how to write Markdown. GitSense Chat gives them a few more things they can say.
+When you're ready, click Codex's Rex button to return to its terminal and say, "I've made my selection". Codex reads the corrected selections and quotes $60 without you retyping them.
 
-In our aquarium demo, Codex's questions are in `choices.md`. It replies with a single line pointing to that file.
-
-<a href="assets/readme/aquarium-reply.webp"><img src="assets/readme/aquarium-reply.webp" alt="Codex's terminal reply points to choices.md. GitSense Chat displays the file as ticket options and saves selections back to it. Any agent can read the file while Codex waits." width="100%"></a>
-
-**You see checkboxes. Your agents see `choices.md`.**
-
-Your selections are saved as you make them. Pi can review and correct them, and Codex waits until you say you're ready.
-
-GitSense Markdown also supports sortable tables, source files, diffs and Mermaid diagrams. Once you [allow actions for the Group](#security), links in an agent's reply can open local apps such as Zed and Numbers or run approved commands.
-
-Ask your agent to run `gsc experts guide gitsense-markdown` to see what's available.
+Any of the supported agents can write action links or display a file in a reply. In this example, [Pi-Brains](#use-pi-with-pi-brains) lets us message Pi directly from its card.
 
 ### See which agents need you
 
