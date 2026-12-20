@@ -13,11 +13,11 @@ Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your own terminal
 ---
 
 <a id="weather-demo"></a>
-<h3 align="center">Four agents. Two terminal apps. One workspace.</h3>
+<h3 align="center">Six agents. Four selected. Two terminal apps. One workspace.</h3>
 
 <p align="center">Watch your agents work together, then see what happens when we turn one off.</p>
 
-<img src="assets/readme/hero-metrics-play.webp" alt="Looks like a dashboard? Each card in this demo shows an agent running in Herdr App or Rex. Pi leads Claude Code, Codex and Antigravity." width="100%">
+<img src="assets/readme/hero-metrics-play.webp" alt="Four of six agents are selected. The Group lead runs in Pi alongside weather cards for Tokyo, London and New York. The terminals are Herdr App and Rex." width="100%">
 
 <p align="center">Stop using GitSense Chat and your agents keep working. Use it to give your agents more ways to help you.</p>
 
@@ -99,14 +99,18 @@ In GitSense Chat, each agent in a Group has its own card. You can organize those
 <details>
 <summary>How did the weather demo work?</summary>
 
-In the [weather demo](#weather-demo), Pi and Antigravity are running in Herdr App. Claude Code and Codex are running in Rex. All four agents tagged their sessions `weather`, so we could bring them together in one Group with `gsc -r --tag weather --group`.
+In the [weather demo](#weather-demo), six agents run in Herdr App and Rex. They all tagged their sessions `weather`, so we could bring them together in one Group with `gsc -r --tag weather --group`.
 
-Select **Click to see how we work together** on Pi's card. Pi gives you two choices:
+We start with four cards selected. In the side panel, we select OpenCode's Nairobi card and a second Pi agent's Rio de Janeiro card. The grid adds a third row. We deselect those two cards and close the panel. Both agents keep running.
 
-1. **Ask Codex to switch Antigravity to Tokyo.** Pi passes your request to Codex, who asks Antigravity to switch cities. Antigravity's card changes from London to Tokyo, and Pi confirms the change.
-2. **Ask Claude Code for 7 days of weather in Paris.** Claude Code replaces the current temperature with a sortable table and sends Pi the week's high and low.
+The Group lead's card says **Click to see how we work together**. When we do, Pi gives us two choices:
 
-After both requests, we quit Pi. Its last reply stays on the card. With [Group actions approved](#security), we can still review a diff in Zed and open the demo notes in TextEdit without another model call. The weather link sends a request directly to Claude Code, which uses a model call to show today's weather. Pi stays offline.
+1. **Ask Codex to switch Antigravity to Sydney.** Pi passes your request to Codex, who asks Antigravity to switch cities. Antigravity's card changes from London to Sydney, and Pi confirms the change.
+2. **Ask Claude Code for 7 days of weather in Tokyo.** Claude Code replaces the current temperature with a sortable table and sends Pi the week's high and low.
+
+We select just Claude Code so the table fills the grid. We can sort the days by temperature without asking Claude Code another question.
+
+We bring back the other three cards and quit the Group lead. Its last reply stays on the card. With [Group actions approved](#security), we can still review a diff in Zed and open the demo notes in TextEdit without another model call. The weather link sends a request directly to Claude Code, which uses a model call to show today's weather. The lead stays offline.
 
 </details>
 
