@@ -215,87 +215,30 @@ Press `D` to save the filter as a live dashboard in GitSense Chat. A dashboard f
 
 ## Scale your attention
 
-**Your agents have limited context. You have limited attention.**
+The more work you give your agents, the more you have to keep track of. Your agents can help with that, too.
 
-One of our spreadsheets contains 7,103 rows. Only one agent needs to work through it. The others can ask that agent for what they need. But when 12 agents each know something different, how do you know which ones need your attention?
-
-<a id="give-each-agent-its-own-csv-file"></a>
-<a id="let-your-agents-help-you-manage-a-firehose-of-information"></a>
-<a id="now-imagine-12-spreadsheets-talking-to-each-other"></a>
-<a id="which-four-sheets-should-i-review"></a>
-
-In this demo, we're choosing between two help desk vendors. Each agent has its own spreadsheet. We ask our lead:
-
-> We're choosing between Fernhollow and Plinthdesk. Add the four sheets I should review.
-
-<p align="center"><a href="assets/readme/csv-agents-demo.mp4?raw=true">Watch the lead pick four sheets</a> · MP4 · 15.2 MB · 4:32</p>
-
-<a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/scale-your-attention-play.webp" alt="Watch the demo: a lead agent reads twelve summaries and brings four spreadsheets into Focus view for you to review." width="100%"></a>
-
-### Let your agents share what they know
-
-Each agent could be responsible for a component of a codebase, a section of a contract or a chapter of a book. When one agent needs information from another, it can ask a specific question. Your lead can read the agents' summaries and point you to the work that matters for your decision.
-
-<a id="do-more-with-fewer-tokens"></a>
-
-<details>
-<summary>How does each agent keep its context small?</summary>
-
-The lead reads 12 saved summaries without asking the agents to repeat themselves. It can find out who knows about pricing without reading every spreadsheet.
-
-When an agent needs more detail, it can ask a specific question. For example, the pricing agent could ask the requirements agent which vendors qualify. A shortlist takes up less space in the pricing agent's context than the whole requirements sheet. The requirements agent still spends tokens answering.
-
-**One line in the terminal, 7,103 rows in GitSense Chat.** The support agent uses fewer output tokens by pointing to its CSV instead of printing every row. You can sort and filter the full table on its card without another model call.
+<a id="more-ways-to-collaborate"></a>
+<a id="same-agents-same-tools-new-ways-to-work-together"></a>
+<a id="same-agents-same-tools-more-possibilities"></a>
+<a id="follow-your-agents-work"></a>
+<a id="let-your-agents-bring-their-work-to-you"></a>
+<a id="watch-the-plan-move-to-approved"></a>
 
 <table>
   <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="assets/readme/csv-agents-part-1.webp"><img src="assets/readme/csv-agents-part-1.webp" alt="The pricing and support agents show the same summaries in their terminals and on their cards." width="100%"></a><br><strong>Same agents. Same summaries.</strong>
+    <td width="40%" valign="middle">
+      <h3>Have your agents keep you updated</h3>
+      <p>A spinner tells you when an agent stops. It doesn't tell you where the work stands. Your agents can update their cards as they work and bring you what you need to review.</p>
     </td>
-    <td width="50%" valign="top" align="center">
-      <a href="assets/readme/csv-agents-part-2.webp"><img src="assets/readme/csv-agents-part-2.webp" alt="Each terminal shows one embed line. The cards display both tables, including 7,103 rows of support data." width="100%"></a><br><strong>Same agents. Fewer tokens.</strong>
+    <td width="60%" valign="middle" align="center">
+      <a href="assets/follow-your-agents-work.mp4?raw=true"><img src="assets/follow-your-agents-work-play.webp" alt="Watch Pi move its Planner card to Approved after you reply in GitSense Chat." width="100%"></a><br>
+      <a href="assets/follow-your-agents-work.webp">Full image</a> · <a href="assets/follow-your-agents-work.mp4?raw=true">Download</a> · MP4 · 14.4 MB · 2:44
     </td>
   </tr>
 </table>
 
-</details>
-
 <details>
-<summary>How do I let my lead update Focus view?</summary>
-
-In Focus view, turn on remote updates and share the setup instructions with your lead. Ask it to add the sheets you need for your decision. Switch to **Tiles** to browse your agents like a file tree, explore the tables or ask a follow-up question.
-
-</details>
-
-<a id="do-more-with-gitsense-chat"></a>
-
-<details>
-<summary>How do I start a Group with a lead?</summary>
-
-With [Pi and Pi-Brains](#use-pi-with-pi-brains) set up, ask the agents you want in the Group to add the tag `active` to their Personas. Then run:
-
-```bash
-gsc -r --tag active --group-with-lead
-```
-
-Review the matches and press `Enter` to create the Group and start a Pi lead. The lead starts with inbox auto-accept enabled, so it can receive messages without you approving each one.
-
-</details>
-
-<a id="more-ways-to-collaborate"></a>
-<a id="same-agents-same-tools-new-ways-to-work-together"></a>
-
-<a id="same-agents-same-tools-more-possibilities"></a>
-
-<a id="follow-your-agents-work"></a>
-
-## Let your agents bring their work to you
-
-A spinner tells you when an agent stops. It doesn't tell you where the work stands. The files you need to review can end up scattered across directories, branches and tabs.
-
-Your agents can update their own cards as they work and bring you the files, diffs and sign-offs in one place.
-
-### Watch the plan move to Approved
+<summary>How Pi moves the plan to Approved</summary>
 
 Antigravity and Pi are already running in their own terminals. We give them the same instruction:
 
@@ -303,13 +246,9 @@ Antigravity and Pi are already running in their own terminals. We give them the 
 
 Antigravity keeps its default name and logo. Pi names its card Planner, picks an avatar and posts a plan. We approve it on the card and ask Pi to move it to **Approved**. Our reply reaches Pi in its terminal.
 
-<a href="assets/follow-your-agents-work.mp4?raw=true"><img src="assets/follow-your-agents-work-play.webp" alt="Watch Pi move its Planner card to Approved after you reply in GitSense Chat." width="100%"></a><br>
-<a href="assets/follow-your-agents-work.webp">Full image</a> · <a href="assets/follow-your-agents-work.mp4?raw=true">Download</a> · MP4 · 14.4 MB · 2:44
-
 *Antigravity and Pi are live. A script moves the sample cards.*
 
-<details>
-<summary>Can I do this with my own agents?</summary>
+**Try it with your agents**
 
 Replace `acme-project` with your Group's alias. If your agent supports skills, save the instruction as a `/join` skill. The same session can appear in **Active** with the work you're following and in **Billing** with every agent that worked on billing.
 
@@ -319,14 +258,24 @@ In the demo, GitSense Chat [mirrors Antigravity's replies](#mirror-sessions-from
 
 <a id="build-hello-world-together"></a>
 <a id="let-one-agent-coordinate-the-others"></a>
-
 <a id="build-a-workflow-from-markdown-and-local-files"></a>
+<a id="work-with-your-agents-on-a-plan-you-can-follow-together"></a>
 
-### Work with your agents on a plan you can follow together
+<table>
+  <tr>
+    <td width="40%" valign="middle">
+      <h3>Have your agents coordinate the work</h3>
+      <p>Agree on a plan and decide where you want to be involved. Your agents coordinate the handoffs and wait for you at agreed checkpoints.</p>
+    </td>
+    <td width="60%" valign="middle" align="center">
+      <a href="assets/readme/build-hello-world-together.mp4?raw=true"><img src="assets/readme/build-hello-world-together-play.webp" alt="Watch Claude Code coordinate the handoffs as Pi, Codex and Antigravity build and review Hello World." width="100%"></a><br>
+      <a href="assets/readme/hello-world-final-board.webp">Full image</a> · <a href="assets/readme/build-hello-world-together.mp4?raw=true">Download</a> · MP4 · 11.0 MB · 2:25
+    </td>
+  </tr>
+</table>
 
-You and your agents can agree on a plan, including where you want to be involved. GitSense Chat gives you a place to track that plan together.
-
-Your agents can update their progress, bring you the files you need to review and wait for you at agreed checkpoints. You decide when to continue.
+<details>
+<summary>How Claude Code coordinates the Hello World handoffs</summary>
 
 <a href="assets/readme/hello-world-handoffs.webp"><img src="assets/readme/hello-world-handoffs.webp" alt="Four agents. Only three are on the board. Claude Code coordinates Pi, Codex and Antigravity from its terminal. The developer leaves for lunch knowing the diff will be on the board when they return. The review waits until they request it." width="100%"></a>
 
@@ -346,17 +295,85 @@ Check a box to queue Codex's step while Pi is still working. The Status table sh
 
 **Claude Code isn't even on the board.** It coordinates the agents and updates the shared board without needing a card of its own.
 
-<a href="assets/readme/build-hello-world-together.mp4?raw=true"><img src="assets/readme/build-hello-world-together-play.webp" alt="Watch Claude Code coordinate the handoffs as Pi, Codex and Antigravity build and review Hello World." width="100%"></a><br>
-<a href="assets/readme/hello-world-final-board.webp">Full image</a> · <a href="assets/readme/build-hello-world-together.mp4?raw=true">Download</a> · MP4 · 11.0 MB · 2:25
-
 <a id="your-tools-your-muscle-memory"></a>
 
 The source, diff and sign-off appear in Artifacts as each agent finishes. Read the diff on Codex's card or [approve action links for the Group](#security) to open it in Zed.
 
-<details>
-<summary>How do several agents update the same card?</summary>
+**How do several agents update the same card?**
 
 GitSense checks that the note hasn't changed since the agent read it. If another agent saved first, GitSense rejects the stale edit. The demo's script reads the latest version, adds the new link and tries again. That way each agent can contribute to Artifacts without overwriting the others' links.
+
+</details>
+
+<a id="give-each-agent-its-own-csv-file"></a>
+<a id="let-your-agents-help-you-manage-a-firehose-of-information"></a>
+<a id="now-imagine-12-spreadsheets-talking-to-each-other"></a>
+<a id="which-four-sheets-should-i-review"></a>
+
+<table>
+  <tr>
+    <td width="40%" valign="middle">
+      <h3>Have your lead help you focus</h3>
+      <p>Your agents have limited context. You have limited attention. Give each agent a smaller part of the problem and ask your lead what deserves your attention.</p>
+    </td>
+    <td width="60%" valign="middle" align="center">
+      <a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/scale-your-attention-play.webp" alt="Watch the lead read twelve summaries and bring four spreadsheets into Focus view for you to review." width="100%"></a><br>
+      <a href="assets/readme/csv-agents-demo.mp4?raw=true">Download</a> · MP4 · 15.2 MB · 4:32
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary>How the lead picks four spreadsheets out of twelve</summary>
+
+In this demo, we're choosing between two help desk vendors. Each of our 12 agents has its own spreadsheet. One contains 7,103 rows. Only one agent needs to work through it. The others can ask that agent for what they need.
+
+We ask our lead:
+
+> We're choosing between Fernhollow and Plinthdesk. Add the four sheets I should review.
+
+The lead reads the agents' summaries and adds four sheets to Focus view. The rest are a click away.
+
+#### Let your agents share what they know
+
+Each agent could be responsible for a component of a codebase, a section of a contract or a chapter of a book. When one agent needs information from another, it can ask a specific question. Your lead can read the agents' summaries and point you to the work that matters for your decision.
+
+<a id="do-more-with-fewer-tokens"></a>
+
+#### How does each agent keep its context small?
+
+The lead can find out who knows about pricing from the saved summaries without asking the agents to repeat themselves.
+
+When an agent needs more detail, it can ask a specific question. For example, the pricing agent could ask the requirements agent which vendors qualify. A shortlist takes up less space in the pricing agent's context than the whole requirements sheet. The requirements agent still spends tokens answering.
+
+**One line in the terminal, 7,103 rows in GitSense Chat.** The support agent uses fewer output tokens by pointing to its CSV instead of printing every row. You can sort and filter the full table on its card without another model call.
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="assets/readme/csv-agents-part-1.webp"><img src="assets/readme/csv-agents-part-1.webp" alt="The pricing and support agents show the same summaries in their terminals and on their cards." width="100%"></a><br><strong>Same agents. Same summaries.</strong>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="assets/readme/csv-agents-part-2.webp"><img src="assets/readme/csv-agents-part-2.webp" alt="Each terminal shows one embed line. The cards display both tables, including 7,103 rows of support data." width="100%"></a><br><strong>Same agents. Fewer tokens.</strong>
+    </td>
+  </tr>
+</table>
+
+#### How do I let my lead update Focus view?
+
+In Focus view, turn on remote updates and share the setup instructions with your lead. Ask it to add the sheets you need for your decision. Switch to **Tiles** to browse your agents like a file tree, explore the tables or ask a follow-up question.
+
+<a id="do-more-with-gitsense-chat"></a>
+
+#### How do I start a Group with a lead?
+
+With [Pi and Pi-Brains](#use-pi-with-pi-brains) set up, ask the agents you want in the Group to add the tag `active` to their Personas. Then run:
+
+```bash
+gsc -r --tag active --group-with-lead
+```
+
+Review the matches and press `Enter` to create the Group and start a Pi lead. The lead starts with inbox auto-accept enabled, so it can receive messages without you approving each one.
 
 </details>
 
