@@ -2,15 +2,21 @@
 
 **Your agents need context, and so do you.**
 
-GitSense Chat is a local browser workspace for Claude Code, Codex, Pi, Antigravity and OpenCode. It reads the sessions your agents save on your machine. You can compare their replies while they work or come back weeks later to see what they tried.
+GitSense Chat gives your agents more ways to help you find their work, understand it and decide what happens next.
 
-Keep using your preferred terminal. Closing Chat doesn't stop your agents.
+It's a local browser workspace for Claude Code, Codex, Pi, Antigravity and OpenCode. Keep using your preferred terminal. GitSense Chat reads the sessions your agents already save on your machine. No proxy or wrapper required.
 
-In this demo, Pi writes a Rust program, Codex changes one word and Antigravity checks the diff. Claude Code coordinates the work from its terminal. Here's what you see in Chat.
+Use it when you need it, whether your agents are still working or stopped weeks ago. Stop using it and your agents keep working.
 
-[![The Hello World Group shows Pi's program, the change from Hello to Hey and Antigravity's sign-off below a shared status table.](assets/readme/hello-world-final-board.webp)](#build-a-workflow-from-markdown-and-local-files)
+<h3 align="center">Give your agents more ways to help you</h3>
 
-[Watch the handoffs (2:25)](#build-a-workflow-from-markdown-and-local-files) · [Open the full board](assets/readme/hello-world-final-board.webp) · [See why an import skipped 18 orders](#do-more-with-pi)
+<p align="center">We asked six agents across two terminals to tag themselves <code>weather</code>, then ran one command to bring them together.</p>
+
+<p align="center"><code>gsc -r --tag weather --group</code></p>
+
+<img src="assets/readme/hero-daily-lead-placeholder.svg" alt="Demo coming soon: Six agents in Rex and Herdr App switch from showing the weather to helping you plan your day in GitSense Chat." width="100%">
+
+<p align="center">You can start with just <code>gsc -r</code> and <a href="#create-your-first-group">choose which agents to bring together</a>.</p>
 
 ---
 
@@ -18,7 +24,7 @@ In this demo, Pi writes a Rust program, Codex changes one word and Antigravity c
 
 ## Quick start
 
-> The July 2026 CLI release predates the session finder, and Pi-Brains 0.1.0 doesn't include messaging. You can [watch the demo](#build-a-workflow-from-markdown-and-local-files) without installing either tool.
+**Try GitSense Chat without changing how you work.** You don't need to restart your agents, move them into another application or configure a model proxy.
 
 Copy this prompt into your coding agent's terminal:
 
@@ -61,7 +67,7 @@ gsc -r
 
 Open the Group in GitSense Chat to see your agents' replies together. New replies appear as the agents save them.
 
-If your agents already share a tag, you can go straight to the Group form. We asked six agents across two terminals to tag their sessions `weather`, then ran `gsc -r --tag weather --group`. Replace `weather` with your own tag and review the list before you press `Enter`.
+If your sessions already share a tag, go straight to the Group form with `gsc -r --tag weather --group`. Replace `weather` with your tag and review the matches before you press `Enter`.
 
 <details>
 <summary>Terminal support and session navigation</summary>
@@ -478,7 +484,7 @@ Chat reads Pi's log directly. You can also inspect the files Pi opened, check a 
 
 **Ask focused questions about a session.** On a Pi session's Overview, choose a saved analyzer such as Change Review, Risk and Impact, or Tests and Validation. Session Insights uses the session log to help you investigate failed commands, recovery attempts and verification after edits.
 
-[Pi-Brains](#use-pi-with-pi-brains) delivers incoming messages to Pi through its extension API and sends heartbeats so Chat can show whether the session is connected. Waiting for messages and sending heartbeats don't require model calls. Answering a message does.
+Pi is open source, and its extension API let us build [Pi-Brains](#use-pi-with-pi-brains). The extension delivers incoming messages to Pi and sends heartbeats so Chat can show whether the session is connected. Waiting for messages and sending heartbeats don't require model calls. Answering a message does.
 
 ### What about your other agents?
 
@@ -606,7 +612,7 @@ GitSense reads replies from the synced index first. For a session the index does
 
 ### Import a snapshot into Pi
 
-If you use another agent, check whether [txcript](https://github.com/gitsense/txcript) can read its session logs. You can import supported sessions into Pi. Imports preserve user and assistant messages, but some tool call details may be missing.
+We want to support as many coding tools as possible wherever their session logs are available. If yours isn't supported yet, check whether [txcript](https://github.com/gitsense/txcript) can read its logs. You can import supported sessions into Pi. Imports preserve user and assistant messages, but some tool call details may be missing.
 
 ## Security
 
