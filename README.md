@@ -2,21 +2,13 @@
 
 **Your agents need context, and so do you.**
 
-GitSense Chat gives your agents more ways to help you find their work, understand it and decide what happens next.
+GitSense Chat is a local browser workspace for Claude Code, Codex, Pi, Antigravity and OpenCode. It indexes the sessions your agents already save on your machine, so you can follow their replies in near real time or revisit them weeks later. **No proxy or wrapper required.**
 
-It's a local browser workspace for Claude Code, Codex, Pi, Antigravity and OpenCode. It indexes the sessions your agents already save on your machine, so you can follow their replies in near real time or revisit them weeks later. **No proxy or wrapper required.**
+<h3 align="center">Watch your agents work together to help you</h3>
 
-<h3 align="center">Give yourself a lead</h3>
+<img src="assets/readme/hero-daily-lead-placeholder.svg" alt="Demo coming soon: Click Rex on the Pi lead's card to bring its terminal pane to the front, click 'Click here to start' to load its action links, then watch Pi ask Claude Code for its weather and have Codex switch Antigravity to Tokyo." width="100%">
 
-<p align="center"><strong>Watch one agent coordinate five others across two terminals.</strong></p>
-
-<p align="center">Six agents tagged themselves <code>weather</code>. One command brought them together.</p>
-
-<p align="center"><code>gsc -r --tag weather --group</code></p>
-
-<img src="assets/readme/hero-daily-lead-placeholder.svg" alt="Demo coming soon: Six agents in Rex and Herdr App switch from showing the weather to helping you plan your day in GitSense Chat." width="100%">
-
-<p align="center">You can start with just <code>gsc -r</code> and <a href="#create-your-first-group">choose which agents to bring together</a>.</p>
+<p align="center">Stop using GitSense Chat and your agents keep working. Use it to give your agents more ways to help you.</p>
 
 ---
 
