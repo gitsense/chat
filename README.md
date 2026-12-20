@@ -39,15 +39,21 @@ You'll need Node.js, npm and Git. Check that `gsc sessions sync start --help` li
 
 </details>
 
-### Create your first Group
+### Start syncing
 
-**Start with sessions you already have, including ones from before you installed GitSense Chat.**
+GitSense Chat indexes sessions saved on your machine, including those from before you installed it.
 
 ```bash
 gsc sessions sync start -d   # Skip if your agent already started it
 ```
 
-The first sync can take a few minutes. Check progress with `gsc sessions sync status`, then open the session finder.
+The first sync can take a few minutes. Check progress with `gsc sessions sync status`.
+
+<a id="create-your-first-group"></a>
+<details>
+<summary><strong>Create your first Group</strong></summary>
+
+Open the session finder:
 
 ```bash
 gsc -r
@@ -61,18 +67,9 @@ Open the Group in GitSense Chat to see your agents' replies together. New replie
 
 If your sessions already share a tag, go straight to the Group form with `gsc -r --tag weather --group`. Replace `weather` with your tag and review the matches before you press `Enter`.
 
-<details>
-<summary>Terminal support and session navigation</summary>
-
-Your agents stay in their terminals. Creating a Group doesn't restart them or send them instructions.
-
-Any terminal works. Rex and Herdr App also support jumping from the session finder to a running agent's pane.
-
-For search and resume commands, see the [CLI session finder guide](https://github.com/gitsense/gsc-cli#find-this-session-again).
+Creating a Group doesn't restart your agents or send them instructions. For search and resume commands, see the [CLI session finder guide](https://github.com/gitsense/gsc-cli#find-this-session-again).
 
 </details>
-
-[Runtime details](#runtime-details) · [Current support](#current-support-and-boundaries)
 
 <a id="work-at-your-pace"></a>
 <a id="give-your-agents-more-ways-to-help"></a>
