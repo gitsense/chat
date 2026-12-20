@@ -4,9 +4,7 @@
 
 GitSense Chat gives your agents more ways to help you find their work, understand it and decide what happens next.
 
-It's a local browser workspace for Claude Code, Codex, Pi, Antigravity and OpenCode. It indexes the sessions your agents already save on your machine, so you can follow their replies in near real time or revisit them weeks later.
-
-**Keep using your preferred terminal.** No proxy or wrapper required. Close GitSense Chat and your agents keep working.
+It's a local browser workspace for Claude Code, Codex, Pi, Antigravity and OpenCode. It indexes the sessions your agents already save on your machine, so you can follow their replies in near real time or revisit them weeks later. **No proxy or wrapper required.**
 
 <h3 align="center">Give yourself a lead</h3>
 
