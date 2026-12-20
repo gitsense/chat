@@ -4,6 +4,7 @@
 
 GitSense Chat is a local browser workspace for Claude Code, Codex, Pi, Antigravity and OpenCode. It indexes the sessions your agents already save on your machine, so you can follow their replies in near real time or revisit them weeks later. **No proxy or wrapper required.**
 
+<a id="weather-demo"></a>
 <h3 align="center">See how your agents can work together to help you</h3>
 
 <img src="assets/readme/hero-metrics-play.webp" alt="GitSense Chat shows four agents in the same layout as their terminals: Pi and Antigravity in Herdr App, Claude Code and Codex in Rex. Pi's welcome card sits beside three weather cards." width="100%">
@@ -78,13 +79,13 @@ Creating a Group doesn't restart your agents or send them instructions. For sear
 
 GitSense Chat reads your agents' session logs in near real time so you can follow their work in one place. You run your agents the same way you do today. They just have more ways to help you.
 
-**Your colleagues need context, too.** Sharing session logs leaves them to piece together what happened. We want you to be able to [share a snapshot of a Group](#your-colleagues-need-context-too) with the sections, agents and replies you choose to include. Your colleague could see who's working on what under **In progress** and what's **Done**. Your lead could brief theirs, and their lead could ask for clarification. For example, "Can we start integrating the API while the security review is still in progress?"
+**Your colleagues need context, too.** Sharing session logs leaves them to piece together what happened. You can already organize the cards in a Group into sections like **In progress** and **Done**. We want you to be able to [share a snapshot of that Group](#your-colleagues-need-context-too) so a colleague can see where things stand. You'd choose which cards and replies to share. Your lead could brief theirs, and their lead could ask for clarification. For example, "Can we start integrating the API while the security review is still in progress?"
 
 <a href="assets/readme/groups-and-leads.webp"><img src="assets/readme/groups-and-leads.webp" alt="A developer switches terminal tabs to check on Claude Code. In a Group, they can see that the tests passed and the lead is waiting on Pi's security review. Planned: the developer reviews a Group snapshot before sharing it with a colleague's lead." width="100%"></a>
 
 ### How GitSense Chat works today
 
-In the weather demo above, Pi and Antigravity are running in Herdr App. Claude Code and Codex are running in Rex. All four agents tagged their sessions `weather`, so we could bring them together in one Group with `gsc -r --tag weather --group`.
+In the [weather demo](#weather-demo), Pi and Antigravity are running in Herdr App. Claude Code and Codex are running in Rex. All four agents tagged their sessions `weather`, so we could bring them together in one Group with `gsc -r --tag weather --group`.
 
 Click **See how we work together** on Pi's card and Pi gives you two choices:
 
