@@ -239,7 +239,7 @@ Each agent could be responsible for a component of a codebase, a section of a co
 <a id="do-more-with-fewer-tokens"></a>
 
 <details>
-<summary><strong>How does each agent keep its context small?</strong></summary>
+<summary>How does each agent keep its context small?</summary>
 
 The lead reads 12 saved summaries without asking the agents to repeat themselves. It can find out who knows about pricing without reading every spreadsheet.
 
