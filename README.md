@@ -161,6 +161,11 @@ In the following demo, watch what happens when GitSense Chat displays the same r
 
 <a id="give-your-agents-more-ways-to-answer-and-more-ways-to-ask"></a>
 
+<details>
+<summary><strong>Review the Acme Aquarium demo and see which agents need you</strong></summary>
+
+<blockquote>
+
 ### Review and decide at your own pace
 
 Acme Aquarium is updating its ticket prices. Review the changes, choose your tickets and ask Pi to check your selections.
@@ -204,6 +209,9 @@ gsc sessions tui --tag needs-attention --view panes
 ```
 
 Press `D` to save the filter as a live dashboard in GitSense Chat. A dashboard follows the filter: sessions appear when agents add the tag and leave when they remove it. A Group holds the sessions you selected instead. The agents update the tags themselves. GitSense doesn't infer requests from their replies.
+
+</blockquote>
+</details>
 
 ## Scale your attention
 
