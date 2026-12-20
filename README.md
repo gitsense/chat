@@ -5,7 +5,9 @@
 GitSense Chat is a local browser workspace for Claude Code, Codex, Pi, Antigravity and OpenCode. It indexes the sessions your agents already save on your machine, so you can follow their replies in near real time or revisit them weeks later. **No proxy or wrapper required.**
 
 <a id="weather-demo"></a>
-<h3 align="center">See how your agents can work together to help you</h3>
+<h3 align="center">Four agents. Two terminals. One place.</h3>
+
+<p align="center">See how your agents can share what they know, delegate work and keep you updated.</p>
 
 <img src="assets/readme/hero-metrics-play.webp" alt="GitSense Chat shows four agents in the same layout as their terminals: Pi and Antigravity in Herdr App, Claude Code and Codex in Rex. Pi's welcome card sits beside three weather cards." width="100%">
 
