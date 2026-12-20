@@ -76,17 +76,20 @@ Creating a Group doesn't restart your agents or send them instructions. For sear
 
 ## How GitSense Chat works
 
-**Keep working with your agents in your favorite terminals.** The more work you give them, the more you'll need to review.
+GitSense Chat reads your agents' session logs in near real time so you can follow their work in one place. You run your agents the same way you do today. They just have more ways to help you.
 
-GitSense Chat reads and indexes your agents' saved sessions. You see their replies on cards that update as they work. Your agents can read each other's saved replies, even after a session has stopped.
-
-Bring related sessions together in a Group so you can follow their progress without switching tabs. The same session can belong to several Groups.
-
-You can refer to agents by their number in the Group, their Persona title or the section they're in. Ask your lead, "What did the agents in **Ready for review** find?" It can read their replies and summarize what needs your attention.
-
-Today, you can [start a Group with a Pi lead](#do-more-with-gitsense-chat). We also want your lead to be able to [brief a colleague's lead](#your-colleagues-need-context-too).
+**Your colleagues need context, too.** Sharing session logs leaves them to piece together what happened. We want you to be able to [share a snapshot of a Group](#your-colleagues-need-context-too) with the sections, agents and replies you choose to include. Your colleague could see who's working on what under **In progress** and what's **Done**. Your lead could brief theirs, and their lead could ask for clarification. For example, "Can we start integrating the API while the security review is still in progress?"
 
 <a href="assets/readme/groups-and-leads.webp"><img src="assets/readme/groups-and-leads.webp" alt="A developer switches terminal tabs to check on Claude Code. In a Group, they can see that the tests passed and the lead is waiting on Pi's security review. Planned: the developer reviews a Group snapshot before sharing it with a colleague's lead." width="100%"></a>
+
+### How GitSense Chat works today
+
+In the weather demo above, Pi and Antigravity are running in Herdr App. Claude Code and Codex are running in Rex. All four agents tagged their sessions `weather`, so we could bring them together in one Group with `gsc -r --tag weather --group`.
+
+Click **See how we work together** on Pi's card and Pi gives you two choices:
+
+1. **Ask Claude Code for its weather.** Claude Code sends Pi the weather in Paris. Pi shows you the answer on its card.
+2. **Ask Codex to switch Antigravity to Tokyo.** Pi passes your request to Codex, who asks Antigravity to switch cities. Antigravity's card changes from London to Tokyo, and Pi confirms the change.
 
 <details>
 <summary>How does one agent read another agent's reply?</summary>
@@ -113,8 +116,6 @@ gsc buddy mirror project --session-ids <card-id>,<card-id>
 The other agents don't need to run or repeat themselves. Your lead uses tokens to review their replies. For the full instructions, ask your agent to run `gsc experts guide group-collaboration`.
 
 </details>
-
-You don't have to write code to see how GitSense Chat can help. Start with the guide we use to present this demo.
 
 ### Meet the demo guide
 
