@@ -10,7 +10,7 @@ Use it when you need it, whether your agents are still working or stopped weeks 
 
 <h3 align="center">Give your agents more ways to help you</h3>
 
-<p align="center">We asked six agents across two terminals to tag themselves <code>weather</code>, then ran one command to bring them together.</p>
+<p align="center">Six agents across two terminals tagged themselves <code>weather</code>. One command brought them together.</p>
 
 <p align="center"><code>gsc -r --tag weather --group</code></p>
 
