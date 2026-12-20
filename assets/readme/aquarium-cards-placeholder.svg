@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Illustration of the same replies as links, ticket choices and a pricing check in GitSense Chat">
+  <rect width="640" height="360" rx="18" fill="#e8eef6"/>
+  <g font-family="system-ui,sans-serif" fill="#14233a" font-size="22">
+    <text x="22" y="48" font-weight="bold" font-size="26">Acme Aquarium</text>
+    <g fill="white" stroke="#bac8db" stroke-width="2"><rect x="14" y="76" width="196" height="258" rx="12"/><rect x="222" y="76" width="196" height="258" rx="12"/><rect x="430" y="76" width="196" height="258" rx="12"/></g>
+    <g font-weight="bold"><text x="30" y="120">Claude Code</text><text x="238" y="120">Codex</text><text x="446" y="120">Pi</text></g>
+    <text x="30" y="170">Price changes</text><text x="30" y="220" fill="#0969da">View diff</text>
+    <g fill="none" stroke="#63768f" stroke-width="2"><rect x="238" y="152" width="19" height="19" rx="3"/><rect x="238" y="202" width="19" height="19" rx="3"/></g>
+    <text x="266" y="170">Family pass</text><text x="266" y="220">Reef tour</text>
+    <text x="446" y="170">Ready to check</text><text x="446" y="202">your selections.</text>
+  </g>
+</svg>

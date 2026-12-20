@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Illustration of three replies in Rex and Herdr App">
+  <rect width="640" height="360" rx="18" fill="#101a2b"/>
+  <g font-family="system-ui,sans-serif" font-size="24" fill="#f5f8fc">
+    <text x="24" y="47" font-weight="bold">Rex</text><text x="384" y="47" font-weight="bold">Herdr App</text>
+    <path d="M24 69H616 M360 24V336 M24 201H360" stroke="#405069" stroke-width="2"/>
+    <g fill="#75e2c8"><text x="24" y="112">Claude Code</text><text x="24" y="244">Codex</text><text x="384" y="112">Pi</text></g>
+    <g font-family="Menlo,monospace" font-size="21"><text x="24" y="153">:::gsc-action {…}:::</text><text x="24" y="286">:::gsc-embed {…}:::</text></g>
+    <text x="384" y="153">Ready to check</text><text x="384" y="187">your selections.</text>
+  </g>
+</svg>

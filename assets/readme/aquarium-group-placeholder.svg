@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Preview of the three sessions tagged fish">
+  <rect width="640" height="360" rx="18" fill="#101a2b"/>
+  <g font-family="system-ui,sans-serif" font-size="25" fill="#f5f8fc">
+    <text x="30" y="49" font-weight="bold">Acme Aquarium</text>
+    <rect x="506" y="17" width="104" height="44" rx="22" fill="#19443f"/>
+    <text x="558" y="48" fill="#94f0da" text-anchor="middle">fish</text>
+    <path d="M30 80H610 M30 277H610" stroke="#405069" stroke-width="2"/>
+    <path d="M35 114l9 9 17-20 M35 176l9 9 17-20 M35 238l9 9 17-20" stroke="#75e2c8" stroke-width="5" fill="none"/>
+    <text x="83" y="123">Claude Code</text><text x="83" y="185">Codex</text><text x="83" y="247">Pi</text>
+    <g fill="#bed0e8"><text x="308" y="123">Admission prices</text><text x="308" y="185">Ticket options</text><text x="308" y="247">Pricing expert</text></g>
+    <text x="30" y="328" fill="#75e2c8">Enter to create the Group</text>
+  </g>
+</svg>

@@ -130,44 +130,34 @@ A simple way to understand how GitSense Chat works is to meet the guide we use t
 
 <a id="bring-them-together"></a>
 
-### Bring your agents together
+<a id="bring-your-agents-together"></a>
 
-Claude Code and Codex work in Rex. Pi works in Herdr App. All three stay in their terminals while GitSense Chat reads their saved session logs.
+### From your terminals to GitSense Chat
 
-After they finish, we ask each agent to update its Persona and add the tag `fish`. Their titles describe their work, and one search finds all three sessions for the **Acme Aquarium** Group.
+In [Quick start](#create-your-first-group), we showed you how to create a Group by selecting sessions in `gsc -r`. You can also ask your agents to add the same tag.
 
-<p align="center"><strong>Three agents. Two terminals. One Group.</strong></p>
-
-<a href="assets/readme/hero-acme-aquarium.webp"><img src="assets/readme/hero-acme-aquarium.webp" alt="Claude Code and Codex in Rex and Pi in Herdr App tag themselves fish. One search brings them into the Acme Aquarium Group, where GitSense Chat shows their terminal replies as links, ticket choices and Pi's offer to review them." width="100%"></a>
-
-Claude Code shows you what changed. Codex asks which tickets you want. Pi checks your choices against the pricing policy.
-
-<details>
-<summary>Try this with your agents</summary>
-
-Give each agent the same instruction:
-
-> Run `gsc sessions guide`, then update your Persona and add the tag `fish`.
-
-Open the Group form for sessions tagged `fish`.
+For our **Acme Aquarium** demo, we asked Claude Code, Codex and Pi to add the tag `fish`. This command finds all three sessions and opens the Group form:
 
 ```bash
 gsc -r --tag fish --group
 ```
 
-Review the matching sessions and press `Enter` to create a Group, then open it in your browser.
+Review the matches and press `Enter` to create the Group.
 
-</details>
+In the following demo, watch what happens when GitSense Chat displays the same replies you see in your terminals.
+
+<img src="assets/readme/hero-acme-aquarium-play.webp" alt="Video coming soon: Claude Code, Codex and Pi tag their sessions fish. Their terminal replies appear in the Acme Aquarium Group as links, ticket choices and an offer to check your selections." width="100%">
+
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center"><img src="assets/readme/aquarium-group-placeholder.svg" alt="Preview of the three sessions tagged fish in the Group form." width="100%"><br><strong>1. Find the tagged sessions</strong></td>
+    <td width="33%" valign="top" align="center"><img src="assets/readme/aquarium-terminals-placeholder.svg" alt="Claude Code and Codex reply in Rex. Pi replies in Herdr App." width="100%"><br><strong>2. See the terminal replies</strong></td>
+    <td width="33%" valign="top" align="center"><img src="assets/readme/aquarium-cards-placeholder.svg" alt="The same replies appear on cards with a diff link, ticket choices and Pi's offer to check them." width="100%"><br><strong>3. Use those replies in Chat</strong></td>
+  </tr>
+</table>
 
 <a id="ask-your-agent-to-help-you"></a>
 <a id="give-the-work-an-identity-not-just-the-agent"></a>
-
-<details>
-<summary>What is a Persona?</summary>
-
-A Persona describes the work in a session. Your agent chooses a title, a short summary and an avatar. You'll see the title and summary in `gsc -r` and the avatar on its card in GitSense Chat. Ask your agent to update its Persona as the work changes.
-
-</details>
 
 <a id="give-your-agents-more-ways-to-answer-and-more-ways-to-ask"></a>
 
