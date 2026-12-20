@@ -172,7 +172,20 @@ Acme Aquarium is updating its ticket prices. Review the changes, choose your tic
 <a id="how-did-codex-do-that"></a>
 <a id="designed-for-humans-built-for-ai"></a>
 
-**You see checkboxes. Your agents see `choices.md`.** GitSense Chat saves each selection to that file as you make it. Pi can review and correct your choices while Codex stays idle.
+**You see checkboxes. Your agents see `choices.md`.**
+
+<details>
+<summary>How does GitSense Chat turn Markdown into interactive controls?</summary>
+
+Codex replies with a single line pointing to `choices.md`. GitSense Chat displays the file as ticket options and saves your selections back to it.
+
+<a href="assets/readme/aquarium-reply.webp"><img src="assets/readme/aquarium-reply.webp" alt="Codex's terminal reply points to choices.md. GitSense Chat displays the file as checkboxes and saves each selection to the same file." width="100%"></a>
+
+Pi can review and correct your choices while Codex stays idle.
+
+GitSense Markdown also supports sortable tables, source files, diffs and Mermaid diagrams.
+
+</details>
 
 When you're ready, click Codex's Rex button to return to its terminal and say, "I've made my selection". Codex reads the corrected selections and quotes $60 without you retyping them.
 
