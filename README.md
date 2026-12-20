@@ -93,7 +93,9 @@ In GitSense Chat, each agent in a Group has its own card. You can organize those
 
 **Your colleagues need context, too.** Sharing session logs leaves them to piece together what happened. We want you to be able to [share a snapshot of a Group](#your-colleagues-need-context-too) instead. Your Group's lead could bring their Group's lead up to speed and answer follow-up questions.
 
-### How GitSense Chat works today
+<a id="how-gitsense-chat-works-today"></a>
+<details>
+<summary>How did the weather demo work?</summary>
 
 In the [weather demo](#weather-demo), Pi and Antigravity are running in Herdr App. Claude Code and Codex are running in Rex. All four agents tagged their sessions `weather`, so we could bring them together in one Group with `gsc -r --tag weather --group`.
 
@@ -103,6 +105,8 @@ Select **Click to see how we work together** on Pi's card. Pi gives you two choi
 2. **Ask Claude Code for 7 days of weather in Paris.** Claude Code replaces the current temperature with a sortable table and sends Pi the week's high and low.
 
 After both requests, we quit Pi. Its last reply stays on the card. With [Group actions approved](#security), we can still open the demo code or ask Claude Code to show today's weather. That link sends the request directly to Claude Code, which uses a model call to answer. Pi stays offline.
+
+</details>
 
 <details>
 <summary>How does one agent read another agent's reply?</summary>
@@ -132,94 +136,9 @@ The other agents don't need to run or repeat themselves. Your lead uses tokens t
 
 ### Meet the demo guide
 
-A simple way to understand how GitSense Chat works is to meet the guide we use to present our demos. It's an agent, too.
+You'll see this guide in the demos that follow. It's an agent, too.
 
 <img src="assets/readme/demo-guide-placeholder.svg" alt="Video coming soon: Pi has stopped in Herdr App, but you can still use its checklist in GitSense Chat." width="100%">
-
-<a id="bring-them-together"></a>
-
-<a id="bring-your-agents-together"></a>
-
-### From your terminals to GitSense Chat
-
-In [Quick start](#create-your-first-group), we showed you how to create a Group by selecting sessions in `gsc -r`. You can also ask your agents to add the same tag.
-
-For our **Acme Aquarium** demo, we asked Claude Code, Codex and Pi to add the tag `fish`. This command finds all three sessions and opens the Group form:
-
-```bash
-gsc -r --tag fish --group
-```
-
-Review the matches and press `Enter` to create the Group.
-
-In the following demo, watch what happens when GitSense Chat displays the same replies you see in your terminals.
-
-<img src="assets/readme/hero-acme-aquarium-play.webp" alt="Video coming soon: Claude Code, Codex and Pi tag their sessions fish. Their terminal replies appear in the Acme Aquarium Group as links, ticket choices and an offer to check your selections." width="100%">
-
-<table>
-  <tr>
-    <td width="33%" valign="top" align="center"><img src="assets/readme/aquarium-group-placeholder.svg" alt="Preview of the three sessions tagged fish in the Group form." width="100%"><br><strong>1. Find the tagged sessions</strong></td>
-    <td width="33%" valign="top" align="center"><img src="assets/readme/aquarium-terminals-placeholder.svg" alt="Claude Code and Codex reply in Rex. Pi replies in Herdr App." width="100%"><br><strong>2. See the terminal replies</strong></td>
-    <td width="33%" valign="top" align="center"><img src="assets/readme/aquarium-cards-placeholder.svg" alt="The same replies appear on cards with a diff link, ticket choices and Pi's offer to check them." width="100%"><br><strong>3. Use those replies in Chat</strong></td>
-  </tr>
-</table>
-
-<a id="ask-your-agent-to-help-you"></a>
-<a id="give-the-work-an-identity-not-just-the-agent"></a>
-
-<a id="give-your-agents-more-ways-to-answer-and-more-ways-to-ask"></a>
-
-<details>
-<summary><strong>Review the Acme Aquarium demo and see which agents need you</strong></summary>
-
-<blockquote>
-
-### Review and decide at your own pace
-
-Acme Aquarium is updating its ticket prices. Review the changes, choose your tickets and ask Pi to check your selections.
-
-- Claude Code reads Codex's saved reply and collects both agents' changes on one card. Once you [allow actions for the Group](#security), its links open diffs in Zed and pricing history in Numbers without another model call.
-- On Codex's card, select the family pass, reef tour and member discount.
-- Message Pi from its card to check your selections against the pricing policy. Pi clears only the conflicting member discount. Your family pass and reef tour stay selected.
-
-<a id="how-did-codex-do-that"></a>
-<a id="designed-for-humans-built-for-ai"></a>
-
-**You see checkboxes. Your agents see `choices.md`.**
-
-<details>
-<summary>How does GitSense Chat turn Markdown into interactive controls?</summary>
-
-Codex replies with a single line pointing to `choices.md`. GitSense Chat displays the file as ticket options and saves your selections back to it.
-
-<a href="assets/readme/aquarium-reply.webp"><img src="assets/readme/aquarium-reply.webp" alt="Codex's terminal reply points to choices.md. GitSense Chat displays the file as checkboxes and saves each selection to the same file." width="100%"></a>
-
-Pi can review and correct your choices while Codex stays idle.
-
-GitSense Markdown also supports sortable tables, source files, diffs and Mermaid diagrams.
-
-</details>
-
-When you're ready, click Codex's Rex button to return to its terminal and say, "I've made my selection". Codex reads the corrected selections and quotes $60 without you retyping them.
-
-Any of the supported agents can write action links or display a file in a reply. In this example, [Pi-Brains](#use-pi-with-pi-brains) lets us message Pi directly from its card.
-
-### See which agents need you
-
-You don't have to check every terminal to find out who needs a decision. Ask your agents to flag requests:
-
-> Run `gsc sessions guide attention`. Whenever you need a decision from me, flag it. Clear the tag once nothing is waiting on me.
-
-Open a board of those sessions:
-
-```bash
-gsc sessions tui --tag needs-attention --view panes
-```
-
-Press `D` to save the filter as a live dashboard in GitSense Chat. A dashboard follows the filter: sessions appear when agents add the tag and leave when they remove it. A Group holds the sessions you selected instead. The agents update the tags themselves. GitSense doesn't infer requests from their replies.
-
-</blockquote>
-</details>
 
 ## Scale your attention
 
@@ -265,6 +184,20 @@ Antigravity keeps its default name and logo. Pi names its card Planner, picks an
 Replace `acme-project` with your Group's alias. If your agent supports skills, save the instruction as a `/join` skill. The same session can appear in **Active** with the work you're following and in **Billing** with every agent that worked on billing.
 
 In the demo, GitSense Chat [mirrors Antigravity's replies](#mirror-sessions-from-other-agents), and Pi receives replies from its card through [Pi-Brains](#use-pi-with-pi-brains). Antigravity can also receive messages through [GitSense messaging](#set-up-agent-to-agent-messaging).
+
+### See which agents need you
+
+You don't have to check every terminal to find out who needs a decision. Ask your agents to flag requests:
+
+> Run `gsc sessions guide attention`. Whenever you need a decision from me, flag it. Clear the tag once nothing is waiting on me.
+
+Open a board of those sessions:
+
+```bash
+gsc sessions tui --tag needs-attention --view panes
+```
+
+Press `D` to save the filter as a live dashboard in GitSense Chat. A dashboard follows the filter: sessions appear when agents add the tag and leave when they remove it. A Group holds the sessions you selected instead. The agents update the tags themselves. GitSense doesn't infer requests from their replies.
 
 </details>
 
@@ -399,9 +332,62 @@ Review the matches and press `Enter` to create the Group and start a Pi lead. Th
 
 Sometimes it's easier to ask an agent to do something. Sometimes it's easier to do it yourself. With GitSense Chat, you and your agents can share the same controls.
 
+<a id="bring-them-together"></a>
+<a id="bring-your-agents-together"></a>
+
+### From your terminals to GitSense Chat
+
+Acme Aquarium is updating its ticket prices. Watch how the replies from Claude Code, Codex and Pi in their terminals become links to review changes, ticket choices and an offer to check your selections in GitSense Chat.
+
+<img src="assets/readme/hero-acme-aquarium-play.webp" alt="Video coming soon: Claude Code, Codex and Pi tag their sessions fish. Their terminal replies appear in the Acme Aquarium Group as links, ticket choices and an offer to check your selections." width="100%">
+
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center"><img src="assets/readme/aquarium-group-placeholder.svg" alt="Preview of the three sessions tagged fish in the Group form." width="100%"><br><strong>1. Find the tagged sessions</strong></td>
+    <td width="33%" valign="top" align="center"><img src="assets/readme/aquarium-terminals-placeholder.svg" alt="Claude Code and Codex reply in Rex. Pi replies in Herdr App." width="100%"><br><strong>2. See the terminal replies</strong></td>
+    <td width="33%" valign="top" align="center"><img src="assets/readme/aquarium-cards-placeholder.svg" alt="The same replies appear on cards with a diff link, ticket choices and Pi's offer to check them." width="100%"><br><strong>3. Use those replies in Chat</strong></td>
+  </tr>
+</table>
+
+<a id="ask-your-agent-to-help-you"></a>
+<a id="give-the-work-an-identity-not-just-the-agent"></a>
+<a id="give-your-agents-more-ways-to-answer-and-more-ways-to-ask"></a>
+<a id="how-did-codex-do-that"></a>
+<a id="designed-for-humans-built-for-ai"></a>
+
+**You see checkboxes. Your agents see `choices.md`.** GitSense Chat saves each selection to that file. Pi can review and correct your choices while Codex stays idle.
+
+<details>
+<summary>How we set up the Acme Aquarium Group and reviewed the ticket prices</summary>
+
+We asked Claude Code, Codex and Pi to add the tag `fish`, then opened the [Group form](#create-your-first-group) with `gsc -r --tag fish --group`.
+
+### Review and decide at your own pace
+
+- Claude Code reads Codex's saved reply and collects both agents' changes on one card. Once you [allow actions for the Group](#security), its links open diffs in Zed and pricing history in Numbers without another model call.
+- On Codex's card, select the family pass, reef tour and member discount.
+- Message Pi from its card to check your selections against the pricing policy. Pi clears only the conflicting member discount. Your family pass and reef tour stay selected.
+
+When you're ready, click Codex's Rex button to return to its terminal and say, "I've made my selection." Codex reads the corrected selections and quotes $60 without you retyping them.
+
+Any of the supported agents can write action links or display a file in a reply. In this example, [Pi-Brains](#use-pi-with-pi-brains) lets us message Pi directly from its card.
+
+</details>
+
+<details>
+<summary>How does GitSense Chat turn Markdown into interactive controls?</summary>
+
+Codex replies with a single line pointing to `choices.md`. GitSense Chat displays the file as ticket options and saves your selections back to it.
+
+<a href="assets/readme/aquarium-reply.webp"><img src="assets/readme/aquarium-reply.webp" alt="Codex's terminal reply points to choices.md. GitSense Chat displays the file as checkboxes and saves each selection to the same file." width="100%"></a>
+
+GitSense Markdown also supports sortable tables, source files, diffs and Mermaid diagrams.
+
+</details>
+
 <a id="plan-a-pizza-party"></a>
 
-**Let's plan a pizza party.**
+### Let's plan a pizza party
 
 We're ordering pizza for 12. Ask Antigravity to choose the toppings for a vegetarian pizza. It makes its selections on the board and explains why.
 
@@ -457,10 +443,6 @@ Click **Add to order**, then ask Pi to have Claude Code and Codex review the ord
 </table>
 
 You can also open the restaurant prices in Numbers without another model call. The restaurants, distances and prices are demo data.
-
-**Even the demo guide is an agent.** In these videos, I use the guide while it's offline. From its card, I check off steps, copy prompts and open callouts in TextEdit.
-
-I could also start the guide and ask, "Where did I leave off?" or "What's next?"
 
 <a id="workflows"></a>
 <a id="more-than-skills"></a>
