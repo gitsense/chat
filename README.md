@@ -81,11 +81,11 @@ Creating a Group doesn't restart your agents or send them instructions. For sear
 
 GitSense Chat reads your agents' session logs in near real time so you can follow their work in one place. You run your agents the same way you do today. They just have more ways to help you.
 
+<a href="assets/readme/groups-and-leads.webp"><img src="assets/readme/groups-and-leads.webp" alt="A developer switches terminal tabs to check on Claude Code. In a Group, they can see that the tests passed and the lead is waiting on Pi's security review. Planned: the developer reviews a Group snapshot before sharing it with a colleague's lead." width="100%"></a>
+
 In GitSense Chat, each agent in a Group has its own card. You can organize those cards into sections like **In progress** and **Done** so you and your agents know where things stand.
 
 **Your colleagues need context, too.** Sharing session logs leaves them to piece together what happened. We want you to be able to [share a snapshot of a Group](#your-colleagues-need-context-too) instead. Your lead could bring theirs up to speed, and their lead could ask for clarification.
-
-<a href="assets/readme/groups-and-leads.webp"><img src="assets/readme/groups-and-leads.webp" alt="A developer switches terminal tabs to check on Claude Code. In a Group, they can see that the tests passed and the lead is waiting on Pi's security review. Planned: the developer reviews a Group snapshot before sharing it with a colleague's lead." width="100%"></a>
 
 ### How GitSense Chat works today
 
