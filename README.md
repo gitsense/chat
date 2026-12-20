@@ -6,7 +6,7 @@ GitSense Chat is a local browser workspace for Claude Code, Codex, Pi, Antigravi
 
 <h3 align="center">See how your agents can work together to help you</h3>
 
-<img src="assets/readme/hero-daily-lead-placeholder.svg" alt="Demo coming soon: Click Rex on the Pi lead's card to bring its terminal pane to the front, click 'See how we work together' to load its action links, then watch Pi ask Claude Code for its weather and have Codex switch Antigravity to Tokyo." width="100%">
+<img src="assets/readme/hero-metrics-play.webp" alt="GitSense Chat shows four agents in the same layout as their terminals: Pi and Antigravity in Herdr App, Claude Code and Codex in Rex. Pi's welcome card sits beside three weather cards." width="100%">
 
 <p align="center">Stop using GitSense Chat and your agents keep working. Use it to give your agents more ways to help you.</p>
 
