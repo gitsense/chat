@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Meet the demo guide</title>
+  <desc id="desc">Video coming soon. Pi has stopped in Herdr App, but its checklist is still usable in GitSense Chat.</desc>
+  <rect width="1280" height="720" rx="24" fill="#101a2b"/>
+  <g font-family="system-ui, sans-serif">
+    <g text-anchor="middle">
+      <text x="640" y="65" font-size="18" font-weight="600" letter-spacing="3" fill="#75e2c8">VIDEO COMING SOON</text>
+      <text x="640" y="130" font-size="48" font-weight="700" fill="#f5f8fc">Meet the demo guide</text>
+    </g>
+    <rect x="50" y="185" width="530" height="466" rx="16" fill="#090f19" stroke="#405069" stroke-width="2"/>
+    <rect x="605" y="185" width="625" height="466" rx="16" fill="#f6f8fa"/>
+    <g fill="#7f93ab"><circle cx="83" cy="217" r="6"/><circle cx="103" cy="217" r="6"/><circle cx="123" cy="217" r="6"/></g>
+    <text x="315" y="225" text-anchor="middle" font-size="21" fill="#dbe5f1">Herdr App</text>
+    <path d="M51 250H579" stroke="#35435a"/>
+    <g font-family="Menlo, monospace" font-size="21" fill="#e1eaf5">
+      <text x="85" y="310" fill="#75e2c8">Pi · Demo guide</text>
+      <text x="85" y="371">&gt; I'm ready</text>
+      <text x="85" y="423" fill="#a6bfdf">:::gsc-embed {…}:::</text>
+      <text x="85" y="515">&gt; /quit</text>
+      <text x="85" y="591" fill="#75e2c8">$</text>
+      <rect x="110" y="572" width="12" height="22" fill="#75e2c8"/>
+    </g>
+    <text x="917" y="225" text-anchor="middle" font-size="21" font-weight="600" fill="#344359">GitSense Chat</text>
+    <rect x="632" y="253" width="571" height="368" rx="12" fill="#fff" stroke="#ced7e2" stroke-width="2"/>
+    <text x="670" y="309" font-size="28" font-weight="700" fill="#162235">Demo guide</text>
+    <g fill="none" stroke="#8997a9" stroke-width="2">
+      <rect x="672" y="348" width="24" height="24" rx="5" fill="#19745e" stroke="#19745e"/>
+      <rect x="672" y="406" width="24" height="24" rx="5"/>
+      <rect x="672" y="464" width="24" height="24" rx="5"/>
+      <rect x="672" y="522" width="24" height="24" rx="5"/>
+      <path d="M677 360l5 5 10-11" stroke="white" stroke-width="3"/>
+    </g>
+    <g font-size="22" fill="#0969da">
+      <text x="716" y="368" fill="#445366">Quit Pi in Herdr App</text>
+      <text x="716" y="426">Copy the sample prompt</text>
+      <text x="716" y="484">Open notes in Zed</text>
+      <text x="716" y="542">Show the closing callout</text>
+    </g>
+    <path d="M633 565H1202" stroke="#d8dfe8"/>
+    <circle cx="680" cy="593" r="6" fill="#8894a4"/>
+    <text x="697" y="600" font-size="19" fill="#536378">Pi · offline</text>
+    <circle cx="592" cy="418" r="56" fill="#14233a" stroke="white" stroke-width="5"/>
+    <path d="M577 390v56l45-28z" fill="white"/>
+  </g>
+</svg>

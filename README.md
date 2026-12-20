@@ -126,6 +126,8 @@ The other agents don't need to run or repeat themselves. Your lead uses tokens t
 
 A simple way to understand how GitSense Chat works is to meet the guide we use to present our demos. It's an agent, too.
 
+<img src="assets/readme/demo-guide-placeholder.svg" alt="Video coming soon: Pi has stopped in Herdr App, but you can still use its checklist in GitSense Chat." width="100%">
+
 <a id="bring-them-together"></a>
 
 ### Bring your agents together
