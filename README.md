@@ -322,7 +322,7 @@ GitSense checks that the note hasn't changed since the agent read it. If another
     </td>
     <td width="60%" valign="middle" align="center">
       <a href="assets/readme/csv-agents-demo.mp4?raw=true"><img src="assets/readme/scale-your-attention-play.webp" alt="Watch the lead read twelve summaries and bring four spreadsheets into Focus view for you to review." width="100%"></a><br>
-      <a href="assets/readme/csv-agents-demo.mp4?raw=true">Download</a> · MP4 · 15.2 MB · 4:32
+      <a href="assets/readme/scale-attention-diagram.webp">Full image</a> · <a href="assets/readme/csv-agents-demo.mp4?raw=true">Download</a> · MP4 · 15.2 MB · 4:32
     </td>
   </tr>
 </table>
