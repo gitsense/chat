@@ -13,7 +13,7 @@ Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your own terminal
 ---
 
 <a id="weather-demo"></a>
-<h3 align="center">Four agents. Two terminals. One place.</h3>
+<h3 align="center">Four agents. Two terminal apps. One workspace.</h3>
 
 <p align="center">Watch your agents work together, then see what happens when we turn one off.</p>
 
