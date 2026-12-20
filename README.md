@@ -215,7 +215,11 @@ Press `D` to save the filter as a live dashboard in GitSense Chat. A dashboard f
 
 ## Scale your attention
 
-The more work you give your agents, the more you have to keep track of. Your agents can help with that, too.
+**Your agents need context, and so do you.**
+
+You could ask your agents to end every reply with a status update. But you'd still have to check each terminal, and a status update alone won't tell you everything you need to know.
+
+With GitSense Chat, your agents can show you where things stand alongside the work they want you to review. They can also coordinate with each other and help you decide what needs your attention.
 
 <a id="more-ways-to-collaborate"></a>
 <a id="same-agents-same-tools-new-ways-to-work-together"></a>
