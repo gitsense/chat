@@ -215,16 +215,18 @@ Press `D` to save the filter as a live dashboard in GitSense Chat. A dashboard f
 
 ## Scale your attention
 
-**Neither you nor your agents have to read everything.**
+**Your agents have limited context. You have limited attention.**
 
-Giving each agent one spreadsheet lets it focus on that sheet without loading all twelve. But you still need to know what each agent knows and which sheets matter to your decision. In GitSense Chat, each agent reasons about its own sheet and keeps a summary of what it knows. A lead reads the summaries and puts the sheets that matter to your decision on your screen. The rest are a click away.
+One of our spreadsheets contains 7,103 rows. Only one agent needs to work through it. The others can ask that agent for what they need.
+
+But when 12 agents each know something different, how do you know which ones need your attention?
 
 <a id="give-each-agent-its-own-csv-file"></a>
 <a id="let-your-agents-help-you-manage-a-firehose-of-information"></a>
 <a id="now-imagine-12-spreadsheets-talking-to-each-other"></a>
 <a id="which-four-sheets-should-i-review"></a>
 
-In our demo, we're choosing between two help desk vendors, and our research fills 12 spreadsheets. We ask the lead:
+In this demo, we're choosing between two help desk vendors. Each agent has its own spreadsheet. We ask our lead:
 
 > We're choosing between Fernhollow and Plinthdesk. Add the four sheets I should review.
 
@@ -232,7 +234,9 @@ In our demo, we're choosing between two help desk vendors, and our research fill
 
 <p align="center"><a href="assets/readme/csv-agents-demo.mp4?raw=true">Watch the lead pick four sheets</a> · MP4 · 15.2 MB · 4:32</p>
 
-Your agents don't have to work on spreadsheets. Each one could own a component of a codebase, a section of a contract or a chapter of a book. No agent has to hold all of it, and you read only what matters to the decision in front of you.
+### Let your agents share what they know
+
+Each agent could be responsible for a component of a codebase, a section of a contract or a chapter of a book. When one agent needs information from another, it can ask a specific question. Your lead can read the agents' summaries and point you to the work that matters for your decision.
 
 <a id="do-more-with-fewer-tokens"></a>
 
