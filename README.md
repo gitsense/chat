@@ -2,14 +2,20 @@
 
 **Your agents need context, and so do you.**
 
-GitSense Chat is a local browser workspace for Claude Code, Codex, Pi, Antigravity and OpenCode. It indexes the sessions your agents already save on your machine, so you can follow their replies in near real time or revisit them weeks later. **No proxy or wrapper required.**
+GitSense Chat is a local browser workspace where your coding agents can work together and help you manage their work.
+
+Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your own terminals. Your agents can share what they know, delegate work and help you decide what needs your attention.
+
+**Your agents can still help you when they're offline.** Revisit what an agent told you last week, review its work or use the checklists and tables it left behind without another model call.
+
+**No proxy or wrapper required.**
 
 <a id="weather-demo"></a>
 <h3 align="center">Four agents. Two terminals. One place.</h3>
 
-<p align="center">See how your agents can share what they know, delegate work and keep you updated.</p>
+<p align="center">Watch your agents work together, then see what happens when we turn one off.</p>
 
-<img src="assets/readme/hero-metrics-play.webp" alt="GitSense Chat shows four agents in the same layout as their terminals: Pi and Antigravity in Herdr App, Claude Code and Codex in Rex. Pi's welcome card sits beside three weather cards." width="100%">
+<img src="assets/readme/hero-metrics-play.webp" alt="Looks like a dashboard? Each card in this demo shows an agent running in Herdr App or Rex. Pi leads Claude Code, Codex and Antigravity." width="100%">
 
 <p align="center">Stop using GitSense Chat and your agents keep working. Use it to give your agents more ways to help you.</p>
 
@@ -91,10 +97,12 @@ In GitSense Chat, each agent in a Group has its own card. You can organize those
 
 In the [weather demo](#weather-demo), Pi and Antigravity are running in Herdr App. Claude Code and Codex are running in Rex. All four agents tagged their sessions `weather`, so we could bring them together in one Group with `gsc -r --tag weather --group`.
 
-Click **See how we work together** on Pi's card and Pi gives you two choices:
+Select **Click to see how we work together** on Pi's card. Pi gives you two choices:
 
-1. **Ask Claude Code for its weather.** Claude Code sends Pi the weather in Paris. Pi shows you the answer on its card.
-2. **Ask Codex to switch Antigravity to Tokyo.** Pi passes your request to Codex, who asks Antigravity to switch cities. Antigravity's card changes from London to Tokyo, and Pi confirms the change.
+1. **Ask Codex to switch Antigravity to Tokyo.** Pi passes your request to Codex, who asks Antigravity to switch cities. Antigravity's card changes from London to Tokyo, and Pi confirms the change.
+2. **Ask Claude Code for 7 days of weather in Paris.** Claude Code replaces the current temperature with a sortable table and sends Pi the week's high and low.
+
+After both requests, we quit Pi. Its last reply stays on the card. With [Group actions approved](#security), we can still open the demo code or ask Claude Code to show today's weather. That link sends the request directly to Claude Code, which uses a model call to answer. Pi stays offline.
 
 <details>
 <summary>How does one agent read another agent's reply?</summary>
