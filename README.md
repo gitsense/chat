@@ -13,7 +13,7 @@ You can get started without an API key, proxy or wrapper.
 <a id="weather-demo"></a>
 <h3 align="center">Six agents. Two terminal apps. One workspace.</h3>
 
-<p align="center">You can do more than chat with your agents. See what you can do together, even when they're turned off.</p>
+<p align="center">See what your agents can do together, even when they are turned off.</p>
 
 <img src="assets/readme/hero-metrics-play.webp" alt="Four of six agents are selected. The Group lead runs in Pi alongside weather cards for Tokyo, London and New York. The terminals are Herdr App and Rex." width="100%">
 
