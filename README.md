@@ -13,9 +13,9 @@ Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your own terminal
 ---
 
 <a id="weather-demo"></a>
-<h3 align="center">Six agents. Four selected. Two terminal apps. One workspace.</h3>
+<h3 align="center">Six agents. Two terminal apps. One workspace.</h3>
 
-<p align="center">More than a dashboard. Watch what you and your agents can do together.</p>
+<p align="center">Your agents can do more than you think. Even after you turn them off.</p>
 
 <img src="assets/readme/hero-metrics-play.webp" alt="Four of six agents are selected. The Group lead runs in Pi alongside weather cards for Tokyo, London and New York. The terminals are Herdr App and Rex." width="100%">
 
