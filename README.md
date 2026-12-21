@@ -25,9 +25,9 @@ You can get started without an API key, proxy or wrapper.
 
 ## Quick start
 
-**Try GitSense Chat without changing how you work.** You don't need to restart your agents, move them into another application or configure a model proxy.
+**Already working with an agent? Leave it running.**
 
-Copy this prompt into your coding agent's terminal:
+You can keep working in that terminal while another agent installs GitSense Chat. On macOS or Linux, start a separate session and paste this prompt:
 
 ```text
 Get GitSense Chat running locally for me. Check whether `gsc` is installed. If it's missing, review the official install script at https://raw.githubusercontent.com/gitsense/chat/refs/heads/main/install.sh with me. If I approve, use it to install the CLI. Check that `gsc sessions sync start --help` works. If it doesn't, stop and tell me which version I have. Then follow `gsc docs install`. Reuse an existing installation if possible. If a step needs my terminal, tell me exactly what to run. Verify the app opens and give me the local URL. Explain what `gsc sessions sync start -d` indexes and ask before starting it. Leave API keys and model setup for later.
@@ -57,6 +57,20 @@ gsc sessions sync start -d   # Skip if your agent already started it
 ```
 
 The first sync can take a few minutes. Check progress with `gsc sessions sync status`.
+
+### Try it in a session you already have open
+
+Once GitSense Chat is installed and syncing, go back to a supported agent you had running before installation and ask:
+
+```text
+Run gsc sessions guide, then update your Persona.
+```
+
+Your agent can give the session a descriptive title, a summary and an avatar that represents the work you've done together. It can also add tags to help you find related sessions.
+
+Open **Agent sessions** in GitSense Chat to see the updated Persona. In the terminal, use `gsc -r` to find the session by its new title, description or tags.
+
+**No restart. No new session. No agent skills to install.**
 
 <a id="create-your-first-group"></a>
 <details>
