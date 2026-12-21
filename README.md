@@ -17,7 +17,7 @@ You can get started without an API key, proxy or wrapper.
 
 <img src="assets/readme/hero-metrics-play.webp" alt="Four of six agents are selected. The Group lead runs in Pi alongside weather cards for Tokyo, London and New York. The terminals are Herdr App and Rex." width="100%">
 
-<p align="center">Looks like a dashboard? Now watch it become a presentation remote with backups.</p>
+<p align="center">Looks like a dashboard? Now watch it become your presentation team.</p>
 
 ---
 
