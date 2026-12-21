@@ -14,9 +14,11 @@ You can get started without an API key, proxy or wrapper.
 <a id="meet-the-demo-guide"></a>
 <h3 align="center">Six agents. Two terminal apps. One workspace.</h3>
 
-<p align="center">Your agents can do more than you think. See how they work together, even when they're turned off.</p>
+<p align="center">Your agents can do more than you think. See how you can follow and steer them, even after you stop one.</p>
 
 <img src="assets/readme/hero-metrics-play.webp" alt="Four of six agents are selected. The Group lead runs in Pi alongside weather cards for Tokyo, London and New York. The terminals are Herdr App and Rex." width="100%">
+
+<p align="center"><sub>We use weather cards and a short slide deck so every card reads at a glance. The same kind of shared checklist that moves the slides can run a release or migration runbook. Coding examples follow below.</sub></p>
 
 ---
 
@@ -87,7 +89,7 @@ gsc -r
 
 Open the Group in GitSense Chat to see your agents' replies together. New replies appear as the agents save them.
 
-If your sessions already share a tag, go straight to the Group form with `gsc -r --tag weather --group`. Replace `weather` with your tag and review the matches before you press `Enter`.
+If your sessions already share a tag, go straight to the Group form with `gsc -r --tag do-more --group`. Replace `do-more` with your tag and review the matches before you press `Enter`.
 
 Creating a Group doesn't restart your agents or send them instructions. For search and resume commands, see the [CLI session finder guide](https://github.com/gitsense/gsc-cli#find-this-session-again).
 
@@ -110,11 +112,11 @@ In GitSense Chat, each agent in a Group has its own card. You can organize those
 <details>
 <summary>How did the weather demo work?</summary>
 
-In the [weather demo](#weather-demo), six agents run in Herdr App and Rex. They all tagged their sessions `weather`, so we could bring them together in one Group with `gsc -r --tag weather --group`.
+In the [weather demo](#weather-demo), six agents run in Herdr App and Rex. They all tagged their sessions `do-more`. We used `gsc -r --tag do-more --group` to bring them together in a Group called **More than a dashboard**.
 
 We start with four cards selected. In the side panel, we select OpenCode's Nairobi card and a second Pi agent's Rio de Janeiro card. The grid adds a third row. We deselect those two cards and close the panel. Both agents keep running.
 
-The Group lead's card says **Click to see how we work together**. When we do, Pi gives us two choices:
+We select **Click to get started** on the Group lead's card. Pi gives us two choices:
 
 1. **Ask Codex to switch Antigravity to Sydney.** Pi passes your request to Codex, who asks Antigravity to switch cities. Antigravity's card changes from London to Sydney, and Pi confirms the change.
 2. **Ask Claude Code for 7 days of weather in Tokyo.** Claude Code replaces the current temperature with a sortable table and sends Pi the week's high and low.
