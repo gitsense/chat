@@ -353,71 +353,15 @@ Sometimes it's easier to ask an agent to do something. Sometimes it's easier to 
 <a id="bring-them-together"></a>
 <a id="bring-your-agents-together"></a>
 
-### From your terminals to GitSense Chat
-
-Acme Aquarium is updating its ticket prices. Watch how the replies from Claude Code, Codex and Pi in their terminals become links to review changes, ticket choices and an offer to check your selections in GitSense Chat.
-
-<img src="assets/readme/hero-acme-aquarium-play.webp" alt="Video coming soon: Claude Code, Codex and Pi tag their sessions fish. Their terminal replies appear in the Acme Aquarium Group as links, ticket choices and an offer to check your selections." width="100%">
-
-<table>
-  <tr>
-    <td width="33%" valign="top" align="center"><img src="assets/readme/aquarium-group-placeholder.svg" alt="Preview of the three sessions tagged fish in the Group form." width="100%"><br><strong>1. Find the tagged sessions</strong></td>
-    <td width="33%" valign="top" align="center"><img src="assets/readme/aquarium-terminals-placeholder.svg" alt="Claude Code and Codex reply in Rex. Pi replies in Herdr App." width="100%"><br><strong>2. See the terminal replies</strong></td>
-    <td width="33%" valign="top" align="center"><img src="assets/readme/aquarium-cards-placeholder.svg" alt="The same replies appear on cards with a diff link, ticket choices and Pi's offer to check them." width="100%"><br><strong>3. Use those replies in Chat</strong></td>
-  </tr>
-</table>
+<a id="from-your-terminals-to-gitsense-chat"></a>
+<a id="review-and-decide-at-your-own-pace"></a>
+<a id="plan-a-pizza-party"></a>
 
 <a id="ask-your-agent-to-help-you"></a>
 <a id="give-the-work-an-identity-not-just-the-agent"></a>
 <a id="give-your-agents-more-ways-to-answer-and-more-ways-to-ask"></a>
 <a id="how-did-codex-do-that"></a>
 <a id="designed-for-humans-built-for-ai"></a>
-
-**You see checkboxes. Your agents see `choices.md`.** GitSense Chat saves each selection to that file. Pi can review and correct your choices while Codex stays idle.
-
-<details>
-<summary>How we set up the Acme Aquarium Group and reviewed the ticket prices</summary>
-
-We asked Claude Code, Codex and Pi to add the tag `fish`, then opened the [Group form](#create-your-first-group) with `gsc -r --tag fish --group`.
-
-### Review and decide at your own pace
-
-- Claude Code reads Codex's saved reply and collects both agents' changes on one card. Once you [allow actions for the Group](#security), its links open diffs in Zed and pricing history in Numbers without another model call.
-- On Codex's card, select the family pass, reef tour and member discount.
-- Message Pi from its card to check your selections against the pricing policy. Pi clears only the conflicting member discount. Your family pass and reef tour stay selected.
-
-When you're ready, click Codex's Rex button to return to its terminal and say, "I've made my selection." Codex reads the corrected selections and quotes $60 without you retyping them.
-
-Any of the supported agents can write action links or display a file in a reply. In this example, [Pi-Brains](#use-pi-with-pi-brains) lets us message Pi directly from its card.
-
-</details>
-
-<details>
-<summary>How does GitSense Chat turn Markdown into interactive controls?</summary>
-
-Codex replies with a single line pointing to `choices.md`. GitSense Chat displays the file as ticket options and saves your selections back to it.
-
-<a href="assets/readme/aquarium-reply.webp"><img src="assets/readme/aquarium-reply.webp" alt="Codex's terminal reply points to choices.md. GitSense Chat displays the file as checkboxes and saves each selection to the same file." width="100%"></a>
-
-</details>
-
-<details>
-<summary>What else can an agent put in a reply?</summary>
-
-Your agents can use GitSense Markdown to:
-
-- Show you the exact lines of code they want you to review.
-- Let you know when a file changes while you're reading it.
-- Present a form instead of asking you one question at a time.
-- Give you choices that you and your agents can update.
-- Open a diff in your editor or run a command [with your approval](#security).
-- Draw architecture and sequence diagrams with Mermaid.
-
-Ask your agent to run `gsc experts guide gitsense-markdown` to get started.
-
-</details>
-
-<a id="plan-a-pizza-party"></a>
 
 ### Let's plan a pizza party
 
@@ -426,10 +370,6 @@ We're ordering pizza for 12. Ask Antigravity to choose the toppings for a vegeta
 Don't want mushrooms? Uncheck the box.
 
 Click **Add to order**, then ask Pi to have Claude Code and Codex review the order.
-
-<a href="assets/readme/plan-a-pizza-party.webp"><img src="assets/readme/plan-a-pizza-party.webp" alt="Pizza Party planner with agent reviewers, offline Pi cards for toppings and pizza sizes, an approved order for 12 guests and a sortable restaurant table." width="100%"></a>
-
-**Notice "offline" in the bottom-left corner of the Toppings card?** The little Pi badge on the mushroom tells you there's an agent behind it. You can change your selections without keeping that agent running or making a model call.
 
 **Start with [Part 3](assets/readme/pizza-party-part-3.mp4?raw=true) to see us change Antigravity's choices.** Parts 1 and 2 show how we set up the board and invited the agents.
 
@@ -450,6 +390,29 @@ Click **Add to order**, then ask Pi to have Claude Code and Codex review the ord
     <td align="center"><a href="assets/readme/pizza-party-part-3.mp4?raw=true">Download</a> · MP4 · 17.6 MB · 3:23</td>
   </tr>
 </table>
+
+<details>
+<summary>How do you and your agents share the same controls?</summary>
+
+You see checkboxes on the Toppings card. Antigravity can read and update those same selections in GitSense Markdown. When you uncheck mushrooms, GitSense Chat saves the change. **Add to order** uses your revised selections, even while the Pi agent behind the Toppings card is stopped.
+
+</details>
+
+<details>
+<summary>What else can an agent put in a reply?</summary>
+
+Your agents can use GitSense Markdown to:
+
+- Show you the exact lines of code they want you to review.
+- Let you know when a file changes while you're reading it.
+- Present a form instead of asking you one question at a time.
+- Give you choices that you and your agents can update.
+- Open a diff in your editor or run a command [with your approval](#security).
+- Draw architecture and sequence diagrams with Mermaid.
+
+Ask your agent to run `gsc experts guide gitsense-markdown` to get started.
+
+</details>
 
 <a id="part-4-focus-on-what-matters"></a>
 <a id="what-if-the-spreadsheet-itself-was-an-agent"></a>
