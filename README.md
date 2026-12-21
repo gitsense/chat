@@ -2,13 +2,11 @@
 
 **Your agents need context, and so do you.**
 
-GitSense Chat is a local browser workspace where your coding agents can work together and help you decide what needs your attention.
+GitSense Chat is a local browser workspace where your coding agents can coordinate their work and help you decide what needs your attention.
 
-Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your own terminals. Your agents can share what they know and delegate work to each other.
+Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your own terminals, with **[no proxy or wrapper required](#how-gitsense-chat-works)**.
 
 **Your agents can leave you more than answers.** They can give you interactive checklists, sortable tables and links that, with your approval, open files in your editor, run commands or contact another agent. You can use them without restarting the session.
-
-**No proxy or wrapper required.**
 
 ---
 
