@@ -2,11 +2,11 @@
 
 **Your agents need context, and so do you.**
 
-GitSense Chat is a local browser workspace where your coding agents can work together and help you manage their work.
+GitSense Chat is a local browser workspace where your coding agents can work together and help you decide what needs your attention.
 
-Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your own terminals. Your agents can share what they know, delegate work and help you decide what needs your attention.
+Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your own terminals. Your agents can share what they know and delegate work to each other.
 
-**Your agents can still help you when they're offline.** Revisit what an agent told you last week, review its work or use the checklists and tables it left behind without another model call.
+**Your agents can leave you more than answers.** They can give you interactive checklists, sortable tables and links that, with your approval, open files in your editor, run commands or contact another agent. You can use them without restarting the session.
 
 **No proxy or wrapper required.**
 
@@ -387,7 +387,21 @@ Codex replies with a single line pointing to `choices.md`. GitSense Chat display
 
 <a href="assets/readme/aquarium-reply.webp"><img src="assets/readme/aquarium-reply.webp" alt="Codex's terminal reply points to choices.md. GitSense Chat displays the file as checkboxes and saves each selection to the same file." width="100%"></a>
 
-GitSense Markdown also supports sortable tables, source files, diffs and Mermaid diagrams.
+</details>
+
+<details>
+<summary>What else can an agent put in a reply?</summary>
+
+Your agents can use GitSense Markdown to:
+
+- Show you the exact lines of code they want you to review.
+- Let you know when a file changes while you're reading it.
+- Present a form instead of asking you one question at a time.
+- Give you choices that you and your agents can update.
+- Open a diff in your editor or run a command [with your approval](#security).
+- Draw architecture and sequence diagrams with Mermaid.
+
+Ask your agent to run `gsc experts guide gitsense-markdown` to get started.
 
 </details>
 
