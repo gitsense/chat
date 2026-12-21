@@ -12,13 +12,11 @@ You can get started without an API key, proxy or wrapper.
 
 <a id="weather-demo"></a>
 <a id="meet-the-demo-guide"></a>
-<h3 align="center">Six agents. Two terminal apps. One workspace.</h3>
+<h3 align="center">Same agents. Same terminals. More ways to work.</h3>
 
-<p align="center">Your agents can do more than you think. See how you can follow and steer them, even after you stop one.</p>
+<p align="center">See how you can follow and steer six agents across two terminal apps, even after you stop one.</p>
 
 <img src="assets/readme/hero-metrics-play.webp" alt="Four of six agents are selected. The Group lead runs in Pi alongside weather cards for Tokyo, London and New York. The terminals are Herdr App and Rex." width="100%">
-
-<p align="center"><sub>We use weather cards and a short slide deck so every card reads at a glance. The same kind of shared checklist that moves the slides can run a release or migration runbook. Coding examples follow below.</sub></p>
 
 ---
 
