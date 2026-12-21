@@ -154,7 +154,13 @@ The other agents don't need to run or repeat themselves. Your lead uses tokens t
 
 ### Meet the demo guide
 
-You'll see this guide in the demos that follow. It's an agent, too.
+**Your coding agents can help you with more than code.**
+
+Need help with a presentation? Ask your agent to help you plan it, then turn its reply into an interactive guide.
+
+That's what we did for the demos that follow. We can check off steps, copy prompts and open supporting documents, even when the agent isn't running.
+
+**When we know exactly what should happen next, we click. When we need help deciding, we chat.**
 
 <img src="assets/readme/demo-guide-placeholder.svg" alt="Video coming soon: Pi has stopped in Herdr App, but you can still use its checklist in GitSense Chat." width="100%">
 
