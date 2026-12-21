@@ -21,6 +21,15 @@ You can get started without an API key, proxy or wrapper.
 
 ---
 
+<a id="meet-the-demo-guide"></a>
+<h3 align="center">Beyond coding. Better demos and presentations.</h3>
+
+<p align="center">Live demos are no joke. Even your backup can use a backup.</p>
+
+<img src="assets/readme/demo-guide-placeholder.svg" alt="Video coming soon: Five agents help with a Keynote presentation. Check in with Pi, your backup, then switch back to Claude Code's guide to advance the slides." width="100%">
+
+---
+
 <p align="center"><a href="#quick-start">Quick start</a> · <a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
 
 ## Quick start
@@ -151,17 +160,6 @@ gsc buddy mirror project --session-ids <card-id>,<card-id>
 The other agents don't need to run or repeat themselves. Your lead uses tokens to review their replies. For the full instructions, ask your agent to run `gsc experts guide group-collaboration`.
 
 </details>
-
-<a id="meet-the-demo-guide"></a>
-<h3 align="center">One agent. Better presentations.</h3>
-
-<p align="center">Click <strong>Next slide</strong> to advance Keynote. When you want to skip ahead, ask Claude Code, "What are my options from here?"</p>
-
-<img src="assets/readme/demo-guide-placeholder.svg" alt="Video coming soon: Keynote shows quarterly sales on the left. On the right, Claude Code offers a choice of slides in GitSense Chat above its terminal in Rex." width="100%">
-
-<p align="center"><strong>Click when you know what you want. Chat when you need help.</strong></p>
-
-You'll see us use a similar guide in the demos that follow. We check off steps, copy prompts and open supporting documents, even when the agent isn't running.
 
 ## Scale your attention
 
