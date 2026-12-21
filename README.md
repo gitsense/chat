@@ -152,17 +152,16 @@ The other agents don't need to run or repeat themselves. Your lead uses tokens t
 
 </details>
 
-### Meet the demo guide
+<a id="meet-the-demo-guide"></a>
+<h3 align="center">One agent. Better presentations.</h3>
 
-**Your coding agents can help you with more than code.**
+<p align="center">Click <strong>Next slide</strong> to advance Keynote. When you want to skip ahead, ask Claude Code, "What are my options from here?"</p>
 
-Need help with a presentation? Ask your agent to help you plan it, then turn its reply into an interactive guide.
+<img src="assets/readme/demo-guide-placeholder.svg" alt="Video coming soon: Keynote shows quarterly sales on the left. On the right, Claude Code offers a choice of slides in GitSense Chat above its terminal in Rex." width="100%">
 
-That's what we did for the demos that follow. We can check off steps, copy prompts and open supporting documents, even when the agent isn't running.
+<p align="center"><strong>Click when you know what you want. Chat when you need help.</strong></p>
 
-**When we know exactly what should happen next, we click. When we need help deciding, we chat.**
-
-<img src="assets/readme/demo-guide-placeholder.svg" alt="Video coming soon: Pi has stopped in Herdr App, but you can still use its checklist in GitSense Chat." width="100%">
+You'll see us use a similar guide in the demos that follow. We check off steps, copy prompts and open supporting documents, even when the agent isn't running.
 
 ## Scale your attention
 
