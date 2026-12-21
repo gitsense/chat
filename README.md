@@ -14,7 +14,7 @@ You can get started without an API key, proxy or wrapper.
 <a id="meet-the-demo-guide"></a>
 <h3 align="center">Same agents. Same terminals. More ways to work.</h3>
 
-<p align="center">See how you can follow and steer six agents across two terminal apps, even after you stop one.</p>
+<p align="center">Follow and steer six agents across two terminal apps. Stop an agent and keep using the controls it created.</p>
 
 <img src="assets/readme/hero-metrics-play.webp" alt="Four of six agents are selected. The Group lead runs in Pi alongside weather cards for Tokyo, London and New York. The terminals are Herdr App and Rex." width="100%">
 
