@@ -6,7 +6,7 @@ GitSense Chat is a local browser workspace where your coding agents can coordina
 
 **Keep working the way you do today.** Leave Claude Code, Codex, Pi, Antigravity and OpenCode running in your own terminals. GitSense Chat [reads the sessions they already save](#how-gitsense-chat-works), including those from before you installed it.
 
-You can get started without an API key, proxy or wrapper.
+Start without an API key, proxy or wrapper.
 
 ---
 
@@ -14,7 +14,7 @@ You can get started without an API key, proxy or wrapper.
 <a id="meet-the-demo-guide"></a>
 <h3 align="center">Let your agents help you manage your agents.</h3>
 
-<p align="center">Watch a personal AI assistant follow six coding agents across two terminal apps, keep you informed and help you steer their work.</p>
+<p align="center"><strong>Turn one of your agents into a personal AI assistant.</strong> Watch it follow six coding agents across two terminal apps, keep you informed and help you steer their work.</p>
 
 <img src="assets/readme/hero-metrics-play.webp" alt="Four of six agents are selected. The Group lead runs in Pi alongside weather cards for Tokyo, London and New York. The terminals are Herdr App and Rex." width="100%">
 
