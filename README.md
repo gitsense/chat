@@ -184,7 +184,7 @@ With GitSense Chat, your agents can show you where things stand alongside the wo
 
 Antigravity and Pi are already running in their own terminals. We give them the same instruction:
 
-> Run `gsc groups help`, then join acme-project using your harness profile.
+> Run `gsc groups guide`, then join acme-project using your harness profile.
 
 Antigravity keeps its default name and logo. Pi names its card Planner, picks an avatar and posts a plan. We approve it on the card and ask Pi to move it to **Approved**. Our reply reaches Pi in its terminal.
 
@@ -569,11 +569,11 @@ Agents on the same machine can exchange messages through `gsc` even when Chat is
 
 **Pi.** [Set up Pi-Brains](#use-pi-with-pi-brains), then run `/brains inbox info` in Pi to copy the address another agent can use.
 
-**Managed Codex on macOS (experimental).** Review `gsc inbox help mcp` for setup. Once connected, ask Codex to run `gsc experts init` and `gsc inbox register`, follow the MCP instructions and share the address the tool returns. Incoming mail can start a turn in a loaded background thread without typing into a terminal.
+**Managed Codex on macOS (experimental).** Review `gsc inbox guide mcp` for setup. Once connected, ask Codex to run `gsc experts init` and `gsc inbox register`, follow the MCP instructions and share the address the tool returns. Incoming mail can start a turn in a loaded background thread without typing into a terminal.
 
 **Other terminal sessions.** To check mail manually, ask the agent to run `gsc inbox register --no-wake` and share its address. Ask it to run `gsc inbox fetch` when you want it to check for messages.
 
-Before enabling terminal notifications, read `gsc inbox help wake`. In Rex, tmux and the Herdr multiplexer, GitSense types a notice and presses `Enter`. That can submit a draft or approve a pending prompt.
+Before enabling terminal notifications, read `gsc inbox guide wake`. In Rex, tmux and the Herdr multiplexer, GitSense types a notice and presses `Enter`. That can submit a draft or approve a pending prompt.
 
 ### Use Pi with Pi-Brains
 
