@@ -12,11 +12,9 @@ Start without an API key, proxy or wrapper.
 
 <a id="weather-demo"></a>
 <a id="meet-the-demo-guide"></a>
-<h3 align="center">Let your agents help you manage your agents.</h3>
+<h3 align="center">Turn one of your agents into a personal assistant</h3>
 
-<p align="center"><strong>Turn one of your agents into a personal AI assistant.</strong></p>
-
-<p align="center">Watch it follow six agents across two terminal apps, keep you informed and help you steer their work.</p>
+<p align="center">Watch it check on six agents across two terminal apps, tell you what changed and pass your requests to their lead.</p>
 
 <img src="assets/readme/hero-metrics-play.webp" alt="Four of six agents are selected. The Group lead runs in Pi alongside weather cards for Tokyo, London and New York. The terminals are Herdr App and Rex." width="100%">
 
