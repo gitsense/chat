@@ -14,7 +14,7 @@ Start without an API key, proxy or wrapper.
 <a id="meet-the-demo-guide"></a>
 <h3 align="center">A good assistant respects your attention and your tokens</h3>
 
-<p align="center">Turn one of your agents into a personal assistant. Watch it help you manage six agents across two terminal apps.</p>
+<p align="center">Make one of your agents your personal assistant. Watch it help you manage six agents across two terminal apps.</p>
 
 <img src="assets/readme/hero-metrics-play.webp" alt="Four of six agents are selected. The Group lead runs in Pi alongside weather cards for Tokyo, London and New York. The terminals are Herdr App and Rex." width="100%">
 
