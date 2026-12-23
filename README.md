@@ -30,7 +30,7 @@ Here are a few moments from the video, so you can jump to the part that interest
   <tr>
     <td width="70%" valign="middle">
       <strong>Talk to your data.</strong><br><br>
-      Claude Code replies with one line, and you get a table. Sort it, ask questions about it and open the answers in Numbers.
+      Watch Claude Code respond with a table you can sort. Ask it questions about the data, then open the answers in Numbers. In its terminal, that table is a single line.
     </td>
     <td width="30%" valign="middle">
       <a href="assets/readme/highlight-talk-to-your-data.webp"><img src="assets/readme/highlight-talk-to-your-data.webp" alt="Talk to your data: screenshot coming soon." width="100%"></a>
