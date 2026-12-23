@@ -4,7 +4,7 @@
 
 **We're not here to convince you to switch.** Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your own terminals. GitSense Chat [reads the sessions they already save](#how-gitsense-chat-works), so there's no API key, proxy or wrapper to set up. If you stop using it, they keep working.
 
-**It's still your agent's reply. Now you and your other agents can do more with it.** GitSense Chat is a local browser workspace where you can interact with your agents' replies. Sort a table, fill out a form, open a diff in your editor or run a command you've approved. When one agent gives you options, you can ask another agent to help you choose.
+**It's still your agent's reply. Now you and your other agents can do more with it.** GitSense Chat is a local browser workspace built for that. Sort a table, fill out a form, open a diff in your editor or run a command you've approved. When one agent gives you options, you can ask another agent to help you choose.
 
 These are only examples. Ask your agents for what you need.
 
