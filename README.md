@@ -29,6 +29,15 @@ Here are a few moments from the video, so you can jump to the part that interest
 <table>
   <tr>
     <td width="70%" valign="middle">
+      <strong>Not just for code.</strong><br><br>
+      Watch me run a slide presentation from a checklist. I start with OpenCode and switch to Pi halfway, without losing my place. Each tick moves the slides without a model call.
+    </td>
+    <td width="30%" valign="middle">
+      <a href="assets/readme/highlight-not-just-code.webp"><img src="assets/readme/highlight-not-just-code.webp" alt="Not just for code: screenshot coming soon." width="100%"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="70%" valign="middle">
       <strong>Talk to your data.</strong><br><br>
       Watch Claude Code respond with a table you can sort. Ask it questions about the data, then open the answers in Numbers. In its terminal, that table is a single line.
     </td>
@@ -52,15 +61,6 @@ Here are a few moments from the video, so you can jump to the part that interest
     </td>
     <td width="30%" valign="middle">
       <a href="assets/readme/highlight-your-tools.webp"><img src="assets/readme/highlight-your-tools.webp" alt="Your tools, your muscle memory: screenshot coming soon." width="100%"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="70%" valign="middle">
-      <strong>Not just for code.</strong><br><br>
-      Watch me run a slide presentation from a checklist. I start with OpenCode and switch to Pi halfway, without losing my place. Each tick moves the slides without a model call.
-    </td>
-    <td width="30%" valign="middle">
-      <a href="assets/readme/highlight-not-just-code.webp"><img src="assets/readme/highlight-not-just-code.webp" alt="Not just for code: screenshot coming soon." width="100%"></a>
     </td>
   </tr>
   <tr>
