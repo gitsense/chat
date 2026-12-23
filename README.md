@@ -4,7 +4,9 @@
 
 **We're not here to convince you to switch.** Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your own terminals. GitSense Chat [reads the sessions they already save](#how-gitsense-chat-works), so there's no API key, proxy or wrapper to set up. If you stop using it, they keep working.
 
-**It's still your agent's reply. Now you and your other agents can do more with it.** GitSense Chat is a local browser workspace where you can sort a table, fill out a form or open a diff in your editor. When one agent gives you options, you can ask another agent to help you choose.
+**It's still your agent's reply. Now you and your other agents can do more with it.** GitSense Chat is a local browser workspace where you can interact with your agents' replies. Sort a table, fill out a form, open a diff in your editor or run a command you've approved. When one agent gives you options, you can ask another agent to help you choose.
+
+These are only examples. Ask your agents for what you need.
 
 ---
 
@@ -73,7 +75,7 @@ Here are a few moments from the video, so you can jump to the part that interest
   <tr>
     <td width="70%" valign="middle">
       <strong>Free up memory.</strong><br><br>
-      Quit an agent and keep using its last reply. The links it left can still put your other agents to work, because those links run local commands.
+      Quit an agent and keep using its last reply. The links it left can still put your other agents to work, because those links run local commands you've approved.
     </td>
     <td width="30%" valign="middle">
       <a href="assets/readme/highlight-free-up-memory.webp"><img src="assets/readme/highlight-free-up-memory.webp" alt="Free up memory: screenshot coming soon." width="100%"></a>
