@@ -56,11 +56,11 @@ Here are a few moments from the video, so you can jump to the part that interest
   </tr>
   <tr>
     <td width="70%" valign="middle">
-      <strong>Switch agents midway.</strong><br><br>
-      Start a checklist with OpenCode and finish it with Pi. Both show the same steps, so you don't lose your place.
+      <strong>Not just for code.</strong><br><br>
+      Watch me run a slide presentation from a checklist. I start with OpenCode and switch to Pi halfway, without losing my place. Each tick moves the slides without a model call.
     </td>
     <td width="30%" valign="middle">
-      <a href="assets/readme/highlight-switch-agents.webp"><img src="assets/readme/highlight-switch-agents.webp" alt="Switch agents midway: screenshot coming soon." width="100%"></a>
+      <a href="assets/readme/highlight-not-just-code.webp"><img src="assets/readme/highlight-not-just-code.webp" alt="Not just for code: screenshot coming soon." width="100%"></a>
     </td>
   </tr>
   <tr>
