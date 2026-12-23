@@ -30,7 +30,7 @@ There's no API key, proxy or wrapper to set up. GitSense Chat [reads the session
 
 **Get a second opinion.** When Codex has questions for you, ask Pi to help you answer them. It suggests answers and explains why. You change what you like, then click **Approve**.
 
-**Use your own editor.** Open an agent's code or its latest changes with one click. The video uses Zed, and there are setups for VS Code and Cursor too.
+**Your tools, your muscle memory.** Your agents stay in your terminals, and their work opens in the apps you already know. One click takes you from a card to your editor, diff tool or spreadsheet. The video uses Zed and Numbers, and there are setups for VS Code and Cursor too.
 
 **Switch agents midway.** Start a checklist with OpenCode and finish it with Pi. Both show the same steps, so you don't lose your place.
 
