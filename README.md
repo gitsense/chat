@@ -14,7 +14,7 @@ There's no API key, proxy or wrapper to set up. GitSense Chat [reads the session
 <a id="meet-the-demo-guide"></a>
 <h3 align="center">Six agents. Two terminal apps. One personal assistant.</h3>
 
-<p align="center">On the left, six agents are running in two terminal apps. On the right, four of them appear as cards in GitSense Chat. Watch my personal assistant, a seventh agent folded away in the side panel, help me work with them.</p>
+<p align="center">On the left, six agents in their own terminals. On the right, four of them as cards in GitSense Chat. Watch my personal assistant, a seventh agent folded away in the side panel, help me work with them.</p>
 
 <img src="assets/readme/hero-metrics-play.webp" alt="Four of six agents are selected. The Group lead runs in Pi alongside weather cards for Tokyo, London and New York. The terminals are Herdr App and Rex." width="100%">
 
