@@ -4,7 +4,7 @@
 
 **We're not here to convince you to switch.** Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your own terminals. They don't run through GitSense Chat, so if you stop using it, they keep working.
 
-We're here to give you more options. GitSense Chat is a local browser workspace where an agent's reply can become something you and your other agents work with together. They can help you read, answer and pass things along.
+We're here to give you more options. GitSense Chat is a local browser workspace where an agent's reply can become something you and your other agents work with together.
 
 There's no API key, proxy or wrapper to set up. GitSense Chat [reads the sessions your agents already save](#how-gitsense-chat-works).
 
@@ -28,7 +28,7 @@ There's no API key, proxy or wrapper to set up. GitSense Chat [reads the session
   <tr>
     <td width="70%" valign="middle">
       <strong>Save tokens.</strong><br><br>
-      Ask your assistant to tell you when something happens. A small script keeps watch and messages it when it's time, so no tokens are spent waiting. Run <code>gsc loops guide</code> to see how it works.
+      Ask your assistant to tell you when something happens. A small script keeps watch and messages it when it's time, so no tokens are spent waiting. Have your agent run <code>gsc loops guide</code> to learn how.
     </td>
     <td width="30%" valign="middle">
       <a href="assets/readme/highlight-save-tokens.webp"><img src="assets/readme/highlight-save-tokens.webp" alt="Save tokens: screenshot coming soon." width="100%"></a>
@@ -73,7 +73,7 @@ There's no API key, proxy or wrapper to set up. GitSense Chat [reads the session
   <tr>
     <td width="70%" valign="middle">
       <strong>Free up memory.</strong><br><br>
-      Quit an agent and keep using its last reply. The links it left can still put your other agents to work, because they run on your computer.
+      Quit an agent and keep using its last reply. The links it left can still put your other agents to work, because those links run local commands.
     </td>
     <td width="30%" valign="middle">
       <a href="assets/readme/highlight-free-up-memory.webp"><img src="assets/readme/highlight-free-up-memory.webp" alt="Free up memory: screenshot coming soon." width="100%"></a>
