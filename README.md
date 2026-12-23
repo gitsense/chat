@@ -27,15 +27,6 @@ There's no API key, proxy or wrapper to set up. GitSense Chat [reads the session
 <table>
   <tr>
     <td width="70%" valign="middle">
-      <strong>Save tokens.</strong><br><br>
-      Ask your assistant to tell you when something happens. A small script keeps watch and messages it when it's time, so no tokens are spent waiting. Have your agent run <code>gsc loops guide</code> to learn how.
-    </td>
-    <td width="30%" valign="middle">
-      <a href="assets/readme/highlight-save-tokens.webp"><img src="assets/readme/highlight-save-tokens.webp" alt="Save tokens: screenshot coming soon." width="100%"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="70%" valign="middle">
       <strong>Talk to your data.</strong><br><br>
       Claude Code replies with one line, and you get a table. Sort it, ask questions about it and open the answers in Numbers.
     </td>
@@ -68,6 +59,15 @@ There's no API key, proxy or wrapper to set up. GitSense Chat [reads the session
     </td>
     <td width="30%" valign="middle">
       <a href="assets/readme/highlight-switch-agents.webp"><img src="assets/readme/highlight-switch-agents.webp" alt="Switch agents midway: screenshot coming soon." width="100%"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="70%" valign="middle">
+      <strong>Save tokens.</strong><br><br>
+      Ask your assistant to tell you when something happens. A small script keeps watch and messages it when it's time, so no tokens are spent waiting. Have your agent run <code>gsc loops guide</code> to learn how.
+    </td>
+    <td width="30%" valign="middle">
+      <a href="assets/readme/highlight-save-tokens.webp"><img src="assets/readme/highlight-save-tokens.webp" alt="Save tokens: screenshot coming soon." width="100%"></a>
     </td>
   </tr>
   <tr>
