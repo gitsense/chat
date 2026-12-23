@@ -1,20 +1,20 @@
 # GitSense Chat
 
-**Keep working the way that makes sense to you. Give your agents more ways to help you.**
+**Keep the agents you have. Give them more ways to help you.**
 
-The more agents you run, the more there is to read, answer and pass along. Let your agents help you with that too.
+**We're not here to convince you to switch.** Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your own terminals. They don't run through GitSense Chat, so if you stop using it, they keep working.
 
-GitSense Chat is a local browser workspace where an agent's reply can become something you and your other agents work with together.
+We're here to give you more options. GitSense Chat is a local browser workspace where an agent's reply can become something you and your other agents work with together. They can help you read, answer and pass things along.
 
-Claude Code, Codex, Pi, Antigravity and OpenCode stay in your own terminals. GitSense Chat [reads the sessions they already save](#how-gitsense-chat-works), so you can start without an API key, proxy or wrapper.
+There's no API key, proxy or wrapper to set up. GitSense Chat [reads the sessions your agents already save](#how-gitsense-chat-works).
 
 ---
 
 <a id="weather-demo"></a>
 <a id="meet-the-demo-guide"></a>
-<h3 align="center">See what else your agents can do for you</h3>
+<h3 align="center">Six agents. Two terminal apps. One personal assistant.</h3>
 
-<p align="center">Each card below is an agent. Together, they're a Group. Watch my personal assistant, which is also an agent, help me work with six of them across two terminal apps.</p>
+<p align="center">Each card below is an agent. Together, they're a Group, and four of the six are showing here. Watch my personal assistant, a seventh agent, help me keep track of them and decide what to do next.</p>
 
 <img src="assets/readme/hero-metrics-play.webp" alt="Four of six agents are selected. The Group lead runs in Pi alongside weather cards for Tokyo, London and New York. The terminals are Herdr App and Rex." width="100%">
 
