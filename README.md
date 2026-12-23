@@ -24,20 +24,17 @@ There's no API key, proxy or wrapper to set up. GitSense Chat [reads the session
 
 ### Too long, didn't watch
 
-**I asked one agent to help me answer two others.**<br>
-Codex and Antigravity gave me options. My assistant filled in both forms and explained its choices. I changed one and approved the rest.
+**Save tokens.** Ask your assistant to tell you when something happens. A small script keeps watch and messages it when it's time, so no tokens are spent waiting. Run `gsc loops guide` to see how it works.
 
-**My agent replied with one line. I got a table I could sort.**<br>
-I asked Claude Code questions about the data and opened its answers in Numbers.
+**Talk to your data.** Claude Code replies with one line, and you get a table. Sort it, ask questions about it and open the answers in Numbers.
 
-**My assistant kept watch without spending a single token waiting.**<br>
-I asked it to tell me what was next when I finished my slides. A script checked my progress every two seconds and notified my assistant when I was done.
+**Get a second opinion.** When Codex has questions for you, ask Pi to help you answer them. It suggests answers and explains why. You change what you like, then click **Approve**.
 
-**I switched agents halfway through my presentation without losing my place.**<br>
-I started on OpenCode's card and finished on Pi's. Both showed the same checklist.
+**Use your own editor.** Open an agent's code or its latest changes with one click. The video uses Zed, and there are setups for VS Code and Cursor too.
 
-**I quit my Group lead, then used its last reply to put three other agents to work.**<br>
-Its links run on my computer, so they didn't need the lead.
+**Switch agents midway.** Start a checklist with OpenCode and finish it with Pi. Both show the same steps, so you don't lose your place.
+
+**Free up memory.** Quit an agent and keep using its last reply. The links it left can still put your other agents to work, because they run on your computer.
 
 ## Quick start
 
