@@ -24,17 +24,62 @@ There's no API key, proxy or wrapper to set up. GitSense Chat [reads the session
 
 ### Too long, didn't watch
 
-**Save tokens.** Ask your assistant to tell you when something happens. A small script keeps watch and messages it when it's time, so no tokens are spent waiting. Run `gsc loops guide` to see how it works.
-
-**Talk to your data.** Claude Code replies with one line, and you get a table. Sort it, ask questions about it and open the answers in Numbers.
-
-**Get a second opinion.** When Codex has questions for you, ask Pi to help you answer them. It suggests answers and explains why. You change what you like, then click **Approve**.
-
-**Your tools, your muscle memory.** Your agents stay in your terminals, and their work opens in the apps you already know. One click takes you from a card to your editor, diff tool or spreadsheet. The video uses Zed and Numbers, and there are setups for VS Code and Cursor too.
-
-**Switch agents midway.** Start a checklist with OpenCode and finish it with Pi. Both show the same steps, so you don't lose your place.
-
-**Free up memory.** Quit an agent and keep using its last reply. The links it left can still put your other agents to work, because they run on your computer.
+<table>
+  <tr>
+    <td width="70%" valign="middle">
+      <strong>Save tokens.</strong><br><br>
+      Ask your assistant to tell you when something happens. A small script keeps watch and messages it when it's time, so no tokens are spent waiting. Run <code>gsc loops guide</code> to see how it works.
+    </td>
+    <td width="30%" valign="middle">
+      <a href="assets/readme/highlight-save-tokens.webp"><img src="assets/readme/highlight-save-tokens.webp" alt="Save tokens: screenshot coming soon." width="100%"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="70%" valign="middle">
+      <strong>Talk to your data.</strong><br><br>
+      Claude Code replies with one line, and you get a table. Sort it, ask questions about it and open the answers in Numbers.
+    </td>
+    <td width="30%" valign="middle">
+      <a href="assets/readme/highlight-talk-to-your-data.webp"><img src="assets/readme/highlight-talk-to-your-data.webp" alt="Talk to your data: screenshot coming soon." width="100%"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="70%" valign="middle">
+      <strong>Get a second opinion.</strong><br><br>
+      When Codex has questions for you, ask Pi to help you answer them. It suggests answers and explains why. You change what you like, then click <strong>Approve</strong>.
+    </td>
+    <td width="30%" valign="middle">
+      <a href="assets/readme/highlight-second-opinion.webp"><img src="assets/readme/highlight-second-opinion.webp" alt="Get a second opinion: screenshot coming soon." width="100%"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="70%" valign="middle">
+      <strong>Your tools, your muscle memory.</strong><br><br>
+      Your agents stay in your terminals, and their work opens in the apps you already know. One click takes you from a card to your editor, diff tool or spreadsheet. The video uses Zed and Numbers, and there are setups for VS Code and Cursor too.
+    </td>
+    <td width="30%" valign="middle">
+      <a href="assets/readme/highlight-your-tools.webp"><img src="assets/readme/highlight-your-tools.webp" alt="Your tools, your muscle memory: screenshot coming soon." width="100%"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="70%" valign="middle">
+      <strong>Switch agents midway.</strong><br><br>
+      Start a checklist with OpenCode and finish it with Pi. Both show the same steps, so you don't lose your place.
+    </td>
+    <td width="30%" valign="middle">
+      <a href="assets/readme/highlight-switch-agents.webp"><img src="assets/readme/highlight-switch-agents.webp" alt="Switch agents midway: screenshot coming soon." width="100%"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="70%" valign="middle">
+      <strong>Free up memory.</strong><br><br>
+      Quit an agent and keep using its last reply. The links it left can still put your other agents to work, because they run on your computer.
+    </td>
+    <td width="30%" valign="middle">
+      <a href="assets/readme/highlight-free-up-memory.webp"><img src="assets/readme/highlight-free-up-memory.webp" alt="Free up memory: screenshot coming soon." width="100%"></a>
+    </td>
+  </tr>
+</table>
 
 ## Quick start
 
