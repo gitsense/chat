@@ -1,26 +1,43 @@
 # GitSense Chat
 
-**Your agents need context, and so do you.**
+**Keep working the way that makes sense to you. Give your agents more ways to help you.**
 
-GitSense Chat is a local browser workspace where your coding agents can coordinate their work and help you decide what needs your attention.
+The more agents you run, the more there is to read, answer and pass along. Let your agents help you with that too.
 
-**Keep working the way you do today.** Leave Claude Code, Codex, Pi, Antigravity and OpenCode running in your own terminals. GitSense Chat [reads the sessions they already save](#how-gitsense-chat-works), including those from before you installed it.
+GitSense Chat is a local browser workspace where an agent's reply can become something you and your other agents work with together.
 
-Start without an API key, proxy or wrapper.
+Claude Code, Codex, Pi, Antigravity and OpenCode stay in your own terminals. GitSense Chat [reads the sessions they already save](#how-gitsense-chat-works), so you can start without an API key, proxy or wrapper.
 
 ---
 
 <a id="weather-demo"></a>
 <a id="meet-the-demo-guide"></a>
-<h3 align="center">A good assistant respects your attention and your tokens</h3>
+<h3 align="center">See what else your agents can do for you</h3>
 
-<p align="center">Make one of your agents your personal assistant. Watch it help you manage six agents across two terminal apps.</p>
+<p align="center">Each card below is an agent. Together, they're a Group. Watch my personal assistant, which is also an agent, help me work with six of them across two terminal apps.</p>
 
 <img src="assets/readme/hero-metrics-play.webp" alt="Four of six agents are selected. The Group lead runs in Pi alongside weather cards for Tokyo, London and New York. The terminals are Herdr App and Rex." width="100%">
 
 ---
 
 <p align="center"><a href="#quick-start">Quick start</a> · <a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
+
+### Too long, didn't watch
+
+**I asked one agent to help me answer two others.**<br>
+Codex and Antigravity gave me options. My assistant filled in both forms and explained its choices. I changed one and approved the rest.
+
+**My agent replied with one line. I got a table I could sort.**<br>
+I asked Claude Code questions about the data and opened its answers in Numbers.
+
+**My assistant kept watch without spending a single token waiting.**<br>
+I asked it to tell me what was next when I finished my slides. A script checked my progress every two seconds and notified my assistant when I was done.
+
+**I switched agents halfway through my presentation without losing my place.**<br>
+I started on OpenCode's card and finished on Pi's. Both showed the same checklist.
+
+**I quit my Group lead, then used its last reply to put three other agents to work.**<br>
+Its links run on my computer, so they didn't need the lead.
 
 ## Quick start
 
