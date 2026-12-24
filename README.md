@@ -10,15 +10,17 @@ Prefer the desktop versions of Claude and Codex? You can message both, follow th
 
 <img src="assets/readme/desktop-agents-preview.svg" alt="Preview layout for the upcoming composite screenshot: Claude Desktop and Codex Desktop on either side of GitSense Chat, with both sessions visible together." width="100%">
 
-Our goal isn't to replace your terminals or desktop apps. It's to give the agents you already use more ways to help you.
-
-GitSense Chat can turn an existing agent session into something more. Like a remote control, a table you can sort or a form another agent can help you fill out.
+Our goal isn't to replace your terminals or desktop apps. It's to give the agents you already use more ways to help you. For example, a single reply can become a remote control, a table you can sort or a form another agent can help you fill out.
 
 <h3 align="center">Three coding agents. One is my personal assistant.</h3>
 
-My assistant, Pi, brings Claude Code and Codex together to help me run a presentation. Halfway through, I ask Claude Code for the weather. I finish the presentation with Codex, right where I left off.
+Having all your agents in one place is helpful. Having one of them help you manage the others is even better.
+
+Watch how I use Pi as my personal assistant to work with Claude Code and Codex.
 
 <p align="center"><em>Short video coming soon.</em></p>
+
+Need more help? [See how a Group lead can coordinate the work for you.](#weather-demo)
 
 **Your agents don't change. How you work with them can.**
 
