@@ -10,7 +10,7 @@ Prefer the desktop versions of Claude and Codex? You can message both, follow th
 
 <img src="assets/readme/desktop-agents-preview.svg" alt="Preview layout for the upcoming composite screenshot: Claude Desktop and Codex Desktop on either side of GitSense Chat, with both sessions visible together." width="100%">
 
-You can reply directly in GitSense Chat or continue the conversation where you started it.
+Our goal isn't to replace your terminals or desktop apps. It's to give the agents you already use more ways to help you.
 
 GitSense Chat can turn an existing agent session into something more. Like a remote control, a table you can sort or a form another agent can help you fill out.
 
