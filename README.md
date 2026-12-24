@@ -2,9 +2,11 @@
 
 **Give your agents more ways to help you. Even after you quit them.**
 
-GitSense Chat is a local browser workspace for you and the coding agents you already use. Your agents can help you keep track of who's doing what, what's changed and what needs your attention.
+GitSense Chat is a local browser workspace for you and the coding agents you already use. Your agents can work together even when they're running in different terminals or desktop apps. They can help you keep track of who's doing what, what's changed and what needs your attention.
 
-It can turn an existing agent session into something more. Like a remote control or a checklist you and your agents can update together.
+GitSense Chat can turn an existing agent session into something more. Like a remote control, a table you can sort or a form another agent can help you fill out.
+
+You can reply directly in GitSense Chat or continue the conversation where you started it.
 
 <h3 align="center">Three coding agents. One is my personal assistant.</h3>
 
