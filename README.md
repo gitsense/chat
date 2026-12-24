@@ -8,10 +8,6 @@ It can turn the same reply you see in your terminal into something more. Like a 
 
 <p align="center"><strong>One agent. One reply. Six slides.</strong><br><em>Short video coming soon.</em></p>
 
-[Install GitSense Chat](#quick-start), then ask your agent to run `gsc experts init` and tell it what you have in mind. Your agent can help you work out the details.
-
-For more ideas, [watch the demo](#weather-demo) or [jump to the highlights](#too-long-didnt-watch).
-
 **Your agents don't change. How you work with them can.**
 
 Keep running Claude Code, Codex, Pi, Antigravity and OpenCode in your terminal of choice. GitSense Chat [reads the sessions they already save](#how-gitsense-chat-works), including those from before you installed it. There's no API key, proxy or wrapper to set up.
@@ -145,6 +141,8 @@ Your agent can give the session a descriptive title, a summary and an avatar tha
 Open **Agent sessions** in GitSense Chat to see the updated Persona. In the terminal, use `gsc -r` to find the session by its new title, description or tags.
 
 **No restart. No new session. No agent skills to install.**
+
+To try something of your own, ask your agent to run `gsc experts init` and tell it what you have in mind. Your agent can help you work out the details.
 
 <a id="create-your-first-group"></a>
 <details>
