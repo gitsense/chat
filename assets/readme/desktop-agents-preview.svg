@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="720" viewBox="0 0 1920 720" role="img" aria-labelledby="title desc">
+  <title id="title">Claude Desktop. Codex Desktop. One view.</title>
+  <desc id="desc">Placeholder for a composite screenshot. The center window shows both desktop sessions in GitSense Chat.</desc>
+  <defs>
+    <g id="window">
+      <rect width="464" height="472" rx="20" fill="#fff" stroke="#c3ceda" stroke-width="2"/>
+      <path d="M0 62H464" stroke="#dbe3ec" stroke-width="2"/>
+      <g fill="#bbc7d6"><circle cx="32" cy="31" r="8"/><circle cx="60" cy="31" r="8"/><circle cx="88" cy="31" r="8"/></g>
+    </g>
+    <g id="chat">
+      <rect width="388" height="356" rx="16" fill="#f7f9fc" stroke="#cbd5e1" stroke-width="2"/>
+      <path d="M45 191H331M45 227H267M45 263H303" stroke="#dbe3ec" stroke-width="15" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <rect width="1920" height="720" rx="24" fill="#eef3f8"/>
+  <use href="#window" x="40" y="100"/>
+  <use href="#window" x="1416" y="100"/>
+  <rect x="528" y="60" width="864" height="552" rx="22" fill="#fff" stroke="#9eb3ce" stroke-width="3"/>
+  <use href="#chat" x="560" y="200"/>
+  <use href="#chat" x="972" y="200"/>
+  <g font-family="Helvetica Neue, Arial, sans-serif" text-anchor="middle" fill="#1b314b" font-size="40" font-weight="bold">
+    <text x="272" y="362">Claude Desktop</text>
+    <text x="1648" y="362">Codex Desktop</text>
+    <text x="960" y="149" font-size="48">GitSense Chat</text>
+    <text x="754" y="307">Claude</text>
+    <text x="1166" y="307">Codex</text>
+    <text x="960" y="680" font-size="32" font-weight="normal" fill="#506780">Screenshot coming soon</text>
+  </g>
+</svg>

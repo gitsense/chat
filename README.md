@@ -4,9 +4,15 @@
 
 GitSense Chat is a local browser workspace for you and the coding agents you already use. Your agents can work together even when they're running in different terminals or desktop apps. They can help you keep track of who's doing what, what's changed and what needs your attention.
 
-GitSense Chat can turn an existing agent session into something more. Like a remote control, a table you can sort or a form another agent can help you fill out.
+<h3 align="center">Claude Desktop. Codex Desktop. One view.</h3>
+
+Prefer the desktop versions of Claude and Codex? You can message both, follow their progress and interact with their replies in GitSense Chat without switching between apps.
+
+<img src="assets/readme/desktop-agents-preview.svg" alt="Preview layout for the upcoming composite screenshot: Claude Desktop and Codex Desktop on either side of GitSense Chat, with both sessions visible together." width="100%">
 
 You can reply directly in GitSense Chat or continue the conversation where you started it.
+
+GitSense Chat can turn an existing agent session into something more. Like a remote control, a table you can sort or a form another agent can help you fill out.
 
 <h3 align="center">Three coding agents. One is my personal assistant.</h3>
 
