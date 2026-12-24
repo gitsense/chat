@@ -1,7 +1,6 @@
 # GitSense Chat
 
-**Give your agents more ways to help you.**<br>
-Even after you quit them.
+**Give your agents more ways to help you. Even after you quit them.**
 
 GitSense Chat is a local browser workspace for you and the terminal agents you already use.
 
