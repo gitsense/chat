@@ -2,9 +2,7 @@
 
 **Give your agents more ways to help you. Even after you quit them.**
 
-GitSense Chat is a local browser workspace for you and the terminal agents you already use.
-
-It can turn the same reply you see in your terminal into something more. Like a remote control.
+GitSense Chat is a local browser workspace for you and the terminal agents you already use. It can turn the same reply you see in your terminal into something more. Like a remote control.
 
 <p align="center"><strong>One agent. One reply. Six slides.</strong><br><em>Short video coming soon.</em></p>
 
