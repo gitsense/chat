@@ -2,17 +2,25 @@
 
 **Give your agents more ways to help you. Even after you quit them.**
 
-GitSense Chat is a local browser workspace for you and the coding agents you already use. Your agents can work together even when they're running in different terminals or desktop apps. They can help you keep track of who's doing what, what's changed and what needs your attention.
+GitSense Chat is a local browser workspace where you and your coding agents can work together, even when they're running in different terminals or desktop apps.
 
-<h3 align="center">Claude Desktop. Codex Desktop. One view.</h3>
+An agent's reply can become a remote control, a table you can sort or a form you and your other agents can fill out together. Even after you quit an agent, you can [use its last reply to put other agents to work](#weather-demo).
 
-Prefer the desktop versions of Claude and Codex? You can message both, follow their progress and interact with their replies in GitSense Chat without switching between apps.
+<h3 align="center">Claude fills out the form. Codex reviews it. You decide.</h3>
+
+You're planning a workshop for 25 people with a $500 equipment budget. Claude has the requirements, Codex has the supplier catalog and you know what the venue provides.
+
+All three of you work on the same form in GitSense Chat, while Claude and Codex continue running in their own desktop apps.
+
+<!-- Replace this placeholder with a linked video poster showing both desktop apps and Codex's capacity warning alongside Claude's quantities and the projector override. -->
 
 <img src="assets/readme/desktop-agents-preview.svg" alt="Preview layout for the upcoming composite screenshot: Claude Desktop and Codex Desktop on either side of GitSense Chat, with both sessions visible together." width="100%">
 
-Our goal isn't to replace your terminals or desktop apps. It's to give the agents you already use more ways to help you. For example, a single reply can become a remote control, a table you can sort or a form another agent can help you fill out.
+Our goal isn't to replace your terminals or desktop apps. It's to give the agents you already use more ways to help you.
 
 <h3 align="center">Three coding agents. One is my personal assistant.</h3>
+
+The more agents you run, the harder it gets to keep track of who's doing what, what's changed and what needs your attention.
 
 Having all your agents in one place is helpful. Having one of them help you manage the others is even better.
 
