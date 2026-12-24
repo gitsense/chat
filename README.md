@@ -2,9 +2,9 @@
 
 **Give your agents more ways to help you. Even after you quit them.**
 
-GitSense Chat is a local browser workspace where you and your coding agents can work together, even when they're running in different terminals or desktop apps.
+GitSense Chat is a local browser workspace where you and your coding agents can work together, even when they're running in different terminals or desktop apps. It [reads the sessions your agents already save](#how-gitsense-chat-works). There's no API key, proxy or wrapper to set up.
 
-An agent's reply can become a remote control, a table you can sort or a form you and your other agents can fill out together. Even after you quit an agent, you can [use its last reply to put other agents to work](#weather-demo).
+[Install GitSense Chat](#quick-start) and your agent's reply can become a remote control, a table you can sort or a form you and your other agents can fill out together. Even after you quit an agent, you can [use its last reply to put other agents to work](#weather-demo).
 
 <h3 align="center">Claude fills out the form. Codex reviews it. You decide.</h3>
 
@@ -32,9 +32,7 @@ Need more help? [See how a Group lead can coordinate the work for you.](#weather
 
 **Your agents don't change. How you work with them can.**
 
-Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your terminal of choice or a [supported desktop app](#current-support-and-boundaries).
-
-GitSense Chat [reads the sessions your agents already save](#how-gitsense-chat-works), including those from before you installed it. There's no API key, proxy or wrapper to set up.
+Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your terminal of choice or a [supported desktop app](#current-support-and-boundaries). You can even work with sessions from before you installed GitSense Chat.
 
 Stop using GitSense Chat and your agents keep working. Use it and they have more ways to help you.
 
