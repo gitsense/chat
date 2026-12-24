@@ -1,10 +1,22 @@
 # GitSense Chat
 
-**Keep the agents you have. Give them more ways to help you.**
+**Give your agents more ways to help you.**
 
-**We're not here to convince you to switch.** Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your own terminals. GitSense Chat [reads the sessions they already save](#how-gitsense-chat-works), including those from before you installed it. There's no API key, proxy or wrapper to set up, and if you stop using it, your agents keep working.
+GitSense Chat is a local browser workspace for you and the terminal agents you already use.
 
-**It's still your agent's reply. Now you and your other agents can do more with it.** GitSense Chat is a local browser workspace where you can sort a table, fill out a form or open a diff in your editor. Ask one agent to find out what another already tried, or to help you answer its questions. Quit an agent and keep using the links it left behind.
+It can turn your agent's reply into something more. Like a remote control.
+
+<p align="center"><strong>One agent. One reply. Six slides.</strong><br><em>Short video coming soon.</em></p>
+
+[Install GitSense Chat](#quick-start), then ask your agent to run `gsc experts init` and tell it what you have in mind. Your agent can help you work out the details.
+
+For more ideas, [watch the demo](#weather-demo) or [jump to the highlights](#too-long-didnt-watch).
+
+**Your agents don't change. How you work with them can.**
+
+Keep running Claude Code, Codex, Pi, Antigravity and OpenCode in your terminal of choice. GitSense Chat [reads the sessions they already save](#how-gitsense-chat-works), including those from before you installed it. There's no API key, proxy or wrapper to set up.
+
+Stop using GitSense Chat and your agents keep working. Use it and they have more ways to help you.
 
 ---
 
@@ -12,7 +24,11 @@
 <a id="meet-the-demo-guide"></a>
 <h3 align="center">Six agents. Two terminal apps. One personal assistant.</h3>
 
-<p align="center">On the left, six agents in their own terminals. On the right, four of them as cards in GitSense Chat. Watch my personal assistant, a seventh agent folded away in the side panel, help me work with them.</p>
+The more agents you run, the more there is to read, answer and pass along. Let your agents help you with that too.
+
+GitSense Chat makes it easy to give a Group a lead and add your own personal assistant to the side panel.
+
+Watch my assistant, a seventh agent, help me keep track of the other six and decide what to do next.
 
 <img src="assets/readme/hero-metrics-play.webp" alt="Four of six agents are selected. The Group lead runs in Pi alongside weather cards for Tokyo, London and New York. The terminals are Herdr App and Rex." width="100%">
 
