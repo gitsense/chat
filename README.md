@@ -2,13 +2,21 @@
 
 **Give your agents more ways to help you. Even after you quit them.**
 
-GitSense Chat is a local browser workspace for you and the terminal agents you already use. It can turn the same reply you see in your terminal into something more. Like a remote control.
+GitSense Chat is a local browser workspace for you and the coding agents you already use. Your agents can help you keep track of who's doing what, what's changed and what needs your attention.
 
-<p align="center"><strong>One agent. One reply. Six slides.</strong><br><em>Short video coming soon.</em></p>
+It can turn an existing agent session into something more. Like a remote control or a checklist you and your agents can update together.
+
+<h3 align="center">Three coding agents. One is my personal assistant.</h3>
+
+My assistant, Pi, brings Claude Code and Codex together to help me run a presentation. Halfway through, I ask Claude Code for the weather. I finish the presentation with Codex, right where I left off.
+
+<p align="center"><em>Short video coming soon.</em></p>
 
 **Your agents don't change. How you work with them can.**
 
-Keep running Claude Code, Codex, Pi, Antigravity and OpenCode in your terminal of choice. GitSense Chat [reads the sessions they already save](#how-gitsense-chat-works), including those from before you installed it. There's no API key, proxy or wrapper to set up.
+Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your terminal of choice or a [supported desktop app](#current-support-and-boundaries).
+
+GitSense Chat [reads the sessions your agents already save](#how-gitsense-chat-works), including those from before you installed it. There's no API key, proxy or wrapper to set up.
 
 Stop using GitSense Chat and your agents keep working. Use it and they have more ways to help you.
 
@@ -16,62 +24,19 @@ Stop using GitSense Chat and your agents keep working. Use it and they have more
 
 <a id="weather-demo"></a>
 <a id="meet-the-demo-guide"></a>
-<h3 align="center">Six agents. Two terminal apps. One personal assistant.</h3>
+<h3 align="center">Give your agents a lead and yourself a personal assistant.</h3>
 
 The more agents you run, the more there is to read, answer and pass along. Let your agents help you with that too.
 
-GitSense Chat makes it easy to give a Group a lead and add your own personal assistant to the side panel.
+In this demo, six agents work together in a Group across two terminal apps. One of them leads the Group and coordinates the other five. My personal assistant works outside the Group, helping me keep track of all six and decide what to do next.
 
-Watch my assistant, a seventh agent, help me keep track of the other six and decide what to do next.
+At the end, I quit the lead and use the links in its last reply to put three other agents to work.
 
 <img src="assets/readme/hero-metrics-play.webp" alt="Four of six agents are selected. The Group lead runs in Pi alongside weather cards for Tokyo, London and New York. The terminals are Herdr App and Rex." width="100%">
 
 ---
 
 <p align="center"><a href="#quick-start">Quick start</a> · <a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
-
-### Too long, didn't watch
-
-Here are four moments from the demo. Jump straight to the one that interests you.
-
-<table>
-  <tr>
-    <td width="70%" valign="middle">
-      <strong>More than coding.</strong><br><br>
-      Your coding agent can do more than generate code. Watch how OpenCode and Pi share a remote control for a presentation while a personal assistant keeps track of the progress.
-    </td>
-    <td width="30%" valign="middle">
-      <a href="assets/readme/highlight-not-just-code.webp"><img src="assets/readme/highlight-not-just-code.webp" alt="More than coding: screenshot coming soon." width="100%"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="70%" valign="middle">
-      <strong>Talk to your data.</strong><br><br>
-      Your coding agent can respond with a table you can sort. Watch how Claude Code suggests questions about the data, explains its answers and lets you open the results in Numbers.
-    </td>
-    <td width="30%" valign="middle">
-      <a href="assets/readme/highlight-talk-to-your-data.webp"><img src="assets/readme/highlight-talk-to-your-data.webp" alt="Talk to your data: screenshot coming soon." width="100%"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="70%" valign="middle">
-      <strong>Work through decisions together.</strong><br><br>
-      Your coding agent can turn a series of questions into a form you and another agent can fill out together. Watch how a personal assistant recommends answers and explains its choices while leaving the final decision to you.
-    </td>
-    <td width="30%" valign="middle">
-      <a href="assets/readme/highlight-second-opinion.webp"><img src="assets/readme/highlight-second-opinion.webp" alt="Work through decisions together: screenshot coming soon." width="100%"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="70%" valign="middle">
-      <strong>Quit the agent. Keep using its reply.</strong><br><br>
-      Your coding agent can leave you with more than a conversation. Watch how its last reply can put three other agents to work, even after you've quit the agent that wrote it.
-    </td>
-    <td width="30%" valign="middle">
-      <a href="assets/readme/highlight-quit-the-agent.webp"><img src="assets/readme/highlight-quit-the-agent.webp" alt="Quit the agent. Keep using its reply: screenshot coming soon." width="100%"></a>
-    </td>
-  </tr>
-</table>
 
 ## Quick start
 
@@ -165,16 +130,15 @@ In GitSense Chat, each agent in a Group has its own card. You can organize those
 
 In the [weather demo](#weather-demo), six agents run in Herdr App and Rex. They all tagged their sessions `do-more`. We used `gsc -r --tag do-more --group` to bring them together in a Group called **More than a dashboard**.
 
-We start with four cards selected. In the side panel, we select OpenCode's Nairobi card and a second Pi agent's Rio de Janeiro card. The grid adds a third row. We deselect those two cards and close the panel. Both agents keep running.
+The first four cards show the Group lead and the weather in Tokyo, London and New York. My personal assistant is a separate Pi session in the side panel. Its controls let me switch to the two presenters, OpenCode and Pi, without stopping the other agents.
 
-We select **Click to get started** on the Group lead's card. Pi gives us two choices:
+My agents wrote scripts for this demo. I approved the checklist actions and command links in GitSense Chat. Both presenters show the same saved checklist. Each tick runs a script that advances Keynote without another model call.
 
-1. **Ask Codex to switch Antigravity to Sydney.** Pi passes your request to Codex, who asks Antigravity to switch cities. Antigravity's card changes from London to Sydney, and Pi confirms the change.
-2. **Ask Claude Code for 7 days of weather in Tokyo.** Claude Code replaces the current temperature with a sortable table and sends Pi the week's high and low.
+Back on the weather cards, the lead asks Antigravity to switch from London to Sydney and Claude Code to prepare a week of Tokyo weather. Claude Code sends the lead the week's high and low. My assistant lets me know when the table is ready, as I requested.
 
-We select just Claude Code so the table fills the grid. We can sort the days by temperature without asking Claude Code another question.
+Later, Codex and Antigravity write programs and give me forms to customize them. My assistant fills in both forms and explains its choices. I change one answer before approving them.
 
-We bring back the other three cards and quit the Group lead. Its last reply stays on the card. With [Group actions approved](#security), we can still review a diff in Zed and open the demo notes in TextEdit without another model call. The weather link sends a request directly to Claude Code, which uses a model call to show today's weather. The lead stays offline.
+When I quit the lead, its last reply stays visible. The three [approved links](#security) each run a local command that messages one of the remaining agents directly. They restore the original weather cards while the lead stays offline.
 
 </details>
 
@@ -535,6 +499,8 @@ Pi is open source, and its extension API let us build [Pi-Brains](#use-pi-with-p
 That common format gives us a starting point for bringing [Pi's session analysis to other agents](#roadmap).
 
 ## Current support and boundaries
+
+You can also use Claude Code in the Claude desktop app. You can exchange messages with the agent, ask it to tag its session and use `gsc -r` to find the session and copy its resume command.
 
 Claude Code, Codex, Pi, Antigravity and OpenCode can each join a Group and post updates to it.
 
