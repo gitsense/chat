@@ -34,22 +34,22 @@ Watch my assistant, a seventh agent, help me keep track of the other six and dec
 
 ### Too long, didn't watch
 
-Here are a few moments from the video, so you can jump to the part that interests you.
+Here are four moments from the demo. Jump straight to the one that interests you.
 
 <table>
   <tr>
     <td width="70%" valign="middle">
-      <strong>Not just for code.</strong><br><br>
-      Watch me run a slide presentation from a checklist. I start with OpenCode and switch to Pi halfway, without losing my place. Each tick moves the slides without a model call.
+      <strong>More than coding.</strong><br><br>
+      Your coding agent can do more than generate code. Watch how OpenCode and Pi share a remote control for a presentation while a personal assistant keeps track of the progress.
     </td>
     <td width="30%" valign="middle">
-      <a href="assets/readme/highlight-not-just-code.webp"><img src="assets/readme/highlight-not-just-code.webp" alt="Not just for code: screenshot coming soon." width="100%"></a>
+      <a href="assets/readme/highlight-not-just-code.webp"><img src="assets/readme/highlight-not-just-code.webp" alt="More than coding: screenshot coming soon." width="100%"></a>
     </td>
   </tr>
   <tr>
     <td width="70%" valign="middle">
       <strong>Talk to your data.</strong><br><br>
-      Watch Claude Code respond with a table you can sort. Ask it questions about the data, then open the answers in Numbers. In its terminal, that table is a single line.
+      Your coding agent can respond with a table you can sort. Watch how Claude Code suggests questions about the data, explains its answers and lets you open the results in Numbers.
     </td>
     <td width="30%" valign="middle">
       <a href="assets/readme/highlight-talk-to-your-data.webp"><img src="assets/readme/highlight-talk-to-your-data.webp" alt="Talk to your data: screenshot coming soon." width="100%"></a>
@@ -57,38 +57,20 @@ Here are a few moments from the video, so you can jump to the part that interest
   </tr>
   <tr>
     <td width="70%" valign="middle">
-      <strong>Get a second opinion.</strong><br><br>
-      When Codex has questions for you, ask Pi to help you answer them. It suggests answers and explains why. You change what you like, then click <strong>Approve</strong>.
+      <strong>Work through decisions together.</strong><br><br>
+      Your coding agent can turn a series of questions into a form you and another agent can fill out together. Watch how a personal assistant recommends answers and explains its choices while leaving the final decision to you.
     </td>
     <td width="30%" valign="middle">
-      <a href="assets/readme/highlight-second-opinion.webp"><img src="assets/readme/highlight-second-opinion.webp" alt="Get a second opinion: screenshot coming soon." width="100%"></a>
+      <a href="assets/readme/highlight-second-opinion.webp"><img src="assets/readme/highlight-second-opinion.webp" alt="Work through decisions together: screenshot coming soon." width="100%"></a>
     </td>
   </tr>
   <tr>
     <td width="70%" valign="middle">
-      <strong>Your tools, your muscle memory.</strong><br><br>
-      Your agents stay in your terminals, and their work opens in the apps you already know. One click takes you from a card to your editor, diff tool or spreadsheet. The video uses Zed and Numbers, and there are setups for VS Code and Cursor too.
+      <strong>Quit the agent. Keep using its reply.</strong><br><br>
+      Your coding agent can leave you with more than a conversation. Watch how its last reply can put three other agents to work, even after you've quit the agent that wrote it.
     </td>
     <td width="30%" valign="middle">
-      <a href="assets/readme/highlight-your-tools.webp"><img src="assets/readme/highlight-your-tools.webp" alt="Your tools, your muscle memory: screenshot coming soon." width="100%"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="70%" valign="middle">
-      <strong>Save tokens.</strong><br><br>
-      Ask your assistant to tell you when something happens. A small script keeps watch and messages it when it's time, so no tokens are spent waiting. Have your agent run <code>gsc loops guide</code> to learn how.
-    </td>
-    <td width="30%" valign="middle">
-      <a href="assets/readme/highlight-save-tokens.webp"><img src="assets/readme/highlight-save-tokens.webp" alt="Save tokens: screenshot coming soon." width="100%"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="70%" valign="middle">
-      <strong>Quit the agent.</strong><br><br>
-      Keep using its last reply. The links it left can still put your other agents to work, because those links run local commands you've approved.
-    </td>
-    <td width="30%" valign="middle">
-      <a href="assets/readme/highlight-quit-the-agent.webp"><img src="assets/readme/highlight-quit-the-agent.webp" alt="Quit the agent: screenshot coming soon." width="100%"></a>
+      <a href="assets/readme/highlight-quit-the-agent.webp"><img src="assets/readme/highlight-quit-the-agent.webp" alt="Quit the agent. Keep using its reply: screenshot coming soon." width="100%"></a>
     </td>
   </tr>
 </table>
