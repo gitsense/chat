@@ -6,23 +6,19 @@ GitSense Chat is a local browser workspace where you and your coding agents can 
 
 [Install GitSense Chat](#quick-start) and your agent's reply can become a remote control, a table you can sort or a form you and your other agents can fill out together. Even after you quit an agent, you can [use its last reply to put other agents to work](#weather-demo).
 
-<h3 align="center">GitSense Chat in 60 seconds or less</h3>
-
-#### Part 1: More than a reply
-
-**Your agents work at machine speed. You don't have to.**
+<h3 align="center">Your agents work at machine speed. You don't have to.</h3>
 
 Take the time to gather your thoughts. Let your agents gather the documents, prepare the next steps and give you a checklist that remembers where you left off.
 
+<p align="center"><strong>Part 1</strong> · 47 seconds · <a href="assets/readme/workshop-part-1.mp4?raw=true">Download MP4</a></p>
+
 <a href="assets/readme/workshop-part-1.mp4"><img src="assets/readme/workshop-part-1.png" alt="Watch the 47-second demo: Open workshop documents from Claude's checklist and ask Codex to price the equipment without typing a message." width="100%"></a>
 
-#### Part 2: Work with your agents
-
-**Your agents know a lot, but they don't know everything you do.**
+<h3 align="center">Your agents know a lot, but they don't know everything you do.</h3>
 
 Claude knows the workshop requirements. Codex knows the supplier's prices. You know what the venue provides. Work together to decide what to order.
 
-<p align="center"><em>Short video coming soon.</em></p>
+<p align="center"><strong>Part 2</strong> · Coming soon</p>
 
 Our goal isn't to replace your terminals or desktop apps. It's to give the agents you already use more ways to help you.
 
