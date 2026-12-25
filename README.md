@@ -24,7 +24,8 @@ Claude knows the requirements. Codex knows the prices. You know what the venue p
 
 <a id="meet-the-demo-guide"></a>
 
-<p align="center"><strong>Part 1: More than a reply</strong><br>
+<p align="center">Part 1<br>
+<strong>More than a reply</strong><br>
 <a href="assets/readme/workshop-part-1-teaser-play.webp">Full image</a> · <a href="assets/readme/workshop-part-1.mp4?raw=true">Download</a> · MP4 · 9.0 MB · 0:47</p>
 
 <a href="assets/readme/workshop-part-1.mp4"><img src="assets/readme/workshop-part-1-teaser-play.webp" alt="Watch the 47-second demo: Open workshop documents from Claude's checklist and ask Codex to price the equipment without typing a message." width="100%"></a>
@@ -32,24 +33,28 @@ Claude knows the requirements. Codex knows the prices. You know what the venue p
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <strong>Part 2: Treat your agents like teammates</strong><br>
+      Part 2<br>
+      <strong>Treat your agents like teammates</strong><br>
       <img src="assets/readme/workshop-part-2-comic.webp" alt="You ask Claude to fill out Codex's order form, then cross out the projector because the venue has one." width="100%"><br>
       <em>Why pass messages back and forth when you and your agents can work on the same form?</em>
     </td>
     <td width="50%" align="center" valign="top">
-      <strong>Part 3: Give yourself a personal assistant</strong><br>
+      Part 3<br>
+      <strong>Give yourself a personal assistant</strong><br>
       <img src="assets/readme/workshop-part-3-comic.webp" alt="Antigravity checks the venue update against the equipment order. The projector you crossed out is now out for repair." width="100%"><br>
       <em>Get answers from across your Groups without having to know which agent to ask.</em>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top">
-      <strong>Part 4: Give your team a lead</strong><br>
+      Part 4<br>
+      <strong>Give your team a lead</strong><br>
       <img src="assets/readme/workshop-part-4-comic.webp" alt="The order is $85 over budget. You ask who's in charge. Pi replies, &quot;You are,&quot; and presents a $500 plan for your approval." width="100%"><br>
       <em>Let one agent coordinate the others and bring you the decisions that need your attention.</em>
     </td>
     <td align="center" valign="top">
-      <strong>Part 5: Quit an agent. Keep its help.</strong><br>
+      Part 5<br>
+      <strong>Quit an agent. Keep its help.</strong><br>
       <img src="assets/readme/workshop-part-5-comic.webp" alt="You let Pi go over the price of RAM, then use the controls it left behind while Claude and Codex work. &quot;Still my best employee.&quot;" width="100%"><br>
       <em>An agent doesn't have to be running for you to use the controls in its last reply.</em>
     </td>
