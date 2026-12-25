@@ -36,19 +36,28 @@ Here's how GitSense Chat can help.
 
 <table>
   <tr>
-    <th width="33%">Work with your agents</th>
-    <th width="33%">Give yourself an assistant</th>
-    <th width="33%">Give your Group a lead</th>
+    <td width="50%" align="center" valign="top">
+      <strong>Part 2: Treat your agents like teammates</strong><br>
+      <img src="assets/readme/workshop-part-2-comic.webp" alt="You ask Claude to fill out Codex's order form, then cross out the projector because the venue has one." width="100%"><br>
+      <em>Why pass messages back and forth when you and your agents can work on the same form?</em>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>Part 3: Give yourself a personal assistant</strong><br>
+      <img src="assets/readme/workshop-part-3-comic.webp" alt="Antigravity checks the venue update against the equipment order. The projector you crossed out is now out for repair." width="100%"><br>
+      <em>Let your assistant review work across Groups so you don't have to read every conversation.</em>
+    </td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/readme/workshop-collaboration-placeholder.svg" alt="Two agents and a person working on the same form" width="100%"><br><strong>Part 2</strong> · Coming soon</td>
-    <td align="center"><img src="assets/readme/personal-assistant-placeholder.svg" alt="An assistant watching for changes across two Groups" width="100%"><br><strong>Part 3</strong> · Coming soon</td>
-    <td align="center"><img src="assets/readme/group-lead-placeholder.svg" alt="A Group lead coordinating three agents" width="100%"><br><strong>Part 4</strong> · Coming soon</td>
-  </tr>
-  <tr>
-    <td valign="top">Claude knows the workshop requirements. Codex knows the prices. You know what the venue provides. Decide what to order together.</td>
-    <td valign="top">Ask one agent to follow the work across your Groups and alert you when something needs your attention.</td>
-    <td valign="top">Give one agent responsibility for coordinating the others in a Group on a specific task.</td>
+    <td align="center" valign="top">
+      <strong>Part 4: Give your team a lead</strong><br>
+      <img src="assets/readme/workshop-part-4-comic.webp" alt="The order is $85 over budget. You ask who's in charge. Pi replies, &quot;You are,&quot; and presents a $500 plan for your approval." width="100%"><br>
+      <em>Let one agent coordinate the others and bring you the decisions that need your attention.</em>
+    </td>
+    <td align="center" valign="top">
+      <strong>Part 5: Quit an agent. Keep its help.</strong><br>
+      <img src="assets/readme/workshop-part-5-comic.webp" alt="You let Pi go over the price of RAM, then use the controls it left behind while Claude and Codex work. &quot;Still my best employee.&quot;" width="100%"><br>
+      <em>You can still put other agents to work using the links in an agent's last reply.</em>
+    </td>
   </tr>
 </table>
 
