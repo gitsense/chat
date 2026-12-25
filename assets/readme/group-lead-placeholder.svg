@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+  <title>Part 4 preview: A Group lead coordinates three agents</title>
+  <rect width="480" height="300" rx="22" fill="#f0eafa"/>
+  <path d="M240 71v165M74 236v-68q0-18 18-18h296q18 0 18 18v68" fill="none" stroke="#9176b4" stroke-width="5"/>
+  <g fill="white" stroke="#9176b4" stroke-width="4">
+    <rect x="187" y="19" width="106" height="68" rx="22"/>
+    <rect x="28" y="207" width="92" height="64" rx="20"/><rect x="194" y="207" width="92" height="64" rx="20"/><rect x="360" y="207" width="92" height="64" rx="20"/>
+  </g>
+  <rect x="209" y="39" width="62" height="28" rx="14" fill="#8959b9"/>
+  <rect x="46" y="226" width="56" height="26" rx="13" fill="#dc7d58"/><rect x="212" y="226" width="56" height="26" rx="13" fill="#465add"/><rect x="378" y="226" width="56" height="26" rx="13" fill="#248368"/>
+  <path d="M228 53h1m22 0h1M63 239h1m20 0h1m144 0h1m20 0h1m144 0h1m20 0h1" stroke="white" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="240" cy="150" r="45" fill="#25313d" stroke="white" stroke-width="5"/><path d="M228 128l35 22-35 22z" fill="white"/>
+</svg>

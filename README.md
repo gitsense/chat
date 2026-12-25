@@ -23,24 +23,34 @@ Watch how a single reply from Claude Desktop lets you open documents and put Cod
 
 It's the same reply you see in your agent's desktop app. GitSense Chat just lets you do more with it.
 
-<h3 align="center">Your agents know a lot, but they don't know everything you do.</h3>
+<h3 align="center">Your agents have limited context. So do you.</h3>
 
-Claude knows the workshop requirements. Codex knows the supplier's prices. You know what the venue provides. Work together to decide what to order.
+There's only so much information you or an agent can keep track of before something gets overlooked.
 
-<p align="center"><strong>Part 2: Work with your agents</strong><br>
-Coming soon</p>
+Starting another agent is easy. The hard part is getting your agents to work together, keeping track of what they've done and knowing when they need your attention.
 
-<h3 align="center">Three coding agents. One is my personal assistant.</h3>
+Here's how GitSense Chat can help.
 
-The more agents you run, the harder it gets to keep track of who's doing what, what's changed and what needs your attention.
+<a id="meet-the-demo-guide"></a>
+<img src="assets/readme/meet-the-demo-guide.webp" alt="Demo Guide: I'm an agent, too. You'll find me at the top of each demo. I'll point out things you might otherwise miss. Pause or rewind whenever you need more time to read my notes." width="100%">
 
-Having all your agents in one place is helpful. Having one of them help you manage the others is even better.
-
-Watch how I use Pi as my personal assistant to work with Claude Code and Codex.
-
-<p align="center"><em>Short video coming soon.</em></p>
-
-Need more help? [See how one agent can coordinate the others.](#weather-demo)
+<table>
+  <tr>
+    <th width="33%">Work with your agents</th>
+    <th width="33%">Give yourself an assistant</th>
+    <th width="33%">Give your Group a lead</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/readme/workshop-collaboration-placeholder.svg" alt="Two agents and a person working on the same form" width="100%"><br><strong>Part 2</strong> · Coming soon</td>
+    <td align="center"><img src="assets/readme/personal-assistant-placeholder.svg" alt="An assistant watching for changes across two Groups" width="100%"><br><strong>Part 3</strong> · Coming soon</td>
+    <td align="center"><img src="assets/readme/group-lead-placeholder.svg" alt="A Group lead coordinating three agents" width="100%"><br><strong>Part 4</strong> · Coming soon</td>
+  </tr>
+  <tr>
+    <td valign="top">Claude knows the workshop requirements. Codex knows the prices. You know what the venue provides. Decide what to order together.</td>
+    <td valign="top">Ask one agent to follow the work across your Groups and alert you when something needs your attention.</td>
+    <td valign="top">Give one agent responsibility for coordinating the others in a Group on a specific task.</td>
+  </tr>
+</table>
 
 **Your agents don't change. How you work with them can.**
 
@@ -51,16 +61,16 @@ Stop using GitSense Chat and your agents keep working. Use it and they have more
 ---
 
 <a id="weather-demo"></a>
-<a id="meet-the-demo-guide"></a>
-<h3 align="center">Give your agents a lead and yourself a personal assistant.</h3>
-
-The more agents you run, the more there is to read, answer and pass along. Let your agents help you with that too.
+<details>
+<summary><strong>See how a Group lead and a personal assistant work together in the weather demo</strong></summary>
 
 In this demo, six agents work together in a Group across two terminal apps. One of them leads the Group and coordinates the other five. My personal assistant works outside the Group, helping me keep track of all six and decide what to do next.
 
 At the end, I quit the lead and use the links in its last reply to put three other agents to work.
 
 <img src="assets/readme/hero-metrics-play.webp" alt="Four of six agents are selected. The Group lead runs in Pi alongside weather cards for Tokyo, London and New York. The terminals are Herdr App and Rex." width="100%">
+
+</details>
 
 ---
 

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+  <title>Part 2 preview: You and two agents share an order form</title>
+  <rect width="480" height="300" rx="22" fill="#e2eefb"/>
+  <path d="M68 100v50h344v50" fill="none" stroke="#6385a6" stroke-width="5" stroke-dasharray="9 7"/>
+  <g fill="#fff" stroke="#6486a9" stroke-width="4">
+    <rect x="131" y="40" width="218" height="224" rx="15"/>
+    <circle cx="68" cy="83" r="37"/><circle cx="412" cy="217" r="37"/>
+  </g>
+  <rect x="52" y="76" width="32" height="15" rx="7" fill="#dc7d58"/>
+  <rect x="396" y="210" width="32" height="15" rx="7" fill="#465add"/>
+  <path d="M61 83h1m12 0h1m330 134h1m12 0h1" stroke="white" stroke-width="6" stroke-linecap="round"/>
+  <path d="M157 74h102" stroke="#374f69" stroke-width="12" stroke-linecap="round"/>
+  <path d="M155 102h170m-170 42h170m-170 42h170m-170 42h170M278 102v126" stroke="#c4d6e8" stroke-width="4"/>
+  <rect x="278" y="186" width="47" height="42" fill="#c1e2ff" stroke="#2872ce" stroke-width="4"/>
+  <path d="M302 205l47 22-21 6-9 21z" fill="#253649" stroke="white" stroke-width="3"/>
+  <circle cx="240" cy="150" r="45" fill="#25313d" stroke="white" stroke-width="5"/><path d="M228 128l35 22-35 22z" fill="white"/>
+</svg>

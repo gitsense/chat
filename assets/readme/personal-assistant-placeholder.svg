@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+  <title>Part 3 preview: An assistant alerts you to changes across Groups</title>
+  <rect width="480" height="300" rx="22" fill="#e5f5ee"/>
+  <path d="M108 76h58l74 74-74 74h-58m132-74h129" fill="none" stroke="#558e82" stroke-width="5" stroke-dasharray="9 7"/>
+  <g id="group">
+    <rect x="33" y="34" width="110" height="84" rx="14" fill="white" stroke="#558e82" stroke-width="4"/>
+    <circle cx="67" cy="76" r="14" fill="#dc7d58"/><circle cx="109" cy="76" r="14" fill="#465add"/>
+  </g>
+  <rect x="33" y="182" width="110" height="84" rx="14" fill="white" stroke="#558e82" stroke-width="4"/>
+  <circle cx="67" cy="224" r="14" fill="#248368"/><circle cx="109" cy="224" r="14" fill="#9d70c8"/>
+  <circle cx="379" cy="150" r="65" fill="white" stroke="#558e82" stroke-width="4"/>
+  <circle cx="379" cy="181" r="13" fill="#a46a24"/>
+  <path d="M343 174q10-10 10-29 0-27 26-27t26 27q0 19 10 29z" fill="#ffc652" stroke="#a46a24" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="423" cy="103" r="15" fill="#e66344" stroke="white" stroke-width="4"/>
+  <circle cx="240" cy="150" r="45" fill="#25313d" stroke="white" stroke-width="5"/><path d="M228 128l35 22-35 22z" fill="white"/>
+</svg>
