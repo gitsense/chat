@@ -4,15 +4,13 @@
 
 GitSense Chat is a local browser workspace where you and your coding agents can work together, even when they're running in different terminals or desktop apps. It [reads the sessions your agents already save](#how-gitsense-chat-works). There's no API key, proxy or wrapper to set up.
 
-[Install GitSense Chat](#quick-start) and give it a few minutes to catch up. You don't need to restart your agents or start new sessions.
+[Install GitSense Chat](#quick-start) and give it a few minutes to read your existing sessions. You don't need to restart your agents or start new sessions.
 
-Your agent's next reply could be a remote control, a table you can sort or a form you and your other agents can fill out together. Even after you quit an agent, you can [use its last reply to put other agents to work](#weather-demo).
+Ask your agent, and its next reply could be a remote control, a table you can sort or a form you and your other agents can fill out together. Even after you quit an agent, you can [use its last reply to put other agents to work](#weather-demo).
 
 <h3 align="center">Your agents work at machine speed. You don't have to.</h3>
 
-Take the time to gather your thoughts. Let your agents gather what you need so you can pick up where you left off without scrolling through a wall of text or jumping between sessions and tabs.
-
-Links can do more than you think in GitSense Chat.
+Take the time to gather your thoughts. Let your agents gather the documents and prepare the next steps. When you're ready, open what you need or ask another agent for help with a click.
 
 <p align="center"><strong>Part 1: More than a reply</strong><br>
 <a href="assets/readme/workshop-part-1-teaser-play.webp">Full image</a> · <a href="assets/readme/workshop-part-1.mp4?raw=true">Download</a> · MP4 · 9.0 MB · 0:47</p>
@@ -28,8 +26,6 @@ Claude knows the workshop requirements. Codex knows the supplier's prices. You k
 <p align="center"><strong>Part 2: Work with your agents</strong><br>
 Coming soon</p>
 
-Our goal isn't to replace your terminals or desktop apps. It's to give the agents you already use more ways to help you.
-
 <h3 align="center">Three coding agents. One is my personal assistant.</h3>
 
 The more agents you run, the harder it gets to keep track of who's doing what, what's changed and what needs your attention.
@@ -40,7 +36,7 @@ Watch how I use Pi as my personal assistant to work with Claude Code and Codex.
 
 <p align="center"><em>Short video coming soon.</em></p>
 
-Need more help? [See how a Group lead can coordinate the work for you.](#weather-demo)
+Need more help? [See how one agent can coordinate the others.](#weather-demo)
 
 **Your agents don't change. How you work with them can.**
 
