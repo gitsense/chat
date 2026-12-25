@@ -10,7 +10,9 @@ Ask your agent, and its next reply could be a remote control, a table you can so
 
 <h3 align="center">Your agents work at machine speed. You don't have to.</h3>
 
-Take the time to gather your thoughts. Let your agents gather the documents and prepare the next steps. When you're ready, open what you need or ask another agent for help with a click.
+Take the time to gather your thoughts. Your agents know where the files are and how to reach each other.
+
+Let them prepare the next steps so you can pick up where you left off without scrolling through a wall of text or jumping between tabs and applications.
 
 <p align="center"><strong>Part 1: More than a reply</strong><br>
 <a href="assets/readme/workshop-part-1-teaser-play.webp">Full image</a> · <a href="assets/readme/workshop-part-1.mp4?raw=true">Download</a> · MP4 · 9.0 MB · 0:47</p>
