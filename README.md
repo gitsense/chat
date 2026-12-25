@@ -61,7 +61,7 @@ Claude knows the requirements. Codex knows the prices. You know what the venue p
   </tr>
 </table>
 
-**The agents were cast for the story, not benchmarked for the roles.** Use the agents you like. GitSense Chat gives them more ways to help you.
+<p align="center"><em>The agents were cast for the story, not benchmarked for the roles. Use the agents you like. GitSense Chat gives them more ways to help you.</em></p>
 
 Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your terminal of choice or a [supported desktop app](#current-support-and-boundaries). You can even work with sessions from before you installed GitSense Chat.
 
