@@ -6,15 +6,23 @@ GitSense Chat is a local browser workspace where you and your coding agents can 
 
 [Install GitSense Chat](#quick-start) and your agent's reply can become a remote control, a table you can sort or a form you and your other agents can fill out together. Even after you quit an agent, you can [use its last reply to put other agents to work](#weather-demo).
 
-<h3 align="center">Claude fills out the form. Codex reviews it. You decide.</h3>
+<h3 align="center">GitSense Chat in 60 seconds or less</h3>
 
-You're planning a workshop for 25 people with a $500 equipment budget. Claude has the requirements, Codex has the supplier catalog and you know what the venue provides.
+#### Part 1: More than a reply
 
-All three of you work on the same form in GitSense Chat, while Claude and Codex continue running in their own desktop apps.
+**Your agents work at machine speed. You don't have to.**
 
-<!-- Replace this placeholder with a linked video poster showing both desktop apps and Codex's capacity warning alongside Claude's quantities and the projector override. -->
+Take the time to gather your thoughts. Let your agents gather the documents, prepare the next steps and give you a checklist that remembers where you left off.
 
-<img src="assets/readme/desktop-agents-preview.svg" alt="Preview layout for the upcoming composite screenshot: Claude Desktop and Codex Desktop on either side of GitSense Chat, with both sessions visible together." width="100%">
+<a href="assets/readme/workshop-part-1.mp4"><img src="assets/readme/workshop-part-1.png" alt="Watch the 47-second demo: Open workshop documents from Claude's checklist and ask Codex to price the equipment without typing a message." width="100%"></a>
+
+#### Part 2: Work with your agents
+
+**Your agents know a lot, but they don't know everything you do.**
+
+Claude knows the workshop requirements. Codex knows the supplier's prices. You know what the venue provides. Work together to decide what to order.
+
+<p align="center"><em>Short video coming soon.</em></p>
 
 Our goal isn't to replace your terminals or desktop apps. It's to give the agents you already use more ways to help you.
 
