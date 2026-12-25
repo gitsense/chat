@@ -14,25 +14,18 @@ Take the time to gather your thoughts. Your agents know where the files are and 
 
 Let them prepare the next steps so you can pick up where you left off without scrolling through a wall of text or jumping between tabs and applications.
 
-Watch how a single reply from Claude Desktop lets you open documents and put Codex Desktop to work.
+**Starting another agent is easy. Keeping up with all of them is the hard part.**
+
+Watch how you can bring Claude Desktop, Codex Desktop, Antigravity and Pi together to plan a workshop.
+
+Claude knows the requirements. Codex knows the prices. You know what the venue provides. Or at least you thought you did.
+
+<a id="meet-the-demo-guide"></a>
 
 <p align="center"><strong>Part 1: More than a reply</strong><br>
 <a href="assets/readme/workshop-part-1-teaser-play.webp">Full image</a> · <a href="assets/readme/workshop-part-1.mp4?raw=true">Download</a> · MP4 · 9.0 MB · 0:47</p>
 
 <a href="assets/readme/workshop-part-1.mp4"><img src="assets/readme/workshop-part-1-teaser-play.webp" alt="Watch the 47-second demo: Open workshop documents from Claude's checklist and ask Codex to price the equipment without typing a message." width="100%"></a>
-
-It's the same reply you see in your agent's desktop app. GitSense Chat just lets you do more with it.
-
-<h3 align="center">Your agents have limited context. So do you.</h3>
-
-There's only so much information you or an agent can keep track of before something gets overlooked.
-
-Starting another agent is easy. The hard part is getting your agents to work together, keeping track of what they've done and knowing when they need your attention.
-
-Here's how GitSense Chat can help.
-
-<a id="meet-the-demo-guide"></a>
-<img src="assets/readme/meet-the-demo-guide.webp" alt="Demo Guide: I'm an agent, too. You'll find me at the top of each demo. I'll point out things you might otherwise miss. Pause or rewind whenever you need more time to read my notes." width="100%">
 
 <table>
   <tr>
@@ -44,7 +37,7 @@ Here's how GitSense Chat can help.
     <td width="50%" align="center" valign="top">
       <strong>Part 3: Give yourself a personal assistant</strong><br>
       <img src="assets/readme/workshop-part-3-comic.webp" alt="Antigravity checks the venue update against the equipment order. The projector you crossed out is now out for repair." width="100%"><br>
-      <em>Let your assistant review work across Groups so you don't have to read every conversation.</em>
+      <em>Get answers from across your Groups without having to know which agent to ask.</em>
     </td>
   </tr>
   <tr>
@@ -56,16 +49,16 @@ Here's how GitSense Chat can help.
     <td align="center" valign="top">
       <strong>Part 5: Quit an agent. Keep its help.</strong><br>
       <img src="assets/readme/workshop-part-5-comic.webp" alt="You let Pi go over the price of RAM, then use the controls it left behind while Claude and Codex work. &quot;Still my best employee.&quot;" width="100%"><br>
-      <em>You can still put other agents to work using the links in an agent's last reply.</em>
+      <em>An agent doesn't have to be running for you to use the controls in its last reply.</em>
     </td>
   </tr>
 </table>
 
-**Your agents don't change. How you work with them can.**
+**The agents were cast for the story, not benchmarked for the roles.** Use the agents you like. GitSense Chat gives them more ways to help you.
 
 Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your terminal of choice or a [supported desktop app](#current-support-and-boundaries). You can even work with sessions from before you installed GitSense Chat.
 
-Stop using GitSense Chat and your agents keep working. Use it and they have more ways to help you.
+Stop using GitSense Chat and your agents keep working.
 
 ---
 
@@ -217,7 +210,13 @@ The other agents don't need to run or repeat themselves. Your lead uses tokens t
 
 ## Scale your attention
 
-**Your agents need context, and so do you.**
+Some agents finish their work in seconds. Others might work with you for months. You can't keep up with every conversation, and you shouldn't have to.
+
+| | How it helps |
+|---|---|
+| Group | Keep agents working on related tasks together. |
+| Personal assistant | Review work across Groups and follow up with other agents on your behalf. |
+| Group lead | Coordinate the work within one Group and bring decisions back to you. |
 
 You could ask your agents to end every reply with a status update. But you'd still have to check each terminal, and a status update alone won't tell you everything you need to know.
 
