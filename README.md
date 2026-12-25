@@ -14,6 +14,8 @@ Take the time to gather your thoughts. Your agents know where the files are and 
 
 Let them prepare the next steps so you can pick up where you left off without scrolling through a wall of text or jumping between tabs and applications.
 
+Watch how a single reply from Claude Desktop lets you open documents and put Codex Desktop to work.
+
 <p align="center"><strong>Part 1: More than a reply</strong><br>
 <a href="assets/readme/workshop-part-1-teaser-play.webp">Full image</a> · <a href="assets/readme/workshop-part-1.mp4?raw=true">Download</a> · MP4 · 9.0 MB · 0:47</p>
 
