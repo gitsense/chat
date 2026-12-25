@@ -8,7 +8,9 @@ GitSense Chat is a local browser workspace where you and your coding agents can 
 
 <h3 align="center">Your agents work at machine speed. You don't have to.</h3>
 
-Take the time to gather your thoughts. Let your agents gather the documents, prepare the next steps and give you a checklist that remembers where you left off.
+Take the time to gather your thoughts. Let your agents gather what you need so you can pick up where you left off without scrolling through a wall of text or jumping between sessions and tabs.
+
+Links can do more than you think in GitSense Chat.
 
 <p align="center"><strong>Part 1</strong> · 47 seconds · <a href="assets/readme/workshop-part-1.mp4?raw=true">Download MP4</a></p>
 
