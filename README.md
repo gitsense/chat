@@ -4,7 +4,9 @@
 
 GitSense Chat is a local browser workspace where you and your coding agents can work together, even when they're running in different terminals or desktop apps. It [reads the sessions your agents already save](#how-gitsense-chat-works). There's no API key, proxy or wrapper to set up.
 
-[Install GitSense Chat](#quick-start) and your agent's reply can become a remote control, a table you can sort or a form you and your other agents can fill out together. Even after you quit an agent, you can [use its last reply to put other agents to work](#weather-demo).
+[Install GitSense Chat](#quick-start) and give it a few minutes to catch up. You don't need to restart your agents or start new sessions.
+
+Your agent's next reply could be a remote control, a table you can sort or a form you and your other agents can fill out together. Even after you quit an agent, you can [use its last reply to put other agents to work](#weather-demo).
 
 <h3 align="center">Your agents work at machine speed. You don't have to.</h3>
 
@@ -16,6 +18,8 @@ Links can do more than you think in GitSense Chat.
 <a href="assets/readme/workshop-part-1-teaser-play.webp">Full image</a> · <a href="assets/readme/workshop-part-1.mp4?raw=true">Download</a> · MP4 · 9.0 MB · 0:47</p>
 
 <a href="assets/readme/workshop-part-1.mp4"><img src="assets/readme/workshop-part-1-teaser-play.webp" alt="Watch the 47-second demo: Open workshop documents from Claude's checklist and ask Codex to price the equipment without typing a message." width="100%"></a>
+
+It's the same reply you see in your agent's desktop app. GitSense Chat just lets you do more with it.
 
 <h3 align="center">Your agents know a lot, but they don't know everything you do.</h3>
 
