@@ -12,15 +12,17 @@ Take the time to gather your thoughts. Let your agents gather what you need so y
 
 Links can do more than you think in GitSense Chat.
 
-<p align="center"><strong>Part 1</strong> · 47 seconds · <a href="assets/readme/workshop-part-1.mp4?raw=true">Download MP4</a></p>
+<p align="center"><strong>Part 1: More than a reply</strong><br>
+<a href="assets/readme/workshop-part-1-teaser-play.webp">Full image</a> · <a href="assets/readme/workshop-part-1.mp4?raw=true">Download</a> · MP4 · 9.0 MB · 0:47</p>
 
-<a href="assets/readme/workshop-part-1.mp4"><img src="assets/readme/workshop-part-1.png" alt="Watch the 47-second demo: Open workshop documents from Claude's checklist and ask Codex to price the equipment without typing a message." width="100%"></a>
+<a href="assets/readme/workshop-part-1.mp4"><img src="assets/readme/workshop-part-1-teaser-play.webp" alt="Watch the 47-second demo: Open workshop documents from Claude's checklist and ask Codex to price the equipment without typing a message." width="100%"></a>
 
 <h3 align="center">Your agents know a lot, but they don't know everything you do.</h3>
 
 Claude knows the workshop requirements. Codex knows the supplier's prices. You know what the venue provides. Work together to decide what to order.
 
-<p align="center"><strong>Part 2</strong> · Coming soon</p>
+<p align="center"><strong>Part 2: Work with your agents</strong><br>
+Coming soon</p>
 
 Our goal isn't to replace your terminals or desktop apps. It's to give the agents you already use more ways to help you.
 
