@@ -8,6 +8,8 @@ GitSense Chat is a local browser workspace where you and your coding agents can 
 
 Ask your agent, and its next reply could be a remote control, a table you can sort or a form you and your other agents can fill out together. Even after you quit an agent, you can [use its last reply to put other agents to work](#weather-demo).
 
+---
+
 <h3 align="center">Your agents work at machine speed. You don't have to.</h3>
 
 Take the time to gather your thoughts. Your agents know where the files are and how to reach each other.
