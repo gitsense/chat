@@ -65,22 +65,6 @@ Claude knows the requirements. Codex knows the prices. You know what the venue p
 
 Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your terminal of choice or a [supported desktop app](#current-support-and-boundaries). You can even work with sessions from before you installed GitSense Chat.
 
-Stop using GitSense Chat and your agents keep working.
-
----
-
-<a id="weather-demo"></a>
-<details>
-<summary><strong>See how a Group lead and a personal assistant work together in the weather demo</strong></summary>
-
-In this demo, six agents work together in a Group across two terminal apps. One of them leads the Group and coordinates the other five. My personal assistant works outside the Group, helping me keep track of all six and decide what to do next.
-
-At the end, I quit the lead and use the links in its last reply to put three other agents to work.
-
-<img src="assets/readme/hero-metrics-play.webp" alt="Four of six agents are selected. The Group lead runs in Pi alongside weather cards for Tokyo, London and New York. The terminals are Herdr App and Rex." width="100%">
-
-</details>
-
 ---
 
 <p align="center"><a href="#quick-start">Quick start</a> · <a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
@@ -158,6 +142,40 @@ Creating a Group doesn't restart your agents or send them instructions. For sear
 
 </details>
 
+<a id="weather-demo"></a>
+
+## Your agents can do more than you think
+
+<img src="assets/readme/guided-tour-comic.webp" alt="OpenCode turns a checklist into a presentation remote. An assistant waits without using tokens. Pi and OpenCode share progress through one file. Asked what locks you in when you keep your own tools, the agents reply, &quot;Convenience.&quot;" width="100%">
+
+Stop using GitSense Chat and your agents keep working.
+
+<h3 align="center">Seven agents. Two terminal apps. One guided tour.</h3>
+
+Your Group lead coordinates the work. Your personal assistant helps you keep up. Watch how your agents share control of a Keynote presentation and help you choose between options.
+
+At the end, I quit the lead and use the links in its last reply to put three other agents to work.
+
+<p align="center"><em>Video coming soon.</em></p>
+
+<a id="how-gitsense-chat-works-today"></a>
+<details>
+<summary>How the demonstration works</summary>
+
+Six agents run in Herdr App and Rex. They all tagged their sessions `do-more`. We used `gsc -r --tag do-more --group` to bring them together in a Group called **More than a dashboard**.
+
+The first four cards show the Group lead and the weather in Tokyo, London and New York. My personal assistant works outside the Group and appears in the side panel. Its controls let me switch to the two presenters, OpenCode and Pi, without stopping the other agents.
+
+My agents wrote scripts for this demo. I approved the checklist actions and command links in GitSense Chat. Both presenters show the same saved checklist. Each tick runs a script that advances Keynote without another model call. A separate script watches for the last tick and notifies my assistant, so it doesn't use tokens while waiting.
+
+Back on the weather cards, the lead asks Antigravity to switch from London to Sydney and Claude Code to prepare a week of Tokyo weather. Claude Code sends the lead the week's high and low. My assistant lets me know when the table is ready, as I requested.
+
+Later, Codex and Antigravity write programs and give me forms to customize them. My assistant fills in both forms and explains its choices. I change one answer before approving them.
+
+When I quit the lead, its last reply stays visible. The three [approved links](#security) each run a local command that messages one of the remaining agents directly. They restore the original weather cards while the lead stays offline.
+
+</details>
+
 <a id="work-at-your-pace"></a>
 <a id="give-your-agents-more-ways-to-help"></a>
 
@@ -170,24 +188,6 @@ GitSense Chat reads your agents' session logs in near real time so you can follo
 In GitSense Chat, each agent in a Group has its own card. You can organize those cards into sections like **In progress** and **Done** so you and your agents know where things stand. Each Group can have its own lead, focused on the work in that Group.
 
 **Your colleagues need context, too.** Sharing session logs leaves them to piece together what happened. We want you to be able to [share a snapshot of a Group](#your-colleagues-need-context-too) instead. Your Group's lead could bring their Group's lead up to speed and answer follow-up questions.
-
-<a id="how-gitsense-chat-works-today"></a>
-<details>
-<summary>How did the weather demo work?</summary>
-
-In the [weather demo](#weather-demo), six agents run in Herdr App and Rex. They all tagged their sessions `do-more`. We used `gsc -r --tag do-more --group` to bring them together in a Group called **More than a dashboard**.
-
-The first four cards show the Group lead and the weather in Tokyo, London and New York. My personal assistant is a separate Pi session in the side panel. Its controls let me switch to the two presenters, OpenCode and Pi, without stopping the other agents.
-
-My agents wrote scripts for this demo. I approved the checklist actions and command links in GitSense Chat. Both presenters show the same saved checklist. Each tick runs a script that advances Keynote without another model call.
-
-Back on the weather cards, the lead asks Antigravity to switch from London to Sydney and Claude Code to prepare a week of Tokyo weather. Claude Code sends the lead the week's high and low. My assistant lets me know when the table is ready, as I requested.
-
-Later, Codex and Antigravity write programs and give me forms to customize them. My assistant fills in both forms and explains its choices. I change one answer before approving them.
-
-When I quit the lead, its last reply stays visible. The three [approved links](#security) each run a local command that messages one of the remaining agents directly. They restore the original weather cards while the lead stays offline.
-
-</details>
 
 <details>
 <summary>How does one agent read another agent's reply?</summary>
@@ -406,7 +406,6 @@ Review the matches and press `Enter` to create the Group and start a Pi lead. Th
 <a id="same-agents-same-replies-more-possibilities"></a>
 <a id="how-did-we-get-here"></a>
 <a id="how-did-we-build-the-pizza-party-planner"></a>
-<a id="your-agents-can-do-more-than-you-think"></a>
 <a id="share-the-controls-with-your-agents"></a>
 
 ## Rethink how you interact with your agents
