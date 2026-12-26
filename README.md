@@ -114,7 +114,7 @@ Creating a Group doesn't restart your agents or send them instructions. For sear
 
 <a id="workshop"></a>
 
-<h3 align="center">Your agents work at machine speed. You don't have to.</h3>
+## Your agents work at machine speed. You don't have to.
 
 Let your agents gather what you need and prepare the next steps so you can pick up where you left off.
 
