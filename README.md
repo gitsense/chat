@@ -14,7 +14,7 @@ Ask your agent, and its next reply could be a remote control, a table you can so
 
 ---
 
-<p align="center"><a href="#quick-start">Quick start</a> · <a href="#workshop">Workshop</a> · <a href="#weather-demo">Guided tour</a> · <a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
+<p align="center"><a href="#workshop">Workshop</a> · <a href="#weather-demo">Guided tour</a> · <a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
 
 ## Quick start
 
