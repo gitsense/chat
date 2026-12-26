@@ -104,7 +104,11 @@ gsc sessions sync start -d   # Skip if your agent already started it
 
 The first sync can take a few minutes. Check progress with `gsc sessions sync status`.
 
-### Try it in a session you already have open
+**No restart. No new session. No agent skills to install.**
+
+<a id="try-it-in-a-session-you-already-have-open"></a>
+<details>
+<summary><strong>Try it in a session you already have open</strong></summary>
 
 Once GitSense Chat is installed and syncing, go back to a supported agent you had running before installation and ask:
 
@@ -116,9 +120,26 @@ Your agent can give the session a descriptive title, a summary and an avatar tha
 
 Open **Agent sessions** in GitSense Chat to see the updated Persona. In the terminal, use `gsc -r` to find the session by its new title, description or tags.
 
-**No restart. No new session. No agent skills to install.**
+</details>
+
+<details>
+<summary><strong>Discover what your agents can do with GitSense Chat</strong></summary>
+
+Ask your agent:
+
+```text
+Run gsc markdown guide links. What are my options for interactive links?
+```
+
+Or:
+
+```text
+Run gsc markdown guide forms. What types of interactive forms can we create?
+```
 
 To try something of your own, ask your agent to run `gsc experts init` and tell it what you have in mind. Your agent can help you work out the details.
+
+</details>
 
 <a id="create-your-first-group"></a>
 <details>
