@@ -1,73 +1,20 @@
 # GitSense Chat
 
+**Give your agents more ways to help you. Even after you quit them.**
+
+GitSense Chat is a local workspace for the coding agents you already use. It [reads their saved sessions](#how-gitsense-chat-works), so you don't need another API key, a proxy or a wrapper.
+
+[Install GitSense Chat](#quick-start) and give it a few minutes to read your existing sessions. You don't need to restart your agents or start new sessions.
+
+Ask your agent, and its next reply could be a remote control, a table you can sort or a form you and your other agents can fill out together.
+
 <h3 align="center">Your agents can do more than you think.</h3>
 
 <img src="assets/readme/hero-comic.webp" alt="OpenCode turns a checklist into a slide remote. An assistant waits without using tokens. Pi sees the same ticks because both checklists use one file. OpenCode heads off on vacation: &quot;Take your time. The remote works without me.&quot;" width="100%">
 
-<h3 align="center">Even after you quit them.</h3>
-
-GitSense Chat is a local workspace for the agents you already use. It [reads their saved sessions](#how-gitsense-chat-works), so you don't need another API key, a proxy or a wrapper.
-
-[Install GitSense Chat](#quick-start) and give it a few minutes to read your existing sessions. You don't need to restart your agents or start new sessions.
-
 ---
 
-<h3 align="center">Your agents work at machine speed. You don't have to.</h3>
-
-Let your agents gather what you need and prepare the next steps so you can pick up where you left off.
-
-Watch how you can bring Claude Desktop, Codex Desktop, Antigravity and Pi together to plan a workshop.
-
-Claude knows the requirements. Codex knows the prices. You know what the venue provides. Or at least you thought you did.
-
-<a id="meet-the-demo-guide"></a>
-
-<p align="center">Part 1<br>
-<strong>More than a reply</strong><br>
-<a href="assets/readme/workshop-part-1-teaser-play.webp">Full image</a> · <a href="assets/readme/workshop-part-1.mp4?raw=true">Download</a> · MP4 · 9.0 MB · 0:47</p>
-
-<a href="assets/readme/workshop-part-1.mp4"><img src="assets/readme/workshop-part-1-teaser-play.webp" alt="Watch the 47-second demo: Open workshop documents from Claude's checklist and ask Codex to price the equipment without typing a message." width="100%"></a>
-
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      Part 2<br>
-      <strong>Treat your agents like teammates</strong><br>
-      <img src="assets/readme/workshop-part-2-comic.webp" alt="You ask Claude to fill out Codex's order form, then cross out the projector because the venue has one." width="100%"><br>
-      <em>Why pass messages back and forth when you and your agents can work on the same form?</em>
-    </td>
-    <td width="50%" align="center" valign="top">
-      Part 3<br>
-      <strong>Give yourself a personal assistant</strong><br>
-      <img src="assets/readme/workshop-part-3-comic.webp" alt="Antigravity checks the venue update against the equipment order. The projector you crossed out is now out for repair." width="100%"><br>
-      <em>Get answers from across your Groups without having to know which agent to ask.</em>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top">
-      Part 4<br>
-      <strong>Give your team a lead</strong><br>
-      <img src="assets/readme/workshop-part-4-comic.webp" alt="The order is $85 over budget. You ask who's in charge. Pi replies, &quot;You are,&quot; and presents a $500 plan for your approval." width="100%"><br>
-      <em>Let one agent coordinate the others and bring you the decisions that need your attention.</em>
-    </td>
-    <td align="center" valign="top">
-      Part 5<br>
-      <strong>Quit an agent. Keep its help.</strong><br>
-      <img src="assets/readme/workshop-part-5-comic.webp" alt="You let Pi go over the price of RAM, then use the controls it left behind while Claude and Codex work. &quot;Still my best employee.&quot;" width="100%"><br>
-      <em>An agent doesn't have to be running for you to use the controls in its last reply.</em>
-    </td>
-  </tr>
-</table>
-
-> The agents were cast for the story, not benchmarked for the roles. Use the agents you like. GitSense Chat gives them more ways to help you.
-
-Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your terminal of choice or a [supported desktop app](#current-support-and-boundaries). You can even work with sessions from before you installed GitSense Chat.
-
-Stop using GitSense Chat and your agents keep working.
-
----
-
-<p align="center"><a href="#quick-start">Quick start</a> · <a href="#weather-demo">Guided tour</a> · <a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
+<p align="center"><a href="#quick-start">Quick start</a> · <a href="#workshop">Workshop</a> · <a href="#weather-demo">Guided tour</a> · <a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
 
 ## Quick start
 
@@ -162,6 +109,65 @@ If your sessions already share a tag, go straight to the Group form with `gsc -r
 Creating a Group doesn't restart your agents or send them instructions. For search and resume commands, see the [CLI session finder guide](https://github.com/gitsense/gsc-cli#find-this-session-again).
 
 </details>
+
+---
+
+<a id="workshop"></a>
+
+<h3 align="center">Your agents work at machine speed. You don't have to.</h3>
+
+Let your agents gather what you need and prepare the next steps so you can pick up where you left off.
+
+Watch how you can bring Claude Desktop, Codex Desktop, Antigravity and Pi together to plan a workshop.
+
+Claude knows the requirements. Codex knows the prices. You know what the venue provides. Or at least you thought you did.
+
+<a id="meet-the-demo-guide"></a>
+
+<p align="center">Part 1<br>
+<strong>More than a reply</strong><br>
+<a href="assets/readme/workshop-part-1-teaser-play.webp">Full image</a> · <a href="assets/readme/workshop-part-1.mp4?raw=true">Download</a> · MP4 · 9.0 MB · 0:47</p>
+
+<a href="assets/readme/workshop-part-1.mp4"><img src="assets/readme/workshop-part-1-teaser-play.webp" alt="Watch the 47-second demo: Open workshop documents from Claude's checklist and ask Codex to price the equipment without typing a message." width="100%"></a>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      Part 2<br>
+      <strong>Treat your agents like teammates</strong><br>
+      <img src="assets/readme/workshop-part-2-comic.webp" alt="You ask Claude to fill out Codex's order form, then cross out the projector because the venue has one." width="100%"><br>
+      <em>Why pass messages back and forth when you and your agents can work on the same form?</em>
+    </td>
+    <td width="50%" align="center" valign="top">
+      Part 3<br>
+      <strong>Give yourself a personal assistant</strong><br>
+      <img src="assets/readme/workshop-part-3-comic.webp" alt="Antigravity checks the venue update against the equipment order. The projector you crossed out is now out for repair." width="100%"><br>
+      <em>Get answers from across your Groups without having to know which agent to ask.</em>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      Part 4<br>
+      <strong>Give your team a lead</strong><br>
+      <img src="assets/readme/workshop-part-4-comic.webp" alt="The order is $85 over budget. You ask who's in charge. Pi replies, &quot;You are,&quot; and presents a $500 plan for your approval." width="100%"><br>
+      <em>Let one agent coordinate the others and bring you the decisions that need your attention.</em>
+    </td>
+    <td align="center" valign="top">
+      Part 5<br>
+      <strong>Quit an agent. Keep its help.</strong><br>
+      <img src="assets/readme/workshop-part-5-comic.webp" alt="You let Pi go over the price of RAM, then use the controls it left behind while Claude and Codex work. &quot;Still my best employee.&quot;" width="100%"><br>
+      <em>An agent doesn't have to be running for you to use the controls in its last reply.</em>
+    </td>
+  </tr>
+</table>
+
+> The agents were cast for the story, not benchmarked for the roles. Use the agents you like. GitSense Chat gives them more ways to help you.
+
+Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your terminal of choice or a [supported desktop app](#current-support-and-boundaries). You can even work with sessions from before you installed GitSense Chat.
+
+Stop using GitSense Chat and your agents keep working.
+
+---
 
 <a id="weather-demo"></a>
 <a id="your-agents-can-do-more-than-you-think"></a>
