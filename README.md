@@ -10,9 +10,9 @@ Ask your agent, and its next reply could be a remote control, a table you can so
 
 <h3 align="center">Your agents can do more than you think.</h3>
 
-<img src="assets/readme/hero-comic.webp" alt="Claude Code turns a checklist into a slide remote. Antigravity waits without using tokens. Codex sees the same ticks because both checklists use one file. Claude Code heads off on vacation: &quot;Take your time. The remote works without me.&quot;" width="100%">
+<p align="center">The comic is fiction. The features are real.<br>See for yourself in the <a href="#workshop">workshop demos</a> and the <a href="#weather-demo">guided tour</a>.</p>
 
-<p align="center"><strong>We're not kidding.</strong> See how your agents can <a href="#workshop">plan a workshop together</a> or <a href="#weather-demo">turn a checklist into a remote control</a>.</p>
+<img src="assets/readme/hero-comic.webp" alt="Claude Code turns a checklist into a slide remote. Antigravity waits without using tokens. Codex sees the same ticks because both checklists use one file. Claude Code heads off on vacation: &quot;Take your time. The remote works without me.&quot;" width="100%">
 
 <p align="center"><a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
 
