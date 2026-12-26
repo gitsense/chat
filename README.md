@@ -12,9 +12,9 @@ Ask your agent, and its next reply could be a remote control, a table you can so
 
 <img src="assets/readme/hero-comic.webp" alt="Claude Code turns a checklist into a slide remote. Antigravity waits without using tokens. Codex sees the same ticks because both checklists use one file. Claude Code heads off on vacation: &quot;Take your time. The remote works without me.&quot;" width="100%">
 
----
+<p align="center"><strong>We're not kidding.</strong> See how your agents can <a href="#workshop">plan a workshop together</a> or <a href="#weather-demo">turn a checklist into a remote control</a>.</p>
 
-<p align="center"><a href="#workshop">Workshop</a> · <a href="#weather-demo">Guided tour</a> · <a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
+<p align="center"><a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
 
 ## Quick start
 
@@ -110,8 +110,6 @@ Creating a Group doesn't restart your agents or send them instructions. For sear
 
 </details>
 
----
-
 <a id="workshop"></a>
 
 ## Your agents work at machine speed. You don't have to.
@@ -167,14 +165,12 @@ Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your terminal of 
 
 Stop using GitSense Chat and your agents keep working.
 
----
-
 <a id="weather-demo"></a>
 <a id="your-agents-can-do-more-than-you-think"></a>
 
 ## Remember the remote control?
 
-That wasn't a joke. Watch it in action.
+It's going to help us show you around.
 
 <h3 align="center">Seven agents. Two terminal apps. One guided tour.</h3>
 
