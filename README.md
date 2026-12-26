@@ -10,7 +10,7 @@ Ask your agent, and its next reply could be a remote control, a table you can so
 
 <h3 align="center">Your agents can do more than you think.</h3>
 
-<img src="assets/readme/hero-comic.webp" alt="OpenCode turns a checklist into a slide remote. An assistant waits without using tokens. Pi sees the same ticks because both checklists use one file. OpenCode heads off on vacation: &quot;Take your time. The remote works without me.&quot;" width="100%">
+<img src="assets/readme/hero-comic.webp" alt="Claude Code turns a checklist into a slide remote. Antigravity waits without using tokens. Codex sees the same ticks because both checklists use one file. Claude Code heads off on vacation: &quot;Take your time. The remote works without me.&quot;" width="100%">
 
 ---
 
