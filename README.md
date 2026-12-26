@@ -1,12 +1,14 @@
 # GitSense Chat
 
-**Give your agents more ways to help you. Even after you quit them.**
+<h3 align="center">Your agents can do more than you think.</h3>
 
-GitSense Chat is a local browser workspace where you and your coding agents can work together, even when they're running in different terminals or desktop apps. It [reads the sessions your agents already save](#how-gitsense-chat-works). There's no API key, proxy or wrapper to set up.
+<img src="assets/readme/hero-comic.webp" alt="OpenCode turns a checklist into a slide remote. An assistant waits without using tokens. Pi sees the same ticks because both checklists use one file. OpenCode heads off on vacation: &quot;Take your time. The remote works without me.&quot;" width="100%">
+
+<h3 align="center">Even after you quit them.</h3>
+
+GitSense Chat is a local workspace for the agents you already use. It [reads their saved sessions](#how-gitsense-chat-works), so you don't need another API key, a proxy or a wrapper.
 
 [Install GitSense Chat](#quick-start) and give it a few minutes to read your existing sessions. You don't need to restart your agents or start new sessions.
-
-Ask your agent, and its next reply could be a remote control, a table you can sort or a form you and your other agents can fill out together. Even after you quit an agent, you can [use its last reply to put other agents to work](#weather-demo).
 
 ---
 
@@ -61,9 +63,11 @@ Claude knows the requirements. Codex knows the prices. You know what the venue p
 
 Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your terminal of choice or a [supported desktop app](#current-support-and-boundaries). You can even work with sessions from before you installed GitSense Chat.
 
+Stop using GitSense Chat and your agents keep working.
+
 ---
 
-<p align="center"><a href="#quick-start">Quick start</a> · <a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
+<p align="center"><a href="#quick-start">Quick start</a> · <a href="#weather-demo">Guided tour</a> · <a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
 
 ## Quick start
 
@@ -160,18 +164,15 @@ Creating a Group doesn't restart your agents or send them instructions. For sear
 </details>
 
 <a id="weather-demo"></a>
+<a id="your-agents-can-do-more-than-you-think"></a>
 
-## Your agents can do more than you think
+## Remember the remote control?
 
-<img src="assets/readme/guided-tour-comic.webp" alt="OpenCode turns a checklist into a presentation remote. An assistant waits without using tokens. Pi and OpenCode share progress through one file. Asked what locks you in when you keep your own tools, the agents reply, &quot;Convenience.&quot;" width="100%">
-
-Stop using GitSense Chat and your agents keep working.
+That wasn't a joke. Watch it in action.
 
 <h3 align="center">Seven agents. Two terminal apps. One guided tour.</h3>
 
-Your Group lead coordinates the work. Your personal assistant helps you keep up. Watch how your agents share control of a Keynote presentation and help you choose between options.
-
-At the end, I quit the lead and use the links in its last reply to put three other agents to work.
+Your Group lead coordinates the work. Your personal assistant helps you keep up. Watch how your agents share control of a Keynote presentation and help you make decisions.
 
 <p align="center"><em>Video coming soon.</em></p>
 
