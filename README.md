@@ -12,11 +12,7 @@ Ask your agent, and its next reply could be a remote control, a table you can so
 
 <h3 align="center">Your agents work at machine speed. You don't have to.</h3>
 
-Take the time to gather your thoughts. Your agents know where the files are and how to reach each other.
-
-Let them prepare the next steps so you can pick up where you left off without scrolling through a wall of text or jumping between tabs and applications.
-
-**Starting another agent is easy. Keeping up with all of them is the hard part.**
+Let your agents gather what you need and prepare the next steps so you can pick up where you left off.
 
 Watch how you can bring Claude Desktop, Codex Desktop, Antigravity and Pi together to plan a workshop.
 
@@ -238,7 +234,9 @@ The other agents don't need to run or repeat themselves. Your lead uses tokens t
 
 ## Scale your attention
 
-Some agents finish their work in seconds. Others might work with you for months. You can't keep up with every conversation, and you shouldn't have to.
+**Starting another agent is easy. Keeping up with all of them is the hard part.**
+
+Some agents finish their work in seconds. Others might work with you for months.
 
 | | How it helps |
 |---|---|
