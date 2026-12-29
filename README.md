@@ -12,7 +12,7 @@ Ask your agent, and its next reply could be a remote control, a table you can so
 
 <p align="center"><strong>The comics are fiction. The features are real.</strong></p>
 
-<p align="center">One click. Four agents. Each in its own app.</p>
+<p align="center">With one click, ask four agents what's for dinner. They all answer on one page without leaving their apps.</p>
 
 <table align="center">
   <tr>
