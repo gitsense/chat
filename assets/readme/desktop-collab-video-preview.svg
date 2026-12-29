@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="620" viewBox="0 0 1920 620" role="img" aria-labelledby="title desc">
+  <title id="title">Video coming soon: Desktop collab page walkthrough</title>
+  <desc id="desc">Wide video teaser showing Claude Desktop split 30/70 with a GitSense Chat collab page beside the chat, while Codex Desktop and Antigravity Desktop update their sections from their own apps.</desc>
+
+  <!-- Outer canvas -->
+  <rect width="1920" height="620" rx="24" fill="#eef3f8"/>
+
+  <!-- Main window: Claude Desktop (30/70 split) -->
+  <g transform="translate(44, 42)">
+    <rect width="1220" height="536" rx="18" fill="#ffffff" stroke="#b9c7d8" stroke-width="2.5"/>
+    <!-- Title bar -->
+    <path d="M0 54 H1220" stroke="#dbe3ec" stroke-width="2"/>
+    <g fill="#c0ccd9">
+      <circle cx="28" cy="27" r="7"/>
+      <circle cx="52" cy="27" r="7"/>
+      <circle cx="76" cy="27" r="7"/>
+    </g>
+    <text x="610" y="34" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="600" fill="#1b314b">Claude Desktop</text>
+
+    <!-- 30/70 vertical divider -->
+    <path d="M366 54 V536" stroke="#dbe3ec" stroke-width="2"/>
+
+    <!-- Left 30%: Chat pane -->
+    <rect x="24" y="80" width="318" height="58" rx="12" fill="#f3f6fa" stroke="#dbe3ec" stroke-width="1.5"/>
+    <text x="42" y="105" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#506780">You</text>
+    <text x="42" y="126" font-family="SFMono-Regular, Menlo, monospace" font-size="14" fill="#1b314b">Run gsc collab...</text>
+
+    <rect x="24" y="156" width="318" height="92" rx="12" fill="#fff7f3" stroke="#f0cfc2" stroke-width="1.5"/>
+    <text x="42" y="182" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#b84a27">Claude</text>
+    <text x="42" y="206" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" fill="#33485e">Opened Release Review</text>
+    <text x="42" y="228" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" fill="#33485e">beside this chat.</text>
+
+    <!-- Quiet input box at bottom of 30% pane -->
+    <rect x="24" y="464" width="318" height="48" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="42" y="494" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" fill="#7c90a6">Ask Claude...</text>
+
+    <!-- Right 70%: GitSense Chat Collab Page -->
+    <rect x="390" y="76" width="806" height="436" rx="14" fill="#fafcfe" stroke="#cbd5e1" stroke-width="2"/>
+    <!-- Page header bar -->
+    <path d="M390 124 H1196" stroke="#e2e8f0" stroke-width="1.5"/>
+    <text x="414" y="107" font-family="Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#1b314b">GitSense Chat  ·  Release Review</text>
+    <rect x="1064" y="88" width="112" height="26" rx="13" fill="#e6f6ee"/>
+    <circle cx="1080" cy="101" r="4.5" fill="#1f9d62"/>
+    <text x="1092" y="106" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#16653e">Live sync</text>
+
+    <!-- Section 1: Code & Diff (Claude) -->
+    <rect x="414" y="142" width="758" height="104" rx="10" fill="#ffffff" stroke="#dbe3ec" stroke-width="1.5"/>
+    <text x="434" y="170" font-family="Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#1b314b">Code &amp; Diff</text>
+    <rect x="1064" y="152" width="90" height="24" rx="12" fill="#fff0ea"/>
+    <text x="1109" y="168" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#b84a27">Claude</text>
+    <rect x="434" y="186" width="220" height="10" rx="5" fill="#d9e3ee"/>
+    <rect x="434" y="208" width="144" height="26" rx="6" fill="#eef4fb" stroke="#9eb3ce" stroke-width="1.2"/>
+    <text x="506" y="226" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#1b314b">Open diff</text>
+
+    <!-- Section 2: Tests & Benchmarks (Codex) -->
+    <rect x="414" y="262" width="758" height="104" rx="10" fill="#ffffff" stroke="#dbe3ec" stroke-width="1.5"/>
+    <text x="434" y="290" font-family="Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#1b314b">Tests &amp; Benchmarks</text>
+    <rect x="1064" y="272" width="90" height="24" rx="12" fill="#eef2ff"/>
+    <text x="1109" y="288" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#3b5bdb">Codex</text>
+    <rect x="434" y="306" width="180" height="40" rx="6" fill="#f7f9fc" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="450" y="331" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" fill="#16653e">42/42 passing</text>
+    <rect x="628" y="306" width="170" height="40" rx="6" fill="#f7f9fc" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="644" y="331" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#33485e">Latency: 12ms</text>
+    <rect x="812" y="306" width="150" height="40" rx="6" fill="#f7f9fc" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="828" y="331" font-family="Helvetica Neue, Arial, sans-serif" font-size="14" fill="#33485e">Cost: $0.04</text>
+
+    <!-- Section 3: UI Walkthrough (Antigravity) -->
+    <rect x="414" y="382" width="758" height="110" rx="10" fill="#ffffff" stroke="#dbe3ec" stroke-width="1.5"/>
+    <text x="434" y="410" font-family="Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#1b314b">UI Check (Walkthrough)</text>
+    <rect x="1036" y="392" width="118" height="24" rx="12" fill="#eef7ff"/>
+    <text x="1095" y="408" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#1d6fa5">Antigravity</text>
+    <rect x="434" y="428" width="248" height="10" rx="5" fill="#d9e3ee"/>
+    <rect x="434" y="450" width="196" height="10" rx="5" fill="#e6edf5"/>
+    <rect x="726" y="424" width="214" height="52" rx="8" fill="#fffbeb" stroke="#e9cf7c" stroke-width="1.2"/>
+    <text x="742" y="446" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#7c5a10">Note from you</text>
+    <text x="742" y="465" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" fill="#5c4410">Fix header first</text>
+  </g>
+
+  <!-- Clean stepped connectors from right windows to their owned sections -->
+  <g stroke="#94a8bf" stroke-width="2.5" stroke-dasharray="7 6" fill="none">
+    <path d="M1346 148 H1305 V356 H1264"/>
+    <path d="M1346 382 H1305 V478 H1264"/>
+  </g>
+
+  <!-- Right top: Codex Desktop -->
+  <g transform="translate(1346, 42)">
+    <rect width="530" height="212" rx="18" fill="#ffffff" stroke="#b9c7d8" stroke-width="2.5"/>
+    <path d="M0 46 H530" stroke="#dbe3ec" stroke-width="2"/>
+    <g fill="#c0ccd9">
+      <circle cx="24" cy="23" r="6"/>
+      <circle cx="44" cy="23" r="6"/>
+      <circle cx="64" cy="23" r="6"/>
+    </g>
+    <text x="265" y="30" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="600" fill="#1b314b">Codex Desktop</text>
+    <text x="28" y="88" font-family="Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="600" fill="#3b5bdb">Updating Tests &amp; Benchmarks</text>
+    <rect x="28" y="106" width="474" height="12" rx="6" fill="#e4ecf5"/>
+    <rect x="28" y="142" width="474" height="42" rx="10" fill="#f7f9fc" stroke="#dbe3ec" stroke-width="1.5"/>
+    <text x="44" y="168" font-family="SFMono-Regular, Menlo, monospace" font-size="14" fill="#33485e">gsc pages patch release-review tests ...</text>
+  </g>
+
+  <!-- Right middle: Antigravity Desktop -->
+  <g transform="translate(1346, 276)">
+    <rect width="530" height="212" rx="18" fill="#ffffff" stroke="#b9c7d8" stroke-width="2.5"/>
+    <path d="M0 46 H530" stroke="#dbe3ec" stroke-width="2"/>
+    <g fill="#c0ccd9">
+      <circle cx="24" cy="23" r="6"/>
+      <circle cx="44" cy="23" r="6"/>
+      <circle cx="64" cy="23" r="6"/>
+    </g>
+    <text x="265" y="30" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="600" fill="#1b314b">Antigravity Desktop</text>
+    <text x="28" y="88" font-family="Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="600" fill="#1d6fa5">Updating UI Check</text>
+    <rect x="28" y="106" width="474" height="12" rx="6" fill="#e4ecf5"/>
+    <rect x="28" y="142" width="474" height="42" rx="10" fill="#f7f9fc" stroke="#dbe3ec" stroke-width="1.5"/>
+    <text x="44" y="168" font-family="SFMono-Regular, Menlo, monospace" font-size="14" fill="#33485e">gsc pages stage focus release-review ...</text>
+  </g>
+
+  <!-- Clean Video coming soon pill sitting below Antigravity Desktop with zero overlap -->
+  <g transform="translate(1346, 512)">
+    <rect width="530" height="66" rx="14" fill="#161f2c"/>
+    <polygon points="116,19 116,47 140,33" fill="#ffffff"/>
+    <text x="158" y="42" font-family="Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="600" fill="#ffffff">Video coming soon</text>
+  </g>
+</svg>

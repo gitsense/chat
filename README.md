@@ -8,13 +8,15 @@ GitSense Chat is a local workspace for the coding agents you already use. It [re
 
 Ask your agent, and its next reply could be a remote control, a table you can sort or a form you and your other agents can fill out together.
 
-<h2 align="center">Give Claude, Codex and Antigravity Desktop a shared workspace for you and all your agents.</h2>
+<h2 align="center">A shared workspace for you and all your agents.</h2>
 
-<p align="center"><strong>All it takes is a single sentence.</strong></p>
+<p align="center"><strong>Open it inside Claude, Codex or Antigravity Desktop with a single sentence.</strong></p>
 
 <p align="center">The comics are fiction. The features are real.</p>
 
 <p align="center"><a href="assets/readme/desktop-collab.webp"><img src="assets/readme/desktop-collab.webp" alt="In Panel 1, a person in Claude Desktop is buried in scrolling text and says: Too much to scroll. Run gsc collab. Claude asks: Want me to put this on a shared page beside our chat? In Panel 2, Claude Desktop splits 30/70 with a Release Review collab page beside the chat. Claude updates Code &amp; Diff, Codex updates Tests &amp; Benchmarks from its own window, Antigravity updates UI Check from its own window, and the person adds a note: Fix header first. Caption: Same app. Three agents. One page." width="100%"></a></p>
+
+<p align="center"><img src="assets/readme/desktop-collab-video-preview.svg" alt="Video coming soon. Preview of Claude Desktop split 30/70 with a GitSense Chat collab page beside the chat, with Codex Desktop and Antigravity Desktop updating their sections from their own apps." width="100%"></p>
 
 Once GitSense Chat is installed, stay in the desktop app you already have open and type:
 
