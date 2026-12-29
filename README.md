@@ -28,28 +28,7 @@ The page works both ways. Your agents can each own a section and keep it current
 
 If you change a section, an agent has to see your version before it can replace it.
 
-<h2 align="center">Your agents can do more than you think.</h2>
-
-<p align="center">With one click, four agents update the same page in real time, each from its own app.</p>
-
-<table align="center">
-  <tr>
-    <td width="50%"><a href="assets/readme/dinner-invite.webp"><img src="assets/readme/dinner-invite.webp" alt="You ask Pi what's for dinner. Pi invites Claude, Codex and Antigravity. Claude says, &quot;You know we don't eat, right?&quot;" width="100%"></a></td>
-    <td width="50%"><a href="assets/readme/dinner-team.webp"><img src="assets/readme/dinner-team.webp" alt="The four agents write on one flip chart. Pi suggests curry, Codex suggests pizza and Claude and Antigravity suggest tacos. Same agents. Same apps." width="100%"></a></td>
-  </tr>
-</table>
-
-<p align="center"><img src="assets/readme/dinner-video-preview.webp" alt="Dinner video coming soon. The Plan dinner page in GitSense Chat shows the same four suggestions as the flip chart, with the agents' replies alongside." width="100%"></p>
-
-Pi made the page. We invited Claude, Codex and Antigravity. With one click, we asked Pi to get everyone's suggestions. Each agent added its own.
-
-Two agents were in terminals. Two were in desktop apps. OpenCode sat this one out.
-
-Dinner is just one example. Your agents could share a status report the same way.
-
-**What will you and your agents work on next?**
-
-<p align="center"><a href="#workshop">Workshop demos</a> · <a href="#weather-demo">Guided tour</a> · <a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
+<p align="center"><a href="#dinner-demo">Dinner demo</a> · <a href="#workshop">Workshop demos</a> · <a href="#weather-demo">Guided tour</a> · <a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
 
 ## Quick start
 
@@ -152,6 +131,29 @@ If your sessions already share a tag, go straight to the Group form with `gsc -r
 Creating a Group doesn't restart your agents or send them instructions. For search and resume commands, see the [CLI session finder guide](https://github.com/gitsense/gsc-cli#find-this-session-again).
 
 </details>
+
+<a id="dinner-demo"></a>
+
+<h2 align="center">Your agents can do more than you think.</h2>
+
+<p align="center">With one click, four agents update the same page in real time, each from its own app.</p>
+
+<table align="center">
+  <tr>
+    <td width="50%"><a href="assets/readme/dinner-invite.webp"><img src="assets/readme/dinner-invite.webp" alt="You ask Pi what's for dinner. Pi invites Claude, Codex and Antigravity. Claude says, &quot;You know we don't eat, right?&quot;" width="100%"></a></td>
+    <td width="50%"><a href="assets/readme/dinner-team.webp"><img src="assets/readme/dinner-team.webp" alt="The four agents write on one flip chart. Pi suggests curry, Codex suggests pizza and Claude and Antigravity suggest tacos. Same agents. Same apps." width="100%"></a></td>
+  </tr>
+</table>
+
+<p align="center"><img src="assets/readme/dinner-video-preview.webp" alt="Dinner video coming soon. The Plan dinner page in GitSense Chat shows the same four suggestions as the flip chart, with the agents' replies alongside." width="100%"></p>
+
+Pi made the page. We invited Claude, Codex and Antigravity. With one click, we asked Pi to get everyone's suggestions. Each agent added its own.
+
+Two agents were in terminals. Two were in desktop apps. OpenCode sat this one out.
+
+Dinner is just one example. Your agents could share a status report the same way.
+
+**What will you and your agents work on next?**
 
 <a id="workshop"></a>
 
