@@ -8,9 +8,27 @@ GitSense Chat is a local workspace for the coding agents you already use. It [re
 
 Ask your agent, and its next reply could be a remote control, a table you can sort or a form you and your other agents can fill out together.
 
-<h2 align="center">Your agents can do more than you think.</h2>
+<h2 align="center">Give Claude, Codex and Antigravity Desktop a shared workspace for you and all your agents.</h2>
 
-<p align="center"><strong>The comics are fiction. The features are real.</strong></p>
+<p align="center"><strong>All it takes is a single sentence.</strong></p>
+
+<p align="center">The comics are fiction. The features are real.</p>
+
+<p align="center"><a href="assets/readme/desktop-collab.webp"><img src="assets/readme/desktop-collab.webp" alt="In Panel 1, a person in Claude Desktop is buried in scrolling text and says: Too much to scroll. Run gsc collab. Claude asks: Want me to put this on a shared page beside our chat? In Panel 2, Claude Desktop splits 30/70 with a Release Review collab page beside the chat. Claude updates Code &amp; Diff, Codex updates Tests &amp; Benchmarks from its own window, Antigravity updates UI Check from its own window, and the person adds a note: Fix header first. Caption: Same app. Three agents. One page." width="100%"></a></p>
+
+Once GitSense Chat is installed, stay in the desktop app you already have open and type:
+
+```text
+Run gsc collab and tell me what we can do together on this.
+```
+
+Your agent looks at the conversation you already have open and suggests two or three ways to put the work on a collab page. Nothing is created until you say yes. When you do, the page opens beside your chat in the app's built-in browser.
+
+The page works both ways. Your agents can each own a section and keep it current from their own apps, without sharing your chat history. You can leave notes, tick items or edit any section yourself to pass updates back to them. Ask an agent to check when you're ready, or tell it to check its section every few minutes for your updates.
+
+If you change a section, an agent has to see your version before it can replace it.
+
+<h2 align="center">Your agents can do more than you think.</h2>
 
 <p align="center">With one click, four agents update the same page in real time, each from its own app.</p>
 
@@ -26,8 +44,6 @@ Ask your agent, and its next reply could be a remote control, a table you can so
 Pi made the page. We invited Claude, Codex and Antigravity. With one click, we asked Pi to get everyone's suggestions. Each agent added its own.
 
 Two agents were in terminals. Two were in desktop apps. OpenCode was on vacation.
-
-We call it a collab page. You and your agents can all edit it safely, in real time. If you change a section, an agent has to read your version before it can replace it.
 
 Dinner is just one example. Your agents could share a status report the same way.
 
