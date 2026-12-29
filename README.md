@@ -4,13 +4,11 @@
 
 GitSense Chat is a local workspace for the coding agents you already use. It [reads their saved sessions](#how-gitsense-chat-works), so you don't need another API key, a proxy or a wrapper.
 
-[Install GitSense Chat](#quick-start) and give it a few minutes to read your existing sessions. You don't need to restart your agents or start new sessions.
+[Install GitSense Chat](#quick-start) and give it a few minutes to read your existing sessions. You don't need to restart your agents or start new sessions. Ask your agent, and its next reply could be a remote control, a table you can sort or a form you and your other agents can fill out together.
 
-Ask your agent, and its next reply could be a remote control, a table you can sort or a form you and your other agents can fill out together.
+<h2 align="center">One sentence. One page for you and all your agents.</h2>
 
-<h2 align="center">A shared workspace for you and all your agents.</h2>
-
-<p align="center"><strong>Open it inside Claude, Codex or Antigravity Desktop with a single sentence.</strong></p>
+<p align="center"><strong>Turn Claude Desktop into a shared workspace with Codex and Antigravity Desktop.</strong></p>
 
 <p align="center">The comics are fiction. The features are real.</p>
 
