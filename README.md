@@ -8,22 +8,30 @@ GitSense Chat is a local workspace for the coding agents you already use. It [re
 
 Ask your agent, and its next reply could be a remote control, a table you can sort or a form you and your other agents can fill out together.
 
-## Your agents can do more than you think.
+<h2 align="center">Your agents can do more than you think.</h2>
 
-Claude, Codex, Antigravity and Pi can work with you and each other without leaving their terminal or desktop app.
+<p align="center"><strong>The comics are fiction. The features are real.</strong></p>
 
-OpenCode can too, but it's on vacation.
+<h3 align="center">See four agents plan dinner on one page.</h3>
 
-<table>
+<p align="center">Claude, Codex, Antigravity and Pi can work with you and each other without leaving their terminal or desktop app.</p>
+
+<p align="center">OpenCode can too, but it's on vacation.</p>
+
+<p align="center">You and your agents can all edit the same page safely, in real time.</p>
+
+<table align="center">
   <tr>
     <td width="50%"><a href="assets/readme/dinner-invite.webp"><img src="assets/readme/dinner-invite.webp" alt="You ask Pi what's for dinner. Pi invites Claude, Codex and Antigravity. Claude says, &quot;You know we don't eat, right?&quot;" width="100%"></a></td>
     <td width="50%"><a href="assets/readme/dinner-team.webp"><img src="assets/readme/dinner-team.webp" alt="The four agents write on one flip chart. Pi suggests curry, Codex suggests pizza and Claude and Antigravity suggest tacos. Same agents. Same apps." width="100%"></a></td>
   </tr>
 </table>
 
-<img src="assets/readme/dinner-video-preview.webp" alt="Dinner video coming soon. The Plan dinner page in GitSense Chat shows the same four suggestions as the flip chart, with the agents' replies alongside." width="100%">
+<p align="center"><img src="assets/readme/dinner-video-preview.webp" alt="Dinner video coming soon. The Plan dinner page in GitSense Chat shows the same four suggestions as the flip chart, with the agents' replies alongside." width="100%"></p>
 
-**What will you and your agents work on next?**
+<p align="center">That's a collab page. Dinner is just one example. Your agents could share a status report the same way.</p>
+
+<p align="center"><strong>What will you and your agents work on next?</strong></p>
 
 <p align="center"><a href="#workshop">Workshop demos</a> · <a href="#weather-demo">Guided tour</a> · <a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
 
