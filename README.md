@@ -2,7 +2,7 @@
 
 **Give your agents more ways to help you. Even after you quit them.**
 
-GitSense Chat is a local workspace for the coding agents you already use. It [reads their saved sessions](#how-gitsense-chat-works), so you don't need another API key, a proxy or a wrapper.
+GitSense Chat is a local workspace for Claude Code, Codex, Antigravity, Pi and OpenCode. Keep running them in your terminal or a [supported desktop app](#current-support-and-boundaries). GitSense Chat [reads their saved sessions](#how-gitsense-chat-works), so you don't need another API key, a proxy or a wrapper.
 
 Your agent's next reply could be a table you can sort, a page you can edit together or a [remote control for your Keynote presentation](#weather-demo). The remote still works after you quit the agent.
 
@@ -12,25 +12,17 @@ Your agent's next reply could be a table you can sort, a page you can edit toget
 
 Claude, Codex and Antigravity keep working in their own apps. GitSense Chat gives you one shared page you can all safely edit.
 
-To try a shared page, stay in the desktop app you already have open and type:
-
-```text
-Run `gsc collab`, then ask me what page to create and which agents to invite.
-```
-
-Your agent suggests a page based on your conversation and asks who to invite. Nothing is created or sent until you say yes. Ask it to open the page beside your chat in the app's built-in browser.
-
-Stay in Claude Desktop while Codex adds test results and Antigravity walks you through the UI. You can review the changes, tick off items and leave a note like "Fix header first" right beside the work.
-
-Each agent can keep its section up to date without sharing your chat history. You can edit any section or add one of your own. If someone changes a section while you're editing it, GitSense Chat warns you before you overwrite their changes. Your agents get the same protection.
-
-<p align="center"><strong>Same window. Three agents. One page.</strong></p>
-
 <p align="center"><a href="assets/readme/desktop-collab.webp"><img src="assets/readme/desktop-collab.webp" alt="In Panel 1, a person in Claude Desktop is buried in scrolling text and says: Too much to scroll. Run gsc collab. Claude asks: Want me to put this on a shared page beside our chat? In Panel 2, Claude Desktop splits 30/70 with a Release Review collab page beside the chat. Claude updates Code &amp; Diff, Codex updates Tests &amp; Benchmarks from its own window, Antigravity updates UI Check from its own window, and the person adds a note: Fix header first. Caption: Same app. Three agents. One page." width="100%"></a></p>
 
 <p align="center"><strong>The comic is fictional. The features are real.</strong></p>
 
 <p align="center"><img src="assets/readme/desktop-collab-video-preview.svg" alt="Video coming soon. Preview of Claude Desktop split 30/70 with a GitSense Chat collab page beside the chat, with Codex Desktop and Antigravity updating their sections from their own apps." width="100%"></p>
+
+Each agent can keep its section up to date without sharing your chat history. You can review the changes, tick off items, edit any section or add one of your own.
+
+If someone changes a section while you're editing it, GitSense Chat warns you before you overwrite their changes. Your agents get the same protection.
+
+Once GitSense Chat is installed, stay in the desktop app you already have open and ask your agent to run `gsc collab`. It suggests a page based on your conversation and asks who to invite. Nothing is created or sent until you say yes. Ask it to open the page beside your chat in the app's built-in browser.
 
 > Pi and OpenCode can work on the same page, too. You'll meet them in the demos below.
 
