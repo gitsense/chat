@@ -8,7 +8,7 @@ GitSense Chat is a local workspace for the coding agents you already use. It [re
 
 Ask your agent, and its next reply could be a remote control, a table you can sort or a form you and your other agents can fill out together.
 
-<h3 align="center">Your agents can do more than you think.</h3>
+<h2 align="center">Your agents can do more than you think.</h2>
 
 <p align="center"><strong>The comics are fiction. The features are real.</strong></p>
 
