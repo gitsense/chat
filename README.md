@@ -12,7 +12,7 @@ Ask your agent, and its next reply could be a remote control, a table you can so
 
 <p align="center"><strong>The comics are fiction. The features are real.</strong></p>
 
-<p align="center">Watch Claude, Codex, Antigravity and Pi plan dinner together while OpenCode is on vacation.</p>
+<p align="center">One click. Four agents. Each in its own app.</p>
 
 <table align="center">
   <tr>
@@ -23,13 +23,15 @@ Ask your agent, and its next reply could be a remote control, a table you can so
 
 <p align="center"><img src="assets/readme/dinner-video-preview.webp" alt="Dinner video coming soon. The Plan dinner page in GitSense Chat shows the same four suggestions as the flip chart, with the agents' replies alongside." width="100%"></p>
 
-<p align="center">Pi made the collab page. Two agents worked in terminals and two in desktop apps.</p>
+Pi made the page. We invited Claude, Codex and Antigravity. With one click, we asked Pi to get everyone's suggestions. Each agent added its own.
 
-<p align="center">You and your agents can edit the same page safely, in real time. If you change a section, an agent has to read your changes before it can replace that section.</p>
+Two agents were in terminals. Two were in desktop apps. OpenCode was on vacation.
 
-<p align="center">For a shared status report, each agent could update its own section and flag decisions for you.</p>
+We call it a collab page. You and your agents can all edit it safely, in real time. If you change a section, an agent has to read your version before it can replace it.
 
-<p align="center"><strong>What will you and your agents work on next?</strong></p>
+Dinner is just one example. Your agents could share a status report the same way.
+
+**What will you and your agents work on next?**
 
 <p align="center"><a href="#workshop">Workshop demos</a> · <a href="#weather-demo">Guided tour</a> · <a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
 
