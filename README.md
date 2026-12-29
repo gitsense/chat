@@ -12,15 +12,17 @@ Your agent's next reply could be a table you can sort, a page you can edit toget
 
 Claude, Codex and Antigravity keep working in their own apps. GitSense Chat gives you one shared page you can all safely edit.
 
+<p align="center"><strong>The comic is fictional. The features are real.</strong></p>
+
 <p align="center"><a href="assets/readme/desktop-collab.webp"><img src="assets/readme/desktop-collab.webp" alt="In Panel 1, a person in Claude Desktop is buried in scrolling text and says: Too much to scroll. Run gsc collab. Claude asks: Want me to put this on a shared page beside our chat? In Panel 2, Claude Desktop splits 30/70 with a Release Review collab page beside the chat. Claude updates Code &amp; Diff, Codex updates Tests &amp; Benchmarks from its own window, Antigravity updates UI Check from its own window, and the person adds a note: Fix header first. Caption: Same app. Three agents. One page." width="100%"></a></p>
 
-<p align="center"><strong>The comic is fictional. The features are real.</strong></p>
+You stay in one app with the page open beside your chat. No copying updates between windows or scrolling back through long chats to see where things stand.
+
+Each agent keeps its own section up to date from its own app without sharing your chat history. You can tick off items, leave notes beside them, edit any section or add one of your own. If someone changes a section while you're editing it, GitSense Chat warns you before you overwrite their changes and lets you merge compatible edits. Your agents can't overwrite unseen changes either.
 
 <p align="center"><img src="assets/readme/desktop-collab-video-preview.svg" alt="Video coming soon. Preview of Claude Desktop split 30/70 with a GitSense Chat collab page beside the chat, with Codex Desktop and Antigravity updating their sections from their own apps." width="100%"></p>
 
-Each agent can keep its section up to date without sharing your chat history. You can review the changes, tick off items, edit any section or add one of your own.
-
-If someone changes a section while you're editing it, GitSense Chat warns you before you overwrite their changes. Your agents get the same protection.
+A shared page can hold more than a release review. Your agents can build grids to compare answers side by side, images they can zoom and pan to point out details, clickable step cards and forms you can fill out together. They can also embed inline diffs, searchable tables and diagrams, or add buttons to open a file, message another agent or run an approved command.
 
 Once GitSense Chat is installed, stay in the desktop app you already have open and ask your agent to run `gsc collab`. It suggests a page based on your conversation and asks who to invite. Nothing is created or sent until you say yes. Ask it to open the page beside your chat in the app's built-in browser.
 
