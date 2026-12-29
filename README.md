@@ -10,7 +10,7 @@ GitSense Chat is a local workspace for the coding agents you already use. It [re
 
 <p align="center"><strong>Turn Claude Desktop into a shared workspace with Codex and Antigravity Desktop.</strong></p>
 
-<p align="center">The comics are fiction. The features are real.</p>
+<p align="center">The comics are fiction. The prompt and features are real.</p>
 
 <p align="center"><a href="assets/readme/desktop-collab.webp"><img src="assets/readme/desktop-collab.webp" alt="In Panel 1, a person in Claude Desktop is buried in scrolling text and says: Too much to scroll. Run gsc collab. Claude asks: Want me to put this on a shared page beside our chat? In Panel 2, Claude Desktop splits 30/70 with a Release Review collab page beside the chat. Claude updates Code &amp; Diff, Codex updates Tests &amp; Benchmarks from its own window, Antigravity updates UI Check from its own window, and the person adds a note: Fix header first. Caption: Same app. Three agents. One page." width="100%"></a></p>
 
