@@ -32,6 +32,8 @@ Once GitSense Chat is installed, stay in the desktop app you already have open a
 
 ## Quick start
 
+<p align="center"><a href="assets/readme/quick-start-no-lockin.webp"><img src="assets/readme/quick-start-no-lockin.webp" alt="Three-panel comic strip. Panel 1: A skeptical developer behind a laptop says, &quot;My tools. My terminal. My apps. No proxy. No wrapper.&quot; Panel 2: Leaning forward, they ask, &quot;So what's the lock-in?&quot; Panel 3: The person across the desk answers, &quot;Convenience.&quot; and the developer starts typing. Caption: Stop using GitSense Chat and your agents keep working." width="100%"></a></p>
+
 **Already working with an agent? Leave it running.**
 
 You can keep working in that terminal while another agent installs GitSense Chat. On macOS or Linux, start a separate session and paste this prompt:
