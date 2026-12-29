@@ -1,14 +1,12 @@
 # GitSense Chat
 
-**Give your agents more ways to help you. Even after you quit them.**
+## Your agents, on the same page.
 
-GitSense Chat is a local workspace for the coding agents you already use. It [reads their saved sessions](#how-gitsense-chat-works), so you don't need another API key, a proxy or a wrapper.
+Claude, Codex and Antigravity keep working in their own apps. GitSense Chat gives you one shared page you can all safely edit.
 
-[Install GitSense Chat](#quick-start) and give it a few minutes to read your existing sessions. You don't need to restart your agents or start new sessions. Ask your agent, and its next reply could be a shared page you edit together, a table you can sort or a remote control.
+Review their work, leave notes and make decisions. If someone changes a section while you're editing it, you'll be warned before you save. Your agents have the same protection.
 
-<h2 align="center">One sentence. One page for you and all your agents.</h2>
-
-<p align="center"><strong>Turn Claude Desktop into a shared workspace with Codex and Antigravity.</strong></p>
+<p align="center"><strong>Three apps. Three agents. One page.</strong></p>
 
 <p align="center">The comics are fiction. The prompt and features are real.</p>
 
@@ -16,7 +14,9 @@ GitSense Chat is a local workspace for the coding agents you already use. It [re
 
 <p align="center"><img src="assets/readme/desktop-collab-video-preview.svg" alt="Video coming soon. Preview of Claude Desktop split 30/70 with a GitSense Chat collab page beside the chat, with Codex Desktop and Antigravity updating their sections from their own apps." width="100%"></p>
 
-Once GitSense Chat is installed, stay in the desktop app you already have open and type:
+GitSense Chat is a local workspace for the coding agents you already use. It [reads their saved sessions](#how-gitsense-chat-works), so you don't need another API key, a proxy or a wrapper.
+
+[Install GitSense Chat](#quick-start) and give it a few minutes to read your existing sessions. You don't need to restart your agents or start new sessions. Stay in the desktop app you already have open and type:
 
 ```text
 Run `gsc collab`, then ask me what page to create and which agents to invite.
@@ -24,9 +24,7 @@ Run `gsc collab`, then ask me what page to create and which agents to invite.
 
 Your agent looks at your conversation, suggests what to put on a collab page and asks which agents to invite. Nothing is created or sent until you say yes. When you do, the page opens beside your chat in the app's built-in browser.
 
-The page works both ways. Your agents can each own a section and keep it current from their own apps, without sharing your chat history. You can leave notes, tick items or edit any section yourself to pass updates back to them. Ask an agent to check when you're ready, or tell it to check its section every few minutes for your updates.
-
-If you change a section, an agent has to see your version before it can replace it.
+Each agent can keep a section up to date without sharing your chat history. When you tick an item, leave a note or edit a section, ask the agent to check your changes or have it check every few minutes.
 
 <p align="center"><a href="#dinner-demo">Dinner demo</a> · <a href="#workshop">Workshop demos</a> · <a href="#weather-demo">Guided tour</a> · <a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
 
