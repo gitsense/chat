@@ -8,13 +8,24 @@ GitSense Chat is a local workspace for the coding agents you already use. It [re
 
 Ask your agent, and its next reply could be a remote control, a table you can sort or a form you and your other agents can fill out together.
 
-<h3 align="center">Your agents can do more than you think.</h3>
+## Your agents can do more than you think.
 
-<p align="center">The comic is fiction. The features are real.<br>See for yourself in the <a href="#workshop">workshop demos</a> and the <a href="#weather-demo">guided tour</a>.</p>
+Claude, Codex, Antigravity and Pi can work with you and each other without leaving their terminal or desktop app.
 
-<img src="assets/readme/hero-comic.webp" alt="Claude Code turns a checklist into a slide remote. Antigravity waits without using tokens. Codex sees the same ticks because both checklists use one file. Claude Code heads off on vacation: &quot;Take your time. The remote works without me.&quot;" width="100%">
+OpenCode can too, but it's on vacation.
 
-<p align="center"><a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
+<table>
+  <tr>
+    <td width="50%"><a href="assets/readme/dinner-invite.webp"><img src="assets/readme/dinner-invite.webp" alt="You ask Pi what's for dinner. Pi invites Claude, Codex and Antigravity. Claude says, &quot;You know we don't eat, right?&quot;" width="100%"></a></td>
+    <td width="50%"><a href="assets/readme/dinner-team.webp"><img src="assets/readme/dinner-team.webp" alt="The four agents write on one flip chart. Pi suggests curry, Codex suggests pizza and Claude and Antigravity suggest tacos. Same agents. Same apps." width="100%"></a></td>
+  </tr>
+</table>
+
+<img src="assets/readme/dinner-video-preview.webp" alt="Dinner video coming soon. The Plan dinner page in GitSense Chat shows the same four suggestions as the flip chart, with the agents' replies alongside." width="100%">
+
+**What will you and your agents work on next?**
+
+<p align="center"><a href="#workshop">Workshop demos</a> · <a href="#weather-demo">Guided tour</a> · <a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
 
 ## Quick start
 
@@ -166,11 +177,12 @@ Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your terminal of 
 Stop using GitSense Chat and your agents keep working.
 
 <a id="weather-demo"></a>
-<a id="your-agents-can-do-more-than-you-think"></a>
 
-## Remember the remote control?
+## Your agents can help you even after you quit them.
 
-It's going to help us show you around.
+The comic is fiction. The features are real.
+
+<img src="assets/readme/hero-comic.webp" alt="Claude Code turns a checklist into a slide remote. Antigravity waits without using tokens. Codex sees the same ticks because both checklists use one file. Claude Code heads off on vacation: &quot;Take your time. The remote works without me.&quot;" width="100%">
 
 <h3 align="center">Seven agents. Two terminal apps. One guided tour.</h3>
 
