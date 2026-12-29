@@ -134,9 +134,9 @@ Creating a Group doesn't restart your agents or send them instructions. For sear
 
 <a id="dinner-demo"></a>
 
-<h2 align="center">Your agents can do more than you think.</h2>
+## Your agents can do more than you think.
 
-<p align="center">With one click, four agents update the same page in real time, each from its own app.</p>
+With one click, four agents update the same page in real time, each from its own app.
 
 <table align="center">
   <tr>
