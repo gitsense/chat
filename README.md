@@ -19,10 +19,10 @@ GitSense Chat is a local workspace for the coding agents you already use. It [re
 Once GitSense Chat is installed, stay in the desktop app you already have open and type:
 
 ```text
-Run gsc collab and tell me what we can do together on this.
+Run `gsc collab`, then ask me what page to create and which agents to invite.
 ```
 
-Your agent looks at the conversation you already have open and suggests two or three ways to put the work on a collab page. Nothing is created until you say yes. When you do, the page opens beside your chat in the app's built-in browser.
+Your agent looks at your conversation, suggests what to put on a collab page and asks which agents to invite. Nothing is created or sent until you say yes. When you do, the page opens beside your chat in the app's built-in browser.
 
 The page works both ways. Your agents can each own a section and keep it current from their own apps, without sharing your chat history. You can leave notes, tick items or edit any section yourself to pass updates back to them. Ask an agent to check when you're ready, or tell it to check its section every few minutes for your updates.
 
