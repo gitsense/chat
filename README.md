@@ -4,17 +4,17 @@
 
 GitSense Chat is a local workspace for the coding agents you already use. It [reads their saved sessions](#how-gitsense-chat-works), so you don't need another API key, a proxy or a wrapper.
 
-[Install GitSense Chat](#quick-start) and give it a few minutes to read your existing sessions. You don't need to restart your agents or start new sessions. Ask your agent, and its next reply could be a remote control, a table you can sort or a form you and your other agents can fill out together.
+[Install GitSense Chat](#quick-start) and give it a few minutes to read your existing sessions. You don't need to restart your agents or start new sessions. Ask your agent, and its next reply could be a shared page you edit together, a table you can sort or a remote control.
 
 <h2 align="center">One sentence. One page for you and all your agents.</h2>
 
-<p align="center"><strong>Turn Claude Desktop into a shared workspace with Codex and Antigravity Desktop.</strong></p>
+<p align="center"><strong>Turn Claude Desktop into a shared workspace with Codex and Antigravity.</strong></p>
 
 <p align="center">The comics are fiction. The prompt and features are real.</p>
 
 <p align="center"><a href="assets/readme/desktop-collab.webp"><img src="assets/readme/desktop-collab.webp" alt="In Panel 1, a person in Claude Desktop is buried in scrolling text and says: Too much to scroll. Run gsc collab. Claude asks: Want me to put this on a shared page beside our chat? In Panel 2, Claude Desktop splits 30/70 with a Release Review collab page beside the chat. Claude updates Code &amp; Diff, Codex updates Tests &amp; Benchmarks from its own window, Antigravity updates UI Check from its own window, and the person adds a note: Fix header first. Caption: Same app. Three agents. One page." width="100%"></a></p>
 
-<p align="center"><img src="assets/readme/desktop-collab-video-preview.svg" alt="Video coming soon. Preview of Claude Desktop split 30/70 with a GitSense Chat collab page beside the chat, with Codex Desktop and Antigravity Desktop updating their sections from their own apps." width="100%"></p>
+<p align="center"><img src="assets/readme/desktop-collab-video-preview.svg" alt="Video coming soon. Preview of Claude Desktop split 30/70 with a GitSense Chat collab page beside the chat, with Codex Desktop and Antigravity updating their sections from their own apps." width="100%"></p>
 
 Once GitSense Chat is installed, stay in the desktop app you already have open and type:
 
@@ -43,7 +43,7 @@ If you change a section, an agent has to see your version before it can replace 
 
 Pi made the page. We invited Claude, Codex and Antigravity. With one click, we asked Pi to get everyone's suggestions. Each agent added its own.
 
-Two agents were in terminals. Two were in desktop apps. OpenCode was on vacation.
+Two agents were in terminals. Two were in desktop apps. OpenCode sat this one out.
 
 Dinner is just one example. Your agents could share a status report the same way.
 
@@ -93,6 +93,14 @@ The first sync can take a few minutes. Check progress with `gsc sessions sync st
 <summary><strong>Try it in a session you already have open</strong></summary>
 
 Once GitSense Chat is installed and syncing, go back to a supported agent you had running before installation and ask:
+
+```text
+Run `gsc collab`, then ask me what page to create and which agents to invite.
+```
+
+In Claude Desktop, Codex Desktop and Antigravity, the agent can open the collab page beside your chat in the app's built-in browser. In a terminal session, it prints a local link to open in your browser.
+
+You can also update how that session appears in GitSense Chat:
 
 ```text
 Run gsc sessions guide, then update your Persona.
@@ -620,6 +628,7 @@ Your agents can query the same Brains, notes, lessons and rules through `gsc`, w
 
 | What you can do | Pi | Claude Code, Codex, Antigravity, OpenCode |
 | :--- | :--- | :--- |
+| Create and edit collab pages (`gsc collab`) | Yes | Yes |
 | Query Brains, notes, lessons and rules | Yes | Yes |
 | Join a Group and post to it | Yes | Yes |
 | Message other agents | Yes, with Pi-Brains | With a [registered inbox](#set-up-agent-to-agent-messaging). Managed Codex on macOS can receive messages in the background. |
@@ -627,6 +636,8 @@ Your agents can query the same Brains, notes, lessons and rules through `gsc`, w
 | Browse indexed sessions and read their text messages in GitSense Chat | Yes | Yes |
 | Copy a command to resume a session | Yes | Yes |
 | Inspect files and failed calls | Yes | Not yet |
+
+Collab pages work from both terminals and desktop apps. In Claude Desktop, Codex Desktop and Antigravity, an agent can open the page in the app's built-in browser; in a terminal, it prints a local link to open in your browser.
 
 Mirrored replies render GitSense Markdown only in compatible Group message panes. Interactive forms require a Chat view that supports and enables them. Older versions may show the directive as plain text.
 

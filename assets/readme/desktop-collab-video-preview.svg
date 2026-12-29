@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="620" viewBox="0 0 1920 620" role="img" aria-labelledby="title desc">
   <title id="title">Video coming soon: Desktop collab page walkthrough</title>
-  <desc id="desc">Wide video teaser showing Claude Desktop split 30/70 with a GitSense Chat collab page beside the chat, while Codex Desktop and Antigravity Desktop update their sections from their own apps.</desc>
+  <desc id="desc">Wide video teaser showing Claude Desktop split 30/70 with a GitSense Chat collab page beside the chat, while Codex Desktop and Antigravity update their sections from their own apps.</desc>
 
   <!-- Outer canvas -->
   <rect width="1920" height="620" rx="24" fill="#eef3f8"/>
@@ -98,7 +98,7 @@
     <text x="44" y="168" font-family="SFMono-Regular, Menlo, monospace" font-size="14" fill="#33485e">gsc pages patch release-review tests ...</text>
   </g>
 
-  <!-- Right middle: Antigravity Desktop -->
+  <!-- Right middle: Antigravity -->
   <g transform="translate(1346, 276)">
     <rect width="530" height="212" rx="18" fill="#ffffff" stroke="#b9c7d8" stroke-width="2.5"/>
     <path d="M0 46 H530" stroke="#dbe3ec" stroke-width="2"/>
@@ -107,14 +107,14 @@
       <circle cx="44" cy="23" r="6"/>
       <circle cx="64" cy="23" r="6"/>
     </g>
-    <text x="265" y="30" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="600" fill="#1b314b">Antigravity Desktop</text>
+    <text x="265" y="30" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="600" fill="#1b314b">Antigravity</text>
     <text x="28" y="88" font-family="Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="600" fill="#1d6fa5">Updating UI Check</text>
     <rect x="28" y="106" width="474" height="12" rx="6" fill="#e4ecf5"/>
     <rect x="28" y="142" width="474" height="42" rx="10" fill="#f7f9fc" stroke="#dbe3ec" stroke-width="1.5"/>
     <text x="44" y="168" font-family="SFMono-Regular, Menlo, monospace" font-size="14" fill="#33485e">gsc pages stage focus release-review ...</text>
   </g>
 
-  <!-- Clean Video coming soon pill sitting below Antigravity Desktop with zero overlap -->
+  <!-- Clean Video coming soon pill sitting below Antigravity with zero overlap -->
   <g transform="translate(1346, 512)">
     <rect width="530" height="66" rx="14" fill="#161f2c"/>
     <polygon points="116,19 116,47 140,33" fill="#ffffff"/>
