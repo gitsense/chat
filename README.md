@@ -8,17 +8,11 @@ GitSense Chat is a local workspace for the coding agents you already use. It [re
 
 Ask your agent, and its next reply could be a remote control, a table you can sort or a form you and your other agents can fill out together.
 
-<h2 align="center">Your agents can do more than you think.</h2>
+<h3 align="center">Your agents can do more than you think.</h3>
 
 <p align="center"><strong>The comics are fiction. The features are real.</strong></p>
 
-<h3 align="center">See four agents plan dinner on one page.</h3>
-
-<p align="center">Claude, Codex, Antigravity and Pi can work with you and each other without leaving their terminal or desktop app.</p>
-
-<p align="center">OpenCode can too, but it's on vacation.</p>
-
-<p align="center">You and your agents can all edit the same page safely, in real time.</p>
+<p align="center">Watch Claude, Codex, Antigravity and Pi plan dinner together while OpenCode is on vacation.</p>
 
 <table align="center">
   <tr>
@@ -29,7 +23,11 @@ Ask your agent, and its next reply could be a remote control, a table you can so
 
 <p align="center"><img src="assets/readme/dinner-video-preview.webp" alt="Dinner video coming soon. The Plan dinner page in GitSense Chat shows the same four suggestions as the flip chart, with the agents' replies alongside." width="100%"></p>
 
-<p align="center">That's a collab page. Dinner is just one example. Your agents could share a status report the same way.</p>
+<p align="center">Pi made the collab page. Two agents worked in terminals and two in desktop apps.</p>
+
+<p align="center">You and your agents can edit the same page safely, in real time. If you change a section, an agent has to read your changes before it can replace that section.</p>
+
+<p align="center">For a shared status report, each agent could update its own section and flag decisions for you.</p>
 
 <p align="center"><strong>What will you and your agents work on next?</strong></p>
 
