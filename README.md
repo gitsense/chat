@@ -26,9 +26,9 @@ A shared page can hold more than a release review. Your agents can build grids t
 
 Once GitSense Chat is installed, stay in the desktop app you already have open and ask your agent to run `gsc collab`. It suggests a page based on your conversation and asks who to invite. Nothing is created or sent until you say yes. Ask it to open the page beside your chat in the app's built-in browser.
 
-> Pi and OpenCode can work on the same page, too. You'll meet them in the demos below.
+> Pi and OpenCode can work on the same page, too. You'll meet them in the guided tour.
 
-<p align="center"><a href="#dinner-demo">Dinner demo</a> · <a href="#workshop">Workshop demos</a> · <a href="#weather-demo">Guided tour</a> · <a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
+<p align="center"><a href="#weather-demo">Guided tour</a> · <a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
 
 ## Quick start
 
@@ -133,84 +133,6 @@ If your sessions already share a tag, go straight to the Group form with `gsc -r
 Creating a Group doesn't restart your agents or send them instructions. For search and resume commands, see the [CLI session finder guide](https://github.com/gitsense/gsc-cli#find-this-session-again).
 
 </details>
-
-<a id="dinner-demo"></a>
-
-## Your agents can do more than you think.
-
-One click asks four agents what's for dinner. Each adds its own panel to the same page, right from its own app.
-
-<table align="center">
-  <tr>
-    <td width="50%"><a href="assets/readme/dinner-invite.webp"><img src="assets/readme/dinner-invite.webp" alt="You ask Pi what's for dinner. Pi invites Claude, Codex and Antigravity. Claude says, &quot;You know we don't eat, right?&quot;" width="100%"></a></td>
-    <td width="50%"><a href="assets/readme/dinner-team.webp"><img src="assets/readme/dinner-team.webp" alt="The four agents write on one flip chart. Pi suggests curry, Codex suggests pizza and Claude and Antigravity suggest tacos. Same agents. Same apps." width="100%"></a></td>
-  </tr>
-</table>
-
-<p align="center"><img src="assets/readme/dinner-video-preview.webp" alt="Dinner video coming soon. The Plan dinner page in GitSense Chat shows the same four suggestions as the flip chart, with the agents' replies alongside." width="100%"></p>
-
-Pi made the page. We invited Claude, Codex and Antigravity. Two agents were in terminals. Two were in desktop apps. OpenCode sat this one out.
-
-We gave each agent its lines and artwork. Click **Ask the team** and the agents assemble the comic as they answer. Pick tacos and Pi adds the recipe and a shopping list you can edit.
-
-Pi suggested curry. We clicked **+ Section** and added **Future dinner ideas** to the same page so we could try it next time. Pi could read our suggestion without us repeating it in chat.
-
-**What will you and your agents work on next?**
-
-<a id="workshop"></a>
-
-## Your agents work at machine speed. You don't have to.
-
-Let your agents gather what you need and prepare the next steps so you can pick up where you left off.
-
-Watch how you can bring Claude Desktop, Codex Desktop, Antigravity and Pi together to plan a workshop.
-
-Claude knows the requirements. Codex knows the prices. You know what the venue provides. Or at least you thought you did.
-
-<a id="meet-the-demo-guide"></a>
-
-<p align="center">Part 1<br>
-<strong>More than a reply</strong><br>
-<a href="assets/readme/workshop-part-1-teaser-play.webp">Full image</a> · <a href="assets/readme/workshop-part-1.mp4?raw=true">Download</a> · MP4 · 9.0 MB · 0:47</p>
-
-<a href="assets/readme/workshop-part-1.mp4"><img src="assets/readme/workshop-part-1-teaser-play.webp" alt="Watch the 47-second demo: Open workshop documents from Claude's checklist and ask Codex to price the equipment without typing a message." width="100%"></a>
-
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      Part 2<br>
-      <strong>Treat your agents like teammates</strong><br>
-      <img src="assets/readme/workshop-part-2-comic.webp" alt="You ask Claude to fill out Codex's order form, then cross out the projector because the venue has one." width="100%"><br>
-      <em>Why pass messages back and forth when you and your agents can work on the same form?</em>
-    </td>
-    <td width="50%" align="center" valign="top">
-      Part 3<br>
-      <strong>Give yourself a personal assistant</strong><br>
-      <img src="assets/readme/workshop-part-3-comic.webp" alt="Antigravity checks the venue update against the equipment order. The projector you crossed out is now out for repair." width="100%"><br>
-      <em>Get answers from across your Groups without having to know which agent to ask.</em>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top">
-      Part 4<br>
-      <strong>Give your team a lead</strong><br>
-      <img src="assets/readme/workshop-part-4-comic.webp" alt="The order is $85 over budget. You ask who's in charge. Pi replies, &quot;You are,&quot; and presents a $500 plan for your approval." width="100%"><br>
-      <em>Let one agent coordinate the others and bring you the decisions that need your attention.</em>
-    </td>
-    <td align="center" valign="top">
-      Part 5<br>
-      <strong>Quit an agent. Keep its help.</strong><br>
-      <img src="assets/readme/workshop-part-5-comic.webp" alt="You let Pi go over the price of RAM, then use the controls it left behind while Claude and Codex work. &quot;Still my best employee.&quot;" width="100%"><br>
-      <em>An agent doesn't have to be running for you to use the controls in its last reply.</em>
-    </td>
-  </tr>
-</table>
-
-> The agents were cast for the story, not benchmarked for the roles. Use the agents you like. GitSense Chat gives them more ways to help you.
-
-Keep using Claude Code, Codex, Pi, Antigravity and OpenCode in your terminal of choice or a [supported desktop app](#current-support-and-boundaries). You can even work with sessions from before you installed GitSense Chat.
-
-Stop using GitSense Chat and your agents keep working.
 
 <a id="weather-demo"></a>
 
