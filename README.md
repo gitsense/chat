@@ -27,8 +27,6 @@ Open GitSense Chat beside your conversation without leaving Claude Desktop. Thin
   </tr>
 </table>
 
-Each agent can update any section. So can you. Leave notes, tick off items or rewrite a section yourself. GitSense Chat warns you about conflicting edits and prevents agents from overwriting changes they haven't seen.
-
 ## Part 3: Rethink code reviews
 
 Your agents can generate a lot of code. Now you have a wall of text and a wall of diffs.
