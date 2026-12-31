@@ -22,24 +22,28 @@ Curious what else is possible? Ask your agent:
 Run gsc ai and tell me what else you can do for me.
 ```
 
+### Part 1: Agent first
+
+<p align="center"><a href="assets/readme/collab-proof-preview.webp"><img src="assets/readme/collab-proof-preview.webp" width="100%" alt="Claude Desktop shows a conversation on the left and GitSense Chat on the right. In the Agent First comic, Claude, Codex and Antigravity discuss how to flip their own cards."></a><br><em>Video coming soon · 15s planned</em></p>
+
 <table>
   <tr>
-    <th width="50%">Part 1: Yes, and more</th>
     <th width="50%">Part 2: Build the team</th>
+    <th width="50%">Part 3: Rethink code reviews</th>
   </tr>
   <tr>
-    <td align="center"><a href="assets/readme/collab-proof-preview.webp"><img src="assets/readme/collab-proof-preview.webp" width="100%" alt="Claude Desktop with Pi's interactive Meet the team gallery open beside the conversation."></a><br><em>Video coming soon · 15s planned</em></td>
-    <td align="center"><a href="assets/readme/collab-team-preview.webp"><img src="assets/readme/collab-team-preview.webp" width="100%" alt="The shared Release Review page with updates from Claude, Codex and Antigravity."></a><br><em>Video coming soon · 30s planned</em></td>
+    <td align="center" valign="top"><a href="assets/readme/collab-team-preview.webp"><img src="assets/readme/collab-team-preview.webp" width="100%" alt="The shared Release Review page with updates from Claude, Codex and Antigravity."></a></td>
+    <td align="center" valign="top"><a href="assets/readme/collab-review-preview.svg"><img src="assets/readme/collab-review-preview.svg" width="100%" alt="Illustration: the same three files listed by filename, then grouped by questions about retry behavior. The review tick and agent feedback stay with the retry policy."></a></td>
+  </tr>
+  <tr>
+    <td align="center"><em>Video coming soon · 30s planned</em></td>
+    <td align="center"><em>Video coming soon · 30s planned</em></td>
   </tr>
 </table>
-
-### Part 3: Rethink code reviews
 
 Your agents can generate a lot of code. Now you have a wall of text and a wall of diffs.
 
 What if your agents could organize the changes around what you need to understand?
-
-<p align="center"><a href="assets/readme/collab-review-preview.svg"><img src="assets/readme/collab-review-preview.svg" width="100%" alt="Illustration: the same three files listed by filename, then grouped by questions about retry behavior. The review tick and agent feedback stay with the retry policy."></a><br><em>Video coming soon · 30s planned</em></p>
 
 <p align="center"><strong>Same files. Same feedback. A different way to review them.</strong></p>
 
