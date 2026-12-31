@@ -16,6 +16,12 @@ Here's one way to use it. Claude, Codex and Antigravity keep working in their ow
 
 Open GitSense Chat beside your conversation without leaving Claude Desktop. Think of it as a breakout room, fully equipped to help your agents help you.
 
+Curious what else is possible? Ask your agent:
+
+```text
+Run gsc ai and tell me what else you can do for me.
+```
+
 <table>
   <tr>
     <th width="50%">Part 1: Yes, and more</th>
