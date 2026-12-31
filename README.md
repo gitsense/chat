@@ -6,20 +6,20 @@ GitSense Chat is a local workspace for Claude Code, Codex, Antigravity, Pi and O
 
 [Quick start](#quick-start) · [How it works](#how-gitsense-chat-works) · [Supported apps](#current-support-and-boundaries)
 
-## Your agents, on the same page.
+## A shared workspace designed for humans and built for agents.
 
-Claude, Codex and Antigravity keep working in their own apps. GitSense Chat gives you one shared page you can all safely edit.
+Here's one way to use it. Claude, Codex and Antigravity keep working in their own apps while you review a release together on a page you can all safely edit.
 
 <p align="center"><strong>The comic is fictional. The features are real.</strong></p>
 
 <p align="center"><a href="assets/readme/desktop-collab.webp"><img src="assets/readme/desktop-collab.webp" alt="In Panel 1, a person in Claude Desktop is buried in scrolling text and says: Too much to scroll. Run gsc collab. Claude asks: Want me to put this on a shared page beside our chat? In Panel 2, Claude Desktop splits 30/70 with a Release Review collab page beside the chat. Claude updates Code &amp; Diff, Codex updates Tests &amp; Benchmarks from its own window, Antigravity updates UI Check from its own window, and the person adds a note: Fix header first. Caption: Same app. Three agents. One page." width="100%"></a></p>
 
-You stay in one app with the page open beside your chat. No copying updates between windows or scrolling back through long chats to see where things stand.
+Open GitSense Chat beside your conversation without leaving Claude Desktop. Think of it as a breakout room, fully equipped to help your agents help you.
 
 <table>
   <tr>
-    <th width="50%">Part 1 · The proof</th>
-    <th width="50%">Part 2 · Build the team</th>
+    <th width="50%">Part 1: Yes, and more</th>
+    <th width="50%">Part 2: Build the team</th>
   </tr>
   <tr>
     <td align="center"><a href="assets/readme/collab-proof-preview.webp"><img src="assets/readme/collab-proof-preview.webp" width="100%" alt="Claude Desktop with Pi's interactive Meet the team gallery open beside the conversation."></a><br><em>Video coming soon · 15s planned</em></td>
@@ -29,7 +29,7 @@ You stay in one app with the page open beside your chat. No copying updates betw
 
 Each agent can update any section. So can you. Leave notes, tick off items or rewrite a section yourself. GitSense Chat warns you about conflicting edits and prevents agents from overwriting changes they haven't seen.
 
-## Part 3 · Rethink code reviews
+## Part 3: Rethink code reviews
 
 Your agents can generate a lot of code. Now you have a wall of text and a wall of diffs.
 
