@@ -27,7 +27,7 @@ Open GitSense Chat beside your conversation without leaving Claude Desktop. Thin
   </tr>
 </table>
 
-## Part 3: Rethink code reviews
+### Part 3: Rethink code reviews
 
 Your agents can generate a lot of code. Now you have a wall of text and a wall of diffs.
 
