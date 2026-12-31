@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="402" viewBox="0 0 1080 402" role="img" aria-labelledby="title desc">
+  <title id="title">Rethink code reviews: before and after</title>
+  <desc id="desc">Example showing the same three files sorted first by filename and then by the questions a reviewer needs to answer. The tick and review feedback stay with the retry policy.</desc>
+  <defs>
+    <g id="open"><path d="m0 -5 5 5 -5 5" fill="none" stroke="#abb7c4" stroke-width="2"/><rect x="20" y="-8" width="16" height="16" rx="3" fill="none" stroke="#abb7c4" stroke-width="1.5"/></g>
+    <g id="client"><use href="#open"/><text x="50" y="6">src/http-client.js</text></g>
+    <g id="test"><use href="#open"/><text x="50" y="6">test/retry-policy.test.js</text></g>
+    <g id="policy"><use href="#open"/><path d="m23 0 4 4 7 -9" stroke="#7de2ac" stroke-width="2.5" fill="none"/><text x="50" y="6">src/retry-policy.js</text><path d="m398 0 5 5 10 -11" stroke="#b3bfca" stroke-width="2" fill="none"/><text x="423" y="6" fill="#b3bfca">1</text></g>
+  </defs>
+  <rect width="1080" height="402" rx="16" fill="#151b21"/>
+  <path d="M526 0v402M0 76h1080" stroke="#3b454f"/>
+  <g font-family="Arial, sans-serif" fill="#f0f4f7">
+    <g font-size="17" font-weight="bold" letter-spacing="1.5"><text x="30" y="46" fill="#b0bdc9">BEFORE</text><text x="558" y="46" fill="#7de2ac">AFTER</text></g>
+    <g font-size="24" font-weight="bold"><text x="133" y="48">By filename</text><text x="645" y="48">By what matters</text></g>
+    <g font-weight="bold" font-size="21"><text x="558" y="118">When should we retry?</text><text x="558" y="235">Where does the wait time come from?</text><text x="558" y="322">What if the header is invalid?</text></g>
+    <text x="558" y="148" fill="#c4ced8" font-size="18">Start with how the policy handles Retry-After.</text>
+    <g font-family="monospace" font-size="19" fill="#80caff">
+      <use href="#client" x="32" y="126"/><use href="#policy" x="32" y="182"/><use href="#test" x="32" y="238"/>
+      <use href="#policy" x="561" y="182"/><use href="#client" x="561" y="270"/><use href="#test" x="561" y="357"/>
+    </g>
+  </g>
+  <circle cx="526" cy="201" r="23" fill="#273746" stroke="#536473"/><path d="M515 201h21m-9 -9 9 9 -9 9" stroke="#e4edf7" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

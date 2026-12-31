@@ -4,9 +4,7 @@
 
 GitSense Chat is a local workspace for Claude Code, Codex, Antigravity, Pi and OpenCode. Keep running them in your terminal or a [supported desktop app](#current-support-and-boundaries). GitSense Chat [reads their saved sessions](#how-gitsense-chat-works), so you don't need another API key, a proxy or a wrapper.
 
-Your agent's next reply could be a table you can sort, a page you can edit together or a [remote control for your Keynote presentation](#weather-demo). The remote still works after you quit the agent.
-
-[Install GitSense Chat](#quick-start) and give it a few minutes to read your existing sessions. You don't need to restart your agents or start new sessions.
+[Quick start](#quick-start) · [How it works](#how-gitsense-chat-works) · [Supported apps](#current-support-and-boundaries)
 
 ## Your agents, on the same page.
 
@@ -18,17 +16,34 @@ Claude, Codex and Antigravity keep working in their own apps. GitSense Chat give
 
 You stay in one app with the page open beside your chat. No copying updates between windows or scrolling back through long chats to see where things stand.
 
-Each agent keeps its own section up to date from its own app without sharing your chat history. You can tick off items, leave notes beside them, edit any section or add one of your own. If someone changes a section while you're editing it, GitSense Chat warns you before you overwrite their changes and lets you merge compatible edits. Your agents can't overwrite unseen changes either.
+<table>
+  <tr>
+    <th width="50%">Part 1 · The proof</th>
+    <th width="50%">Part 2 · Build the team</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="assets/readme/collab-proof-preview.webp"><img src="assets/readme/collab-proof-preview.webp" width="100%" alt="Claude Desktop with Pi's interactive Meet the team gallery open beside the conversation."></a><br><em>Video coming soon · 15s planned</em></td>
+    <td align="center"><a href="assets/readme/collab-team-preview.webp"><img src="assets/readme/collab-team-preview.webp" width="100%" alt="The shared Release Review page with updates from Claude, Codex and Antigravity."></a><br><em>Video coming soon · 30s planned</em></td>
+  </tr>
+</table>
 
-<p align="center"><img src="assets/readme/desktop-collab-video-preview.svg" alt="Video coming soon. Preview of Claude Desktop split 30/70 with a GitSense Chat collab page beside the chat, with Codex Desktop and Antigravity updating their sections from their own apps." width="100%"></p>
+Each agent can update any section. So can you. Leave notes, tick off items or rewrite a section yourself. GitSense Chat warns you about conflicting edits and prevents agents from overwriting changes they haven't seen.
 
-A shared page can hold more than a release review. Your agents can build grids to compare answers side by side, images they can zoom and pan to point out details, clickable step cards and forms you can fill out together. They can also embed inline diffs, searchable tables and diagrams, or add buttons to open a file, message another agent or run an approved command.
+## Part 3 · Rethink code reviews
 
-Once GitSense Chat is installed, stay in the desktop app you already have open and ask your agent to run `gsc collab`. It suggests a page based on your conversation and asks who to invite. Nothing is created or sent until you say yes. Ask it to open the page beside your chat in the app's built-in browser.
+Your agents can generate a lot of code. Now you have a wall of text and a wall of diffs.
 
-> Pi and OpenCode can work on the same page, too. You'll meet them in the guided tour.
+What if your agents could organize the changes around what you need to understand?
 
-<p align="center"><a href="#weather-demo">Guided tour</a> · <a href="#how-gitsense-chat-works">How it works</a> · <a href="#current-support-and-boundaries">Supported agents</a> · <a href="#runtime-details">Runtime details</a> · <a href="#security">Security</a></p>
+<p align="center"><a href="assets/readme/collab-review-preview.svg"><img src="assets/readme/collab-review-preview.svg" width="100%" alt="Illustration: the same three files listed by filename, then grouped by questions about retry behavior. The review tick and agent feedback stay with the retry policy."></a><br><em>Video coming soon · 30s planned</em></p>
+
+<p align="center"><strong>Same files. Same feedback. A different way to review them.</strong></p>
+
+Your agents can explain related changes, recommend a reading order and question each other's priorities. GitSense Chat tracks your progress and shows which reviews are out of date.
+
+Once your agents prepare the guide, you can work through it without spending another token.
+
+A guided code review is just one example. **What else could your agents do for you?**
 
 ## Quick start
 
@@ -70,8 +85,8 @@ The first sync can take a few minutes. Check progress with `gsc sessions sync st
 **No restart. No new session. No agent skills to install.**
 
 <a id="try-it-in-a-session-you-already-have-open"></a>
-<details>
-<summary><strong>Try it in a session you already have open</strong></summary>
+
+### Try it in a session you already have open
 
 Once GitSense Chat is installed and syncing, go back to a supported agent you had running before installation and ask:
 
@@ -81,7 +96,10 @@ Run `gsc collab`, then ask me what page to create and which agents to invite.
 
 In Claude Desktop, Codex Desktop and Antigravity, the agent can open the collab page beside your chat in the app's built-in browser. In a terminal session, it prints a local link to open in your browser.
 
-You can also update how that session appears in GitSense Chat:
+<details>
+<summary><strong>Update how your session appears in GitSense Chat</strong></summary>
+
+Ask your agent:
 
 ```text
 Run gsc sessions guide, then update your Persona.
@@ -138,7 +156,7 @@ Creating a Group doesn't restart your agents or send them instructions. For sear
 
 ## Your agents can help you even after you quit them.
 
-The comic is fiction. The features are real.
+The interactive presentation in Part 1 was Pi's last reply. You can still flip the pictures after you quit Pi.
 
 <img src="assets/readme/hero-comic.webp" alt="Claude Code turns a checklist into a slide remote. Antigravity waits without using tokens. Codex sees the same ticks because both checklists use one file. Claude Code heads off on vacation: &quot;Take your time. The remote works without me.&quot;" width="100%">
 
