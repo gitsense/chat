@@ -22,14 +22,14 @@ Curious what else is possible? Ask your agent:
 Run gsc ai and tell me what else you can do for me.
 ```
 
-### Part 1: You, your agents and your work, together
+### Part 1: You, your agents and *your work*, together
 
 <p align="center"><a href="assets/readme/collab-proof-preview.webp"><img src="assets/readme/collab-proof-preview.webp" width="100%" alt="Claude Desktop shows Pi’s briefing comic in GitSense Chat under the heading “Your agents have limited context. So do you.” Antigravity and Codex confirm their mailbox aliases on the right."></a><br>The workspace is open in Claude Desktop. Codex and Antigravity participate from their own apps.<br>Pi brings the team together. Each agent updates its section of the review page.<br><em>Video coming soon · 15s planned</em></p>
 
 <table>
   <tr>
     <th width="50%">Part 2: Your tools. Your muscle memory</th>
-    <th width="50%">Part 3: Code reviews in the agentic age</th>
+    <th width="50%">Part 3: Tooling in the agentic age</th>
   </tr>
   <tr>
     <td align="center" valign="top"><a href="assets/readme/collab-team-preview.webp"><img src="assets/readme/collab-team-preview.webp" width="100%" alt="The shared Release Review page with updates from Claude, Codex and Antigravity."></a></td>
@@ -37,7 +37,7 @@ Run gsc ai and tell me what else you can do for me.
   </tr>
   <tr>
     <td align="center" valign="top">Open a diff in Zed, rerun the tests in Rex and explore how the API works in your browser.<br><em>Video coming soon · 30s planned</em></td>
-    <td align="center" valign="top">Ask the team to group the same changes by the questions you need to answer.<br><em>Video coming soon · 30s planned</em></td>
+    <td align="center" valign="top">Ask your agents to build a review tool around the questions you need to answer.<br><em>Video coming soon · 30s planned</em></td>
   </tr>
 </table>
 
