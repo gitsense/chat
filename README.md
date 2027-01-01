@@ -22,7 +22,7 @@ Curious what else is possible? Ask your agent:
 Run gsc ai and tell me what else you can do for me.
 ```
 
-### Part 1: You and your agents, together
+### Part 1: You, your agents and your work, together
 
 <p align="center"><a href="assets/readme/collab-proof-preview.webp"><img src="assets/readme/collab-proof-preview.webp" width="100%" alt="Claude Desktop shows Pi’s briefing comic in GitSense Chat under the heading “Your agents have limited context. So do you.” Antigravity and Codex confirm their mailbox aliases on the right."></a><br>The workspace is open in Claude Desktop. Codex and Antigravity participate from their own apps.<br>Pi brings the team together. Each agent updates its section of the review page.<br><em>Video coming soon · 15s planned</em></p>
 
