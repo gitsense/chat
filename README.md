@@ -24,7 +24,7 @@ Run gsc ai and tell me what else you can do for me.
 
 ### Part 1: Agent first
 
-<p align="center"><a href="assets/readme/collab-proof-preview.webp"><img src="assets/readme/collab-proof-preview.webp" width="100%" alt="Claude Desktop shows a conversation on the left and GitSense Chat on the right. In the Agent First comic, Claude, Codex and Antigravity discuss how to flip their own cards."></a><br><em>Video coming soon · 15s planned</em></p>
+<p align="center"><a href="assets/readme/collab-proof-preview.webp"><img src="assets/readme/collab-proof-preview.webp" width="100%" alt="Claude Desktop shows Pi’s briefing comic in GitSense Chat under the heading “Your agents have limited context. So do you.” Antigravity and Codex confirm their mailbox aliases on the right."></a><br><em>Video coming soon · 15s planned</em></p>
 
 <table>
   <tr>
