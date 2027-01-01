@@ -18,18 +18,20 @@ You can work with several agents without carrying messages between them. Ask one
 
 ### Part 1: Give yourself an assistant
 
-We chose Pi to coordinate a review of [openai/codex#71089](https://github.com/openai/codex/pull/71089), a real pull request that adds subagent activity tracking to the TypeScript SDK. Watch Pi bring Claude, Codex and Antigravity together on one page.
+It starts with one simple instruction to each of your agents:
+
+```text
+Run `gsc ai` and register your mailbox as "<memorable-alias>".
+```
+
+Now watch Pi, our AI assistant, bring Claude, Codex and Antigravity together to review a real pull request: [openai/codex#71089](https://github.com/openai/codex/pull/71089).
 
 <p align="center"><a href="assets/readme/collab-proof-preview.webp"><img src="assets/readme/collab-proof-preview.webp" width="100%" alt="Claude Desktop shows Pi’s briefing comic in GitSense Chat under the heading “Your agents have limited context. So do you.” Antigravity and Codex confirm their mailbox aliases on the right."></a><br>The review opens beside your conversation in Claude Desktop. Codex and Antigravity work from their own apps.<br><em>Video coming soon · 15s planned</em></p>
 
 <details>
 <summary><strong>Try it yourself: the prompts to bring your team together</strong></summary>
 
-Give each agent a name you'll remember. In each app, replace `<name>` with a different name, such as `claude`, `codex` or `antigravity`.
-
-```text
-Run gsc ai and register your mailbox as <name>.
-```
+In each app, replace `<memorable-alias>` with a different name, such as `claude`, `codex` or `antigravity`.
 
 Then ask the agent you've chosen as your assistant:
 
