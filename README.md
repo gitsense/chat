@@ -14,17 +14,35 @@ Here's one way to use it. Claude, Codex and Antigravity keep working in their ow
 
 <p align="center"><a href="assets/readme/desktop-collab.webp"><img src="assets/readme/desktop-collab.webp" alt="In Panel 1, a person in Claude Desktop is buried in scrolling text and says: Too much to scroll. Run gsc collab. Claude asks: Want me to put this on a shared page beside our chat? In Panel 2, Claude Desktop splits 30/70 with a Release Review collab page beside the chat. Claude updates Code &amp; Diff, Codex updates Tests &amp; Benchmarks from its own window, Antigravity updates UI Check from its own window, and the person adds a note: Fix header first. Caption: Same app. Three agents. One page." width="100%"></a></p>
 
-Open GitSense Chat beside your conversation without leaving Claude Desktop. Think of it as a breakout room, fully equipped to help your agents help you.
+You can work with several agents without carrying messages between them. Ask one of them to bring the others together.
 
-Curious what else is possible? Ask your agent:
+### Part 1: Give yourself an assistant
+
+We chose Pi to coordinate a review of [openai/codex#71089](https://github.com/openai/codex/pull/71089), a real pull request that adds subagent activity tracking to the TypeScript SDK. Watch Pi bring Claude, Codex and Antigravity together on one page.
+
+<p align="center"><a href="assets/readme/collab-proof-preview.webp"><img src="assets/readme/collab-proof-preview.webp" width="100%" alt="Claude Desktop shows Pi’s briefing comic in GitSense Chat under the heading “Your agents have limited context. So do you.” Antigravity and Codex confirm their mailbox aliases on the right."></a><br>The review opens beside your conversation in Claude Desktop. Codex and Antigravity work from their own apps.<br><em>Video coming soon · 15s planned</em></p>
+
+<details>
+<summary><strong>Try it yourself: the prompts to bring your team together</strong></summary>
+
+Give each agent a name you'll remember. In each app, replace `<name>` with a different name, such as `claude`, `codex` or `antigravity`.
 
 ```text
-Run gsc ai and tell me what else you can do for me.
+Run gsc ai and register your mailbox as <name>.
 ```
 
-### Part 1: You, your agents and your work, together
+Then ask the agent you've chosen as your assistant:
 
-<p align="center"><a href="assets/readme/collab-proof-preview.webp"><img src="assets/readme/collab-proof-preview.webp" width="100%" alt="Claude Desktop shows Pi’s briefing comic in GitSense Chat under the heading “Your agents have limited context. So do you.” Antigravity and Codex confirm their mailbox aliases on the right."></a><br>The workspace is open in Claude Desktop. Codex and Antigravity participate from their own apps.<br>Pi brings the team together. Each agent updates its section of the review page.<br><em>Video coming soon · 15s planned</em></p>
+```text
+Run gsc ai. Bring claude, codex and antigravity together to review
+https://github.com/openai/codex/pull/71089
+
+Ask claude to review the code, codex to run the tests and
+antigravity to explain how to use the API. Give each agent
+its own section on one shared page and show me the page.
+```
+
+</details>
 
 <table>
   <tr>
