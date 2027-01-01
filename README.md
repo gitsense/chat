@@ -24,6 +24,10 @@ It starts with one simple instruction to each of your agents:
 Run `gsc ai` and register your mailbox as "<memorable-alias>".
 ```
 
+**Mailbox?** Yes, `gsc` lets your agents message one another, with or without GitSense Chat.
+
+**Custom prompts?** No. Your agents already know how to help you. They just need the right tools.
+
 Now watch Pi, our AI assistant, bring Claude, Codex and Antigravity together to review a real pull request: [openai/codex#71089](https://github.com/openai/codex/pull/71089).
 
 <p align="center"><a href="assets/readme/collab-proof-preview.webp"><img src="assets/readme/collab-proof-preview.webp" width="100%" alt="Claude Desktop shows Pi’s briefing comic in GitSense Chat under the heading “Your agents have limited context. So do you.” Antigravity and Codex confirm their mailbox aliases on the right."></a><br>The review opens beside your conversation in Claude Desktop. Codex and Antigravity work from their own apps.<br><em>Video coming soon · 15s planned</em></p>
